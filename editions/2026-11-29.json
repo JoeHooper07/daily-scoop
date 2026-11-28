@@ -1,0 +1,271 @@
+{
+  "date": "2026-11-29",
+  "edition": "Sunday 29 November 2026",
+  "lede": [
+    "Jess Wilson's Coalition has won Victoria in a landslide, ending 12 years of Labor rule, and premier Ben Carroll has lost his own seat.",
+    "Iran says it will break the US naval blockade of its ports after a 15th ship was disabled, as OPEC+ meets today to set oil output for 2027.",
+    "Economists still expect the RBA to hold at 4.85% on 8 December despite 4.9% inflation, while Wall Street just had its best week since April 2025."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Raised on 3 Nov; next decision Tue 8 Dec"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,833.6",
+      "note": "Close Fri 27 Nov, up 0.8% on the day"
+    },
+    {
+      "label": "Brent crude",
+      "value": "about US$95.4",
+      "note": "Fri 27 Nov settle as reported; first weekly gain in November"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,297.49",
+      "note": "Close Fri 27 Nov, up 5.6% for the week"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Iran vows to break the US blockade after a 15th ship is disabled",
+          "s": {
+            "t": "Arab News",
+            "u": "https://www.arabnews.jp/en/middle-east/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-3001651"
+          },
+          "b": "What's new since Friday is Tehran's response. An adviser to Supreme Leader Mojtaba Khamenei said Iran would break the US blockade and keep the Strait of Hormuz shut, and its navy chief claimed Iranian ports were still working. The cargo ship Pacific Archer was disabled in the Gulf of Oman on Thursday, at least the 15th vessel the US has acknowledged stopping since April. Talks remain stalled.",
+          "w": "Any clash at sea over the blockade would push oil higher again, and Australia imports most of its fuel."
+        },
+        {
+          "h": "Russia and Ukraine trade blows on each other's energy systems",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+          },
+          "b": "Russian drones killed at least 10 civilians across Ukraine, and Moscow said it hit a Kyiv substation and a thermal power plant nearby. Ukraine said it struck a refinery in Russia's Rostov region for the second time in five days, plus oil sites in Samara and Bashkortostan. Zelensky warned Russia is preparing another massive strike on the power grid as winter sets in.",
+          "w": "Attacks on refineries and power plants are now the core of this war, and they feed into global fuel markets."
+        },
+        {
+          "h": "OPEC+ meets today to set its 2027 output plan",
+          "s": {
+            "t": "Engineering News",
+            "u": "https://engineeringnews.co.za/article/opec-keeps-december-oil-output-targets-steady-ahead-of-tougher-call-for-2027-2026-11-02"
+          },
+          "b": "The oil cartel and its allies hold a full ministerial meeting on Sunday to decide production targets for next year, after keeping December output steady. A key question is whether to restore a final layer of cuts made in 2022, which hinges on an audit of how much each member can actually pump. Most of this year's planned increases stayed on paper because of the Iran war.",
+          "w": "The outcome will shape petrol prices and the inflation outlook the RBA is watching."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Médecins Sans Frontières says an Israeli drone strike killed two of its staff working as watchmen at a Gaza City clinic.",
+          "t": "MSF",
+          "u": "https://www.doctorswithoutborders.org/latest/israeli-drone-strike-kills-two-msf-staff-gaza-city"
+        },
+        {
+          "x": "Spaniards vote today in a snap election, with a late polling average putting the conservative PP on 31.5%, the Socialists on 29% and far right Vox near 18%.",
+          "t": "Ynet",
+          "u": "https://www.ynetnews.com/opinions-analysis/article/skhf8gek7e"
+        },
+        {
+          "x": "Ukraine's intelligence agency says North Korea has paused some military help to Russia, including KN 23 missile deliveries.",
+          "t": "CBS News",
+          "u": "https://www.cbsnews.com/ukraine-crisis/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Hackers break into a US Air Force cloud computing platform",
+          "s": {
+            "t": "Washington Times",
+            "u": "https://www.washingtontimes.com/news/2026/nov/27/hackers-breach-air-force-cloud-computing-platform/"
+          },
+          "b": "Intruders penetrated the Air Force's cloud platform and disrupted it, according to people briefed on the incident, and US Cyber Command has been called in to assess the damage. It is not yet clear who did it or whether data was taken. It follows a string of other federal breaches, including at the FBI, the Pentagon and Treasury.",
+          "w": "Australia shares intelligence and defence systems with the US under AUKUS, so American cyber weaknesses are partly our problem too."
+        },
+        {
+          "h": "WiseTech jumps 17% as it holds its FY27 outlook",
+          "s": {
+            "t": "Investing.com",
+            "u": "https://au.investing.com/news/stock-market-news/wisetech-shares-jump-167-to-nearly-10month-high-as-fy27-outlook-holds-4798132"
+          },
+          "b": "The Sydney logistics software company's shares rose 16.7% to $54.61 on Friday, their highest since early February, after its AGM update kept full year revenue guidance intact. Revenue from its core CargoWise platform grew 11% in the first four months, and cost savings from buying e2open are running ahead of target. New AI products and a new pricing model could lift results toward the top of the range.",
+          "w": "WiseTech is one of Australia's few global tech giants, and this rebound follows a rough year of governance scandals."
+        },
+        {
+          "h": "Jensen Huang faces three US House committees this week",
+          "s": {
+            "t": "Axios",
+            "u": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+          },
+          "b": "The Nvidia boss, reinstated last week, has agreed to closed door interviews with House committees on 1 December US time, with Nvidia's top lawyer following a day later. Lawmakers want answers on alleged Chinese spy links and how restricted chips reached China. A Senate committee has also asked him to appear.",
+          "w": "What Huang says could shape US chip export rules, which decide how much AI computing power allies and rivals can buy."
+        },
+        {
+          "h": "TSMC's share of the global chip foundry market hits 75%",
+          "s": {
+            "t": "Benzinga",
+            "u": "https://benzinga.com/trading-ideas/movers/26/11/63668622/what-is-going-on-with-taiwan-semiconductor-stock-on-friday"
+          },
+          "b": "New industry data shows Taiwan's TSMC now makes three quarters of the world's contract manufactured chips, and its US shares rose more than 3% before Friday's open. A groundbreaking for its Arizona expansion was also reported. The figure underlines how dependent the AI boom is on one company on one island.",
+          "w": "Concentration in Taiwan is a major supply chain risk for every economy, including ours, if tensions with China flare."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Australia's new digital duty of care law will let people sue AI chatbot makers over harm, starting 12 months after royal assent.",
+          "t": "Dataconomy",
+          "u": "https://dataconomy.com/2026/11/27/australia-passes-bill-allowing-lawsuits-against-ai-chatbot/"
+        },
+        {
+          "x": "Adobe expects shoppers clicking through from AI tools to US retail sites to rise 95% on Black Friday compared with last year.",
+          "t": "Adobe",
+          "u": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Coalition wins Victoria in a landslide as Carroll loses his seat",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
+          },
+          "b": "The Liberals and Nationals swept to power on Saturday, with ABC projections putting them on about 48 seats and rising, well past the 45 needed in the 88 seat lower house. Labor went in holding 56 seats and has been reduced to a handful. Ben Carroll conceded and lost Niddrie, the first sitting premier to lose their own seat since World War II.",
+          "w": "It is the first change of government in Victoria since 2014 and one of the biggest swings in the state's history."
+        },
+        {
+          "h": "Greens and One Nation pick up seats as Labor's vote splinters",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"
+          },
+          "b": "The Greens held Melbourne, Brunswick and Richmond and also won Northcote and Footscray, giving them at least six seats and possibly more. One Nation is on track for its first Victorian lower house seats, with the ABC suggesting about five and maybe more. On early counts the Greens could even rival Labor for second place in seat numbers.",
+          "w": "If the Greens end up with as many seats as Labor, there could be an unusual fight over who becomes the official opposition."
+        },
+        {
+          "h": "What Premier Wilson says she will do first",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-29/how-victoria-will-change-under-a-wilson-liberal-government/107416532"
+          },
+          "b": "Wilson becomes the first millennial to lead an Australian state and the first woman to win a Victorian election as leader. She has promised to recall parliament before Christmas to pass tougher bail and sentencing laws and abolish three taxes, starting with the emergency services levy. Other early pledges include 3,000 more police, a hiring freeze in parts of the public service, lifting the gas ban and repealing the Treaty framework.",
+          "w": "Early projections give the Coalition only 10 or 11 of 40 upper house seats, so most of this agenda will need crossbench votes."
+        },
+        {
+          "h": "Albanese congratulates Wilson as Canberra reads the tea leaves",
+          "s": {
+            "t": "news.com.au",
+            "u": "https://www.news24.com.au/politics/australian-politics/albanese-faces-federal-recriminations-over-victorian-labor-implosion/news-story/76d8095692a990817f916f5333c7f41d?nk=d4a5329a26784caa82a48f3fac20cac8-1795904707"
+          },
+          "b": "The Prime Minister congratulated Wilson late on Saturday and praised Carroll's team. Federal Labor will argue state issues drove the result, while Liberal deputy Jane Hume pointed to federal factors like struggling small businesses. The win gives Opposition Leader Angus Taylor hope the Coalition can hold off One Nation, though the combined Coalition primary vote rose only about 1 point since 2022.",
+          "w": "Victoria holds many of federal Labor's seats, so a lasting swing there would put Albanese's majority at risk."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Albanese posted that Victorian Labor could be proud of what it delivered over more than a decade in government.",
+          "t": "X",
+          "u": "https://x.com/AlboMP/status/2126629709161328979"
+        },
+        {
+          "x": "Michelle Grattan writes that the result shows voters can turn quickly, which should worry federal Labor.",
+          "t": "CityNews",
+          "u": "https://citynews.com.au/2026/victorias-message-to-federal-labor-voters-can-turn-on-a-dime/"
+        },
+        {
+          "x": "Election analysts say some Victorian seats recorded swings without precedent in the state.",
+          "t": "Inside Story",
+          "u": "https://insidestory.org.au/unprecedented-swings-in-some-victorian-seats-yes/"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "RBA still tipped to hold on 8 December despite hot inflation",
+          "s": {
+            "t": "Aussie",
+            "u": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/"
+          },
+          "b": "Headline inflation jumped to 4.9% in October, with the trimmed mean at 3.8%, yet economists still mostly expect the Reserve Bank to leave the cash rate at 4.85%. Westpac expects a pause, while ANZ flags some risk of a hike in December or February if inflation expectations climb. Market pricing as of Friday gave only about a 2% chance of a December rise.",
+          "w": "Mortgage holders are already paying the highest rates since 2008, so even a hold keeps pressure on household budgets."
+        },
+        {
+          "h": "Black Friday weekend tipped to set a $6.8 billion record",
+          "s": {
+            "t": "ARA",
+            "u": "https://www.retail.org.au/?p=70715"
+          },
+          "b": "The Australian Retailers Association and Roy Morgan expect shoppers to spend about $6.8 billion from Black Friday to Cyber Monday, up 4% on last year. Deloitte says about 44% of retailers are taking part. Many discretionary retailers make up to two thirds of their annual profit between now and Christmas.",
+          "w": "A strong weekend would show households are still spending despite high rates, which is exactly what the RBA is worried about."
+        },
+        {
+          "h": "Wall Street caps its best week in more than a year",
+          "s": {
+            "t": "AP via WSVN",
+            "u": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+          },
+          "b": "US stocks rallied in a shortened post Thanksgiving session, with the S&P 500 up 1.6% to 7,297.49 and the Nasdaq up 2.3%. The S&P gained 5.6% for the week, its best since April 2025, after a sharp sell off earlier in November. Tech shares led the rebound.",
+          "w": "A strong US lead usually lifts the ASX on Monday, after the local market's own best week since August."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Vault Minerals has left the ASX after its takeover by Genesis Minerals was completed.",
+          "t": "Stockhead",
+          "u": "https://stockhead.com.au/news/closing-bell-asx-slips-into-something-more-comfortable-and-heads-for-friday-drinks/"
+        },
+        {
+          "x": "Brokers this week named Technology One and Coles among their buy calls, with Morgan Stanley lifting its Technology One target to $40.",
+          "t": "Motley Fool",
+          "u": "https://www.fool.com.au/2026/11/29/top-brokers-name-3-asx-shares-to-buy-next-week-29-november-2026/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Balance of power (upper house)",
+    "body": "A party or group holds the balance of power when neither the government nor the opposition can pass laws without its votes. In Victoria the lower house picks the government, but bills also have to get through the 40 member Legislative Council, which is elected by proportional representation and usually has lots of small parties. Jess Wilson's Coalition looks set to win only 10 or 11 upper house seats, so it will need crossbenchers such as One Nation or others to pass its tax and bail laws. That gives those smaller parties real bargaining power to amend or block bills. Federal governments face the same thing in the Senate."
+  },
+  "ahead": [
+    {
+      "d": "Sun 29 Nov",
+      "e": "OPEC+ full ministerial meeting sets oil output targets for 2027"
+    },
+    {
+      "d": "Mon 30 Nov",
+      "e": "Spanish election results come in from early morning; Cyber Monday sales"
+    },
+    {
+      "d": "Wed 2 Dec",
+      "e": "Jensen Huang's closed door interviews with three US House committees (1 Dec US time)"
+    },
+    {
+      "d": "Sat 5 Dec",
+      "e": "US November jobs report"
+    },
+    {
+      "d": "Tue 8 Dec",
+      "e": "RBA cash rate decision"
+    },
+    {
+      "d": "Thu 10 Dec",
+      "e": "US Federal Reserve rate decision"
+    }
+  ]
+}
