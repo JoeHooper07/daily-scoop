@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-30",
+  "edition": "Monday 30 November 2026",
+  "lede": [
+    "Jess Wilson is sworn in today as Victoria's 51st premier, while federal Liberals say her win is a blueprint for beating Albanese in 2028.",
+    "Spain has swung right, with Alberto Núñez Feijóo's conservatives winning the most seats and needing far right Vox to govern.",
+    "OPEC+ has put off setting 2027 oil quotas until June, and Australia's September quarter GDP lands on Wednesday ahead of the RBA's 8 December decision."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "As at 30 Nov; next decision Tue 8 Dec"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,833.6",
+      "note": "Close Fri 27 Nov, up 2.8% for the week"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "66.61 US cents",
+      "note": "RBA 4pm rate, Fri 27 Nov"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$95.44",
+      "note": "Settle Fri 27 Nov, down 1.2% on the day"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Spain's conservatives win the election but need Vox to govern",
+          "s": {
+            "t": "3News (AP)",
+            "u": "https://3news.com/news/world/spain-election-results"
+          },
+          "b": "Alberto Núñez Feijóo's People's Party finished first in Sunday's snap election with roughly 133 to 135 seats in the 350 seat Congress, on provisional counts. Pedro Sánchez's Socialists came second on about 115 to 118, while far right Vox jumped to around 52 seats from 33 in 2023. Together the PP and Vox clear the 176 seats needed for a majority, and Sánchez has rung Feijóo to congratulate him. The official result is confirmed between 4 and 7 December.",
+          "w": "A PP and Vox deal would put a hard right party in Spain's national government for the first time since democracy returned, another sign of Europe's rightward drift."
+        },
+        {
+          "h": "OPEC+ delays its 2027 oil quotas until June",
+          "s": {
+            "t": "Report.az",
+            "u": "https://report.az/en/energy/opec-agrees-in-principle-to-extend-current-oil-production-quotas-through-q1-2027"
+          },
+          "b": "At Sunday's ministerial meeting the oil group agreed to keep current production targets through the first quarter of 2027 rather than set a full year plan. Ministers endorsed a review of how much oil each member can sustainably pump as the basis for future baselines, but Iraq objected to its figures and talks on disputed numbers run to the end of March. The next full ministerial meeting is set for 6 June 2027.",
+          "w": "No extra supply is coming soon, which keeps oil prices propped up while Hormuz stays shut, and that feeds straight into Australian petrol prices and inflation."
+        },
+        {
+          "h": "Zelensky says Ukraine would accept a ceasefire on the current front line",
+          "s": {
+            "t": "Kyiv Post",
+            "u": "https://www.kyivpost.com/post/91521"
+          },
+          "b": "Zelensky said on Sunday Kyiv is ready to halt fighting along the existing line of contact so diplomacy can start, calling it a very big compromise, but he will not recognise Russia's annexations. US envoys Steve Witkoff and Jared Kushner have pressed Putin for an immediate ceasefire, and Kushner says Europeans will join the next round of talks. Moscow has not shifted, with Putin insisting the only acceptable line is Ukraine's state border.",
+          "w": "A frozen front would not end the war but would reshape European security, energy markets and Western defence budgets."
+        },
+        {
+          "h": "Iran sets terms for reopening Hormuz as Gulf tensions spread",
+          "s": {
+            "t": "Gulf News",
+            "u": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+          },
+          "b": "Iran's army chief says the Strait of Hormuz will stay shut until the war ends permanently, sanctions are lifted and the US naval blockade of Iranian ports is dropped. Iran's navy also said another tanker hit a mine. Qatar and Pakistan are still passing proposals between Tehran and Washington, while Yemen's Iran backed Houthis and Saudi Arabia keep trading strikes.",
+          "w": "Iran's conditions are a long way from Washington's, so a quick reopening of the world's key oil chokepoint looks unlikely."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Saudi air defences intercepted more Houthi ballistic missiles on Sunday, and the coalition says it destroyed a launch site in Yemen's Saada province.",
+          "t": "Arab News",
+          "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
+        },
+        {
+          "x": "Ukraine says it hit the base of Russia's elite Rubicon drone unit in occupied Zaporizhzhia, while Russia claims it downed more than 1,000 Ukrainian drones overnight.",
+          "t": "Yahoo News",
+          "u": "https://au.news.yahoo.com/ukraine-russia-war-latest-kyiv-042028266.html"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Nvidia halts AI server shipments to four Southeast Asian countries",
+          "s": {
+            "t": "Investing.com (Reuters)",
+            "u": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574"
+          },
+          "b": "Nvidia has told partners including Dell and Supermicro to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia, the Financial Times reports. It follows a US Commerce rule in force since 19 November requiring licences for advanced AI chips to those countries and Brazil, aimed at stopping Chinese firms renting computing power offshore. It is unclear if the halt is temporary, and Malaysia has told its data centre operators to comply.",
+          "w": "Southeast Asia has been a data centre boom zone, and tighter US rules could push more AI investment toward trusted allies like Australia."
+        },
+        {
+          "h": "OpenAI countersues Apple over alleged hardware secrets",
+          "s": {
+            "t": "TRT World",
+            "u": "https://www.trtworld.com/article/ea1823e9c89c"
+          },
+          "b": "OpenAI and its io Products device arm filed 12 counterclaims against Apple in a San Jose federal court on Friday, US time. They allege Apple took trade secrets and leaned on shared contract manufacturers, including forcing one to work on OpenAI jobs only on night shifts. It is a response to Apple's July lawsuit claiming former staff took its hardware secrets to OpenAI; none of the claims has been tested in court.",
+          "w": "The fight shows how hard it is to build AI gadgets when a handful of Asian factories serve every big player."
+        },
+        {
+          "h": "Flight Centre investigates a customer data breach",
+          "s": {
+            "t": "Security Affairs",
+            "u": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html"
+          },
+          "b": "Flight Centre says hackers got into a third party accommodation booking system used by several of its brands. Most exposed records hold names and basic travel details, but a small number may include passport details, emails, phone numbers or dates of birth. The company says there is no sign that card or bank details were accessed.",
+          "w": "It is another reminder that outside suppliers are often the weak link in Australian companies' cyber defences."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The ACCC warned shoppers about AI powered scams and fake deals during the Black Friday sales.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390"
+        },
+        {
+          "x": "Commentators note Nvidia's halt comes just before Jensen Huang's closed door interviews with US House committees this week.",
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-server-shipments-4-203014469.html"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Jess Wilson is sworn in as Victoria's 51st premier",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266"
+          },
+          "b": "Governor Margaret Gardner swears in Wilson at Government House today, making the 36 year old Australia's first millennial premier. Her pledge to scrap Victoria's Treaty process has already drawn appeals from Treaty leaders to reconsider. A full ministry is yet to be announced.",
+          "w": "Victoria carries the country's largest state debt, so how fast Wilson moves on spending and asset sales will matter well beyond Spring Street."
+        },
+        {
+          "h": "Count leaves Labor's opposition role in doubt as One Nation surges upstairs",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"
+          },
+          "b": "Labor's lower house rump is so small that, on ABC projections, it is only narrowly ahead of the Greens and One Nation in seats still in play, and the Greens have taken the once safe Labor seat of Preston. In the upper house the Coalition has 10 seats with one more likely, while One Nation has four won and four more likely, ahead of Labor and the Greens.",
+          "w": "A big One Nation bloc in the upper house could hold the balance of power, shaping which of Wilson's bills pass."
+        },
+        {
+          "h": "Federal Liberals want to copy Wilson's playbook",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-11-29/senior-liberals-seek-federal-blueprint-from-victorian-win/107439566"
+          },
+          "b": "Deputy Liberal leader Jane Hume says the Coalition will study the Victorian win and believes Angus Taylor can repeat it, while conceding states are different. Frontbenchers want to tap voter anger over inflation and rising unemployment for the 2028 election. Labor MP Sam Rae argued the result was about state issues like crime and roads, though he admitted cost of living pain is real.",
+          "w": "The result lands as federal Labor's polling slides, raising the stakes for Albanese's final sitting fortnight and next year's budget."
+        },
+        {
+          "h": "Albanese's approval hits a record low in Newspoll",
+          "s": {
+            "t": "The Conversation via Yahoo",
+            "u": "https://au.news.yahoo.com/albanese-ratings-plunge-low-newspoll-223324955.html"
+          },
+          "b": "The latest federal Newspoll, taken before the Victorian vote, put Albanese's net approval at minus 31, the worst of his prime ministership. Angus Taylor now edges him 42 to 41 as better PM, reversing Albanese's previous lead. A separate YouGov poll had Labor's primary vote at just 24%.",
+          "w": "Earlier this year Labor led 58 to 42 after preferences, so the slide is steep and will fuel talk about its strategy."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Former premier Jacinta Allan has broken her silence to congratulate Wilson, calling it a tough time for Victorian Labor.",
+          "t": "The Standard (AAP)",
+          "u": "https://www.standard.net.au/story/9400176/tough-time-ex-premier-weighs-in-after-labor-wipeout/"
+        },
+        {
+          "x": "Jane Hume told reporters the Coalition would take learnings from Victoria into federal politics.",
+          "t": "Capital Brief",
+          "u": "https://www.capitalbrief.com/briefing/coalition-to-use-learnings-from-victorian-victory-in-federal-politics-jane-hume-435a0748-eefa-4b10-b1f9-f1ee6b57f287/"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "GDP due Wednesday, with growth tipped at 0.4%",
+          "s": {
+            "t": "Canberra Times (AAP)",
+            "u": "https://www.canberratimes.com.au/story/9400012/economic-growth-tipped-in-data-but-dark-shadows-remain/"
+          },
+          "b": "Economists expect the September quarter national accounts to show 0.4% growth, or 2% over the year, with business investment and data centres doing the heavy lifting. NAB warns data centres import so much equipment that their net boost to GDP will be smaller. Monthly household spending figures out today are tipped to show a 0.2% fall, as unemployment sits at 4.9% and inflation spikes.",
+          "w": "These are the last big numbers before the RBA meets on 8 December; a strong result makes a sixth hike this year more likely."
+        },
+        {
+          "h": "ASX notches its best week since August",
+          "s": {
+            "t": "ShareTrader",
+            "u": "https://sharetrader.com.au/news/2026-11-27-wisetech-jumps-15-per-cent-as-asx-200-gains-2-8-per-cent-for-the-week"
+          },
+          "b": "The ASX 200 closed Friday at 8,833.6, up 2.8% for the week and recovering much of the previous week's 5.4% slump. Materials led with a 7.6% weekly gain as gold miners rallied, while WiseTech's jump helped tech. The index is still about 5% below its 52 week high.",
+          "w": "Super balances move with the ASX, so a rebound eases some of November's damage, but rate risk has not gone away."
+        },
+        {
+          "h": "ASIC questions Morgans over the pulled Firmus float",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/asic-meets-with-morgans-over-potential-conflicts-of-interest-on-firmus-float-f9b9fdc7-88b4-41f7-a480-a01a2a5d326b/"
+          },
+          "b": "The corporate regulator has met stockbroker Morgans about possible conflicts of interest tied to the AI infrastructure company Firmus's IPO, which was withdrawn. ASIC's chair says the matter has not become an enforcement investigation.",
+          "w": "Regulators are watching how brokers sell hot AI floats to retail investors after a run of rocky listings."
+        }
+      ],
+      "quick": [
+        {
+          "x": "ANZ expects its own customers to spend $2.1 billion over the four day Black Friday to Cyber Monday period, up from $2 billion last year.",
+          "t": "The New Daily",
+          "u": "https://www.thenewdaily.com.au/finance/consumer/2026/11/27/australia-sales-black-friday"
+        },
+        {
+          "x": "Brent crude posted its first weekly gain of November, up about 3% for the week despite slipping on Friday.",
+          "t": "IBTimes AU",
+          "u": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Investiture vote",
+    "body": "In Spain, winning the most seats does not automatically make you prime minister. The king nominates a candidate, who must then win an investiture vote in Congress: an absolute majority of 176 out of 350 on the first try, or simply more yes than no votes in a second round two days later. That is why Feijóo needs Vox either to vote for him or at least to abstain. If no one wins within two months of the first vote, parliament is dissolved and Spain goes back to the polls."
+  },
+  "ahead": [
+    {
+      "d": "Mon 30 Nov",
+      "e": "Jess Wilson sworn in as Victorian premier; ABS household spending data; Cyber Monday sales"
+    },
+    {
+      "d": "Wed 2 Dec",
+      "e": "September quarter GDP at 11.30am AEDT; Jensen Huang's US House committee interviews (1 Dec US time)"
+    },
+    {
+      "d": "Fri 4 Dec",
+      "e": "Spain's provincial electoral boards begin confirming the official result (through 7 Dec)"
+    },
+    {
+      "d": "Sat 5 Dec",
+      "e": "US November jobs report"
+    },
+    {
+      "d": "Tue 8 Dec",
+      "e": "RBA cash rate decision at 2.30pm AEDT"
+    },
+    {
+      "d": "Thu 10 Dec",
+      "e": "US Federal Reserve rate decision"
+    }
+  ]
+}
