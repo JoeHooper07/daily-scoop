@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-01",
+  "edition": "Tuesday 1 December 2026",
+  "lede": [
+    "Former Philippine president Rodrigo Duterte has pleaded not guilty at the International Criminal Court as his drug war trial began in The Hague.",
+    "Jess Wilson is now Victoria's premier and treasurer, while the Greens look set to take Williamstown from Labor and One Nation has a new state leader.",
+    "The ASX 200 jumped 1.08% to 8,929 for a third straight gain, with trade data out today and September quarter GDP landing tomorrow."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "As at 1 Dec; next decision Tue 8 Dec"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,929.0",
+      "note": "Close Mon 30 Nov, up 1.08% on the day"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "About 66.3 US cents",
+      "note": "Mon 30 Nov trading, per ABC markets blog"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$94.75",
+      "note": "Mon 30 Nov, 7.45am New York time"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Duterte pleads not guilty as his ICC trial opens",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+          },
+          "b": "Rodrigo Duterte, 81, stood up in court on Monday and pleaded not guilty to all three counts of crimes against humanity linked to his war on drugs. Prosecutors are expected to set out more than 80 alleged killings between 2013 and 2018, covering his time as Davao mayor and as president. An independent panel found him fit to stand trial, which is expected to run into 2027.",
+          "w": "He is the first former Asian leader to face trial at the ICC, a test of whether the court can hold powerful figures in our region to account."
+        },
+        {
+          "h": "Kim Jong Un to make his first state visit to China",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+          },
+          "b": "Chinese and North Korean state media announced that Kim will visit China at Xi Jinping's invitation, without giving dates. China's foreign ministry confirmed the two leaders will hold talks, and South Korean intelligence reportedly expects Kim to cross the border by train as soon as Tuesday. It is the highest level visit Kim has made since taking power in 2011.",
+          "w": "Closer Beijing and Pyongyang ties come just before Xi is expected to meet Trump at the G20 in Miami, shaping the security outlook across North Asia."
+        },
+        {
+          "h": "Israel approves a pilot foreign force in Gaza to disarm Hamas",
+          "s": {
+            "t": "France 24",
+            "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+          },
+          "b": "Israel's cabinet has cleared an initial pilot deployment of the US backed International Stabilisation Force, with a single mission of disarming Hamas. The first deployment is expected to focus on a zone in Rafah in southern Gaza. Israel says rebuilding cannot start until Hamas is disarmed, while Hamas says the force must not replace Israel's obligations under the 2025 ceasefire.",
+          "w": "Disarmament is the sticking point holding up Gaza's reconstruction and any Israeli withdrawal, so this pilot is a key test of the ceasefire plan."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The US has proposed new tariffs of up to 40% on 14 trading partners including China, Japan and the EU, with the earliest start date in January after public hearings; Australia is not on the list.",
+          "t": "NPR",
+          "u": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners"
+        },
+        {
+          "x": "The Kremlin says no date is set for the next round of US brokered Ukraine talks in Abu Dhabi, as both sides kept trading heavy drone strikes.",
+          "t": "Fox News",
+          "u": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Anthropic delays its next model and asks Congress for AI rules",
+          "s": {
+            "t": "The National",
+            "u": "https://www.thenationalnews.com/future/technology/2026/11/30/ai-regulation-anthropic-amodei-claude-update/"
+          },
+          "b": "Anthropic boss Dario Amodei published five principles for frontier AI laws, including independent testing that could block risky releases and a waiting period of perhaps 60 to 90 days before a much stronger model is used to build the next one. He said Anthropic has pushed back pretraining of its next model from November to January to work on security and alignment. The rules would apply only to companies at or near the cutting edge.",
+          "w": "A leading AI lab asking to be regulated, and slowing itself down, adds weight to safety debates that Australia's own AI policy is following closely."
+        },
+        {
+          "h": "UK PM says the welfare department hack was probably AI enabled",
+          "s": {
+            "t": "France 24",
+            "u": "https://www.france24.com/en/live-news/20261130-world-at-ai-tipping-point-uk-pm-warns"
+          },
+          "b": "Prime Minister Andy Burnham told MPs the speed of the cyberattack on the Department for Work and Pensions suggested attackers used AI tools, calling it a tipping point. The department took online services offline on 27 November, though there is no evidence personal data was taken and payments are continuing. Burnham will chair a new cabinet committee on AI.",
+          "w": "If AI is speeding up attacks on government systems, agencies like Services Australia face the same threat and pressure to lift their defences."
+        },
+        {
+          "h": "Apple signs news deals to feed Siri's AI answers",
+          "s": {
+            "t": "TechCrunch",
+            "u": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
+          },
+          "b": "Apple has struck commercial partnerships with more than 20 news publishers, including the AP, BBC, CNN and The Washington Post, so Siri can draw on their reporting. Earlier reports said Apple wanted to pay per use rather than a flat yearly fee. Siri's AI features are still not available on iPhones in the EU.",
+          "w": "Paying publishers for AI use is a live issue here too, with Canberra pushing tech platforms to pay for Australian news."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Wall Street rebounded on the last day of November as AI stocks recovered, but the S&P 500 and Nasdaq still had their worst November since 2008.",
+          "t": "Motley Fool",
+          "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        },
+        {
+          "x": "Newly listed Anthropic shares jumped about 8.5% on Monday after an analyst revenue forecast and reports of South Korean data centre talks.",
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/trading-ideas/movers/26/11/63709242/anthropic-stock-jumps-whats-going-on"
+        },
+        {
+          "x": "ASIC has warned that telemarketers are using AI bots to cold call Australians about their super, and promised enforcement action against lawbreakers.",
+          "t": "ABC",
+          "u": "https://abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Wilson takes office as premier and treasurer, with O'Brien as deputy",
+          "s": {
+            "t": "SBS",
+            "u": "https://www.sbs.com.au/news/article/jess-wilson-sworn-in-victoria-premier/vdp50n1ls"
+          },
+          "b": "Jess Wilson was sworn in at Government House on Monday as Victoria's 51st premier, the state's first millennial leader, also taking the treasury portfolio. Nationals leader Danny O'Brien became deputy premier and minister for roads and regional development. Her full cabinet is still to be announced.",
+          "w": "Keeping the treasury herself signals Wilson's focus on cutting Victoria's roughly $161 billion net debt."
+        },
+        {
+          "h": "Suburban Rail Loop faces a pause and review within 100 days",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-11-30/victorian-election-premier-jess-wilson-sworn-in/107442778"
+          },
+          "b": "Wilson has committed to pausing and reviewing the Suburban Rail Loop rather than scrapping it on day one, with no new contracts signed or works started while the review runs. Existing contracts would continue, and she has not ruled out cancelling the project after the review. She says more detail on the review will come this week.",
+          "w": "The SRL is one of the country's biggest infrastructure projects, so its fate matters for builders, jobs and Melbourne's growth suburbs."
+        },
+        {
+          "h": "Greens likely to take Williamstown as One Nation names a new leader",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-01/victoria-votes-election-live-blog-tuesday/107445198"
+          },
+          "b": "Preference counts suggest Greens candidate Ben Hocking will overtake Labor in Williamstown, sharpening the fight over who forms the official opposition. One Nation, which has won its first ever Victorian lower house seat, picked Liberal defector Colleen Harkin as state leader after Warren Pickering missed out in Pakenham. Early counts had One Nation on about eight of 40 upper house seats.",
+          "w": "With a big One Nation bloc in the upper house, the new government may need it to pass laws, a dynamic federal and NSW parties are watching."
+        },
+        {
+          "h": "Federal parliament wraps 2026 with a burst of new laws",
+          "s": {
+            "t": "CathNews",
+            "u": "https://cathnews.com/2026/11/30/parliament-finishes-sitting-for-2026-after-challenging-year/"
+          },
+          "b": "Both houses passed internet laws threatening tech firms with fines worth billions, private health insurance reforms and a 30% minimum tax on discretionary trusts in the final sitting week. The House also passed the gas reservation scheme in a brief extended session on Friday. Parliament does not sit again until 2 February 2027.",
+          "w": "The trust tax and gas scheme will directly affect family businesses, investors and energy prices next year."
+        }
+      ],
+      "quick": [
+        {
+          "x": "NSW Premier Chris Minns has taken a swipe over Victorian Labor's loss as his own government braces for a One Nation challenge.",
+          "t": "The New Daily",
+          "u": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/11/30/nsw-one-nation-victoria-labor"
+        },
+        {
+          "x": "The Coalition's thumping Victorian majority leaves Labor and the Greens contesting opposition status, The Conversation's analysis finds.",
+          "t": "The Conversation",
+          "u": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "ASX climbs 1.08% for a third straight gain",
+          "s": {
+            "t": "JournalArta",
+            "u": "https://journalarta.com/en/2026/11/30/asx-200-rises-1-08-as-index-extends-gains-to-third-session/"
+          },
+          "b": "The ASX 200 rose 95.4 points to 8,929 on Monday, led by tech stocks up 3.1% and miners up about 2% as gold and copper firmed. Seven of 11 sectors finished higher, and the index is up about 4.2% over five sessions. It remains below its August record high above 9,270.",
+          "w": "The rebound lifts super balances after a rough November, though it rides on a fragile global AI rally."
+        },
+        {
+          "h": "Spending barely grows in October as gambling jumps",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638"
+          },
+          "b": "The ABS household spending indicator rose just 0.1% in October after a stronger September. Recreation and culture was the standout, up 1.7%, driven mainly by gambling around big sporting events such as the Rugby League World Cup. Transport spending fell 0.5% as people cut back on flights and new cars, even as the fuel bill kept rising.",
+          "w": "Weak spending suggests five rate rises this year are biting, which the RBA will weigh at its 8 December meeting."
+        },
+        {
+          "h": "ACCC clears Ingenia's takeover of Peet",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/accc-clears-ingenias-proposed-takeover-of-peet-fb6f49df-0147-49cb-a3b6-d77bb176e87b/"
+          },
+          "b": "The competition watchdog's review period for the scheme ended on 27 November with no challenge, ticking off the ACCC condition. Peet shareholders vote on 7 December, followed by Federal Court approval. Meanwhile Ingenia itself is being chased by private equity firm Warburg Pincus and developer AVID.",
+          "w": "It is an unusual setup where the buyer may itself be taken over, a sign of strong investor appetite for housing and land lease assets."
+        },
+        {
+          "h": "Trade figures today, GDP tomorrow",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/australian-shares-set-for-modest-gains-as-ai-rally-powers-nasdaq-66076a61-00fb-4b01-aa1e-7d3f9c2d37c1/"
+          },
+          "b": "The ABS releases September quarter balance of payments, net exports and government finance figures, plus October building approvals, at 11.30am AEDT today. ASX futures pointed to a modest rise at the open after the Nasdaq led Wall Street higher. Net exports feed straight into Wednesday's GDP number.",
+          "w": "Today's trade data will shape forecasts for GDP, the last big number before the RBA decides on rates."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The RBA's cash rate sits at 4.85% after a 6 to 3 vote to hike in November, the fifth rise of 2026.",
+          "t": "FX Recap",
+          "u": "https://fxrecap.com/forex-news/top-stories/rba-raises-cash-rate-4-85-percent-november-2026"
+        },
+        {
+          "x": "Brent crude traded around US$95 a barrel on Monday, keeping petrol prices and inflation pressure high.",
+          "t": "Fortune",
+          "u": "https://fortune.com/article/price-of-oil-11-30-2026/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Current account (balance of payments)",
+    "body": "The current account tracks money flowing in and out of Australia from trade in goods and services, plus income like interest and dividends paid to or from overseas. When exports earn more than we spend on imports and pay foreigners, the current account is in surplus. Net exports, the trade part, feed directly into GDP, so a strong quarter for exports can lift growth. Big swings often come from commodity prices like iron ore and gas. Economists watch it to gauge how dependent Australia is on foreign money."
+  },
+  "ahead": [
+    {
+      "d": "Tue 1 Dec",
+      "e": "ABS balance of payments and building approvals at 11.30am AEDT; Kim Jong Un may head to China"
+    },
+    {
+      "d": "Wed 2 Dec",
+      "e": "September quarter GDP at 11.30am AEDT"
+    },
+    {
+      "d": "Sat 5 Dec",
+      "e": "US November jobs report"
+    },
+    {
+      "d": "Mon 7 Dec",
+      "e": "Peet shareholders vote on Ingenia's takeover"
+    },
+    {
+      "d": "Tue 8 Dec",
+      "e": "RBA cash rate decision at 2.30pm AEDT"
+    },
+    {
+      "d": "Thu 10 Dec",
+      "e": "US Federal Reserve rate decision; one year since the under 16 social media ban began"
+    }
+  ]
+}
