@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-04",
+  "edition": "Friday 4 December 2026",
+  "lede": [
+    "Bitcoin crashed as much as 15% to a two year low near US$51,000 after the US spy agency NSA urged a faster switch to quantum proof encryption, backed by eight big tech firms.",
+    "Gold Fields has sweetened its bid for Northern Star to A$26.83 a share, helping lift the ASX 200 to 9,121.6, within 1.6% of its August record.",
+    "Labor MPs including Ed Husic are publicly complaining of a culture of fear in caucus after the Victorian wipeout, while Anthony Albanese insists his team is united."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "9,121.6",
+      "note": "Close on Thu 3 Dec, up 0.61% for a sixth straight gain, led by miners"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$92.94",
+      "note": "Settle on Thu 3 Dec US time, down 2.5% as US stockpiles rose"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "0.661",
+      "note": "Around US66.1 cents on Thu 3 Dec, slipping on the weak GDP print and a strong US dollar"
+    },
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Unchanged since 3 Nov; economists expect a hold on Tue 8 Dec"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Eisenkot back on track in bid to oust Netanyahu",
+          "s": {
+            "t": "NBC News",
+            "u": "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561"
+          },
+          "b": "Gadi Eisenkot's push to form an Israeli government recovered on Thursday after six MPs from Naftali Bennett's faction said they would negotiate with him directly, following a brief snag. His Change Bloc holds 48 of the Knesset's 120 seats against 46 for Netanyahu and his partners, so he is courting Arab led parties and the ultra Orthodox United Torah Judaism to get over the line as a minority government. His mandate runs out on Sunday 6 December, and unity talks with Netanyahu remain stuck over who would be prime minister first.",
+          "w": "If Eisenkot succeeds it would end Netanyahu's long run in power in the middle of a regional war, with knock on effects for Iran policy and oil prices."
+        },
+        {
+          "h": "Russian strikes hit Kyiv's German embassy as Moscow tells diplomats to leave",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+          },
+          "b": "Russian drone strikes on Kyiv on Wednesday killed at least nine people, injured 59 and damaged the German embassy building, the UK ambassador's residence and the national opera house. Russia then urged foreign governments to pull their diplomats out of the capital. Germany's foreign minister said the attack showed Vladimir Putin has no interest in a negotiated peace, and US Secretary of State Marco Rubio warned the risk of the war spreading is growing, pointing to missiles and drones landing in Poland.",
+          "w": "Hitting embassies and telling diplomats to leave is a sharp escalation, and it makes any peace deal before winter look even less likely."
+        },
+        {
+          "h": "Trump says the US no longer needs a deal to end the Iran war",
+          "s": {
+            "t": "Yahoo News",
+            "u": "https://www.yahoo.com/news/politics/articles/trump-says-u-doesnt-deal-100626731.html"
+          },
+          "b": "Donald Trump says Washington no longer thinks it needs an agreement with Iran to end the nine month war, and will keep its naval blockade of Iranian ports going with no end date. He did not spell out what the alternative path to peace is. Iran's Revolutionary Guards responded that Tehran would not just stand still, while Qatar keeps trying to broker a deal to reopen the Strait of Hormuz.",
+          "w": "Dropping the push for a deal suggests the Hormuz disruption could drag on, which keeps upward pressure on fuel prices in Australia."
+        }
+      ],
+      "quick": [
+        {
+          "x": "At least four people were killed when a Russian attack hit a shopping centre in Kyiv, part of two days of heavy strikes that killed at least 24 across Ukraine on Wednesday.",
+          "t": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
+        },
+        {
+          "x": "Oil actually fell 2.5% on Thursday despite the Hormuz tension, as rising US crude stockpiles and talk of a 2027 supply glut won out.",
+          "t": "Rigzone",
+          "u": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Bitcoin crashes to a two year low on a quantum computing warning",
+          "s": {
+            "t": "CoinDesk",
+            "u": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+          },
+          "b": "Bitcoin fell between 11% and 15% on Thursday, touching about US$50,800, its lowest level since August 2024. The trigger was the NSA telling national security systems to speed up their move to quantum resistant encryption, backed by a short joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. None of the statements named Bitcoin as at risk, and the US cyber agency CISA said current encryption faces no immediate, widespread threat. Shares in Strategy, the biggest corporate holder of Bitcoin, dropped about 15%.",
+          "w": "It shows how jittery crypto markets are about the long term risk that future quantum computers could crack the maths securing wallets, which matters for the many Australians who hold crypto directly or through ETFs."
+        },
+        {
+          "h": "Nvidia's Jensen Huang admits chips are being smuggled into China",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          },
+          "b": "Facing senators from both parties at the Senate Banking Committee, Nvidia's CEO said he regretfully believes computers containing Nvidia chips are being smuggled into China, several steps down from his customers. He maintained he did not believe Singapore based customer Megaspeed was diverting chips, and said he first heard it might be around 2025. He also denied that former Megaspeed executive Alice Huang, with whom he had an undisclosed relationship, was a spy or that he ever gave her sensitive information. Nvidia shares slipped 0.8%.",
+          "w": "Tighter enforcement of US chip export controls could reshape the AI hardware market, and Nvidia is one of the biggest holdings in Australian super funds' global share portfolios."
+        },
+        {
+          "h": "Salesforce shares sink despite a record quarter",
+          "s": {
+            "t": "Proactive",
+            "u": "https://www.proactiveinvestors.com/companies/news/1102937/salesforce-shares-fall-6-as-weaker-guidance-overshadows-ai-momentum-1102937.html"
+          },
+          "b": "Salesforce beat forecasts with third quarter revenue of about US$11.63 billion, but its outlook for the next quarter of US$12.14 to US$12.29 billion fell short of the roughly US$12.34 billion analysts wanted. The shares fell between 6% and 8% on Thursday, adding to a slide of about 27% this year. The company also announced a wider partnership with OpenAI.",
+          "w": "Investors are increasingly worried that AI agents will eat into traditional business software, a fear that has also weighed on software stocks listed in Australia."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Analysis of the NSA warning found it never said which systems were actually at risk, with one cryptographer saying nothing published backs the panic.",
+          "t": "CoinDesk",
+          "u": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+        },
+        {
+          "x": "Wall Street closed mixed on Thursday, with the Nasdaq up 0.34% and the Dow down 0.2%, as the Bitcoin rout and Nvidia hearing dominated.",
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Labor MPs break ranks over a 'culture of fear' in caucus",
+          "s": {
+            "t": "SBS News",
+            "u": "https://www.sbs.com.au/news/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/wn0skp0sr"
+          },
+          "b": "Former minister Ed Husic has suggested Labor MPs fear payback if they speak up, and Victorian senator Michelle Ananda Rajah says caucus has become dangerously acquiescent. The complaints follow Labor's near wipeout in last weekend's Victorian election. Albanese rejected the claims, saying caucus is united, anyone can raise a view and members look pretty happy to him.",
+          "w": "Public grumbling from backbenchers is an early warning sign for any leader, especially one now trailing in the polls as preferred PM."
+        },
+        {
+          "h": "Chalmers strikes a humbler tone as Albanese faces hard truths",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-03/albanese-chalmers-victorian-election-budget/107455060"
+          },
+          "b": "Treasurer Jim Chalmers said the government takes the Victorian result as a warning and will respond with humility, a softer line than Albanese's insistence that it was mostly about state issues. Opposition Leader Angus Taylor says voters are coming for Albanese next, and a post election poll had Taylor ahead as preferred PM 45 to 37. The pressure lands as weak growth figures and the cost of living squeeze dominate the government's summer.",
+          "w": "The gap between the PM and his Treasurer is worth watching ahead of the mid year budget update, where spending and cost of living choices will be made."
+        },
+        {
+          "h": "Jess Wilson names her Victorian cabinet and scraps the equality and climate portfolios",
+          "s": {
+            "t": "The Nightly",
+            "u": "https://thenightly.com.au/australia/victoria/victorian-premier-jess-wilson-scraps-equality-portfolio-in-crackdown-on-ministerial-title-inflation-c-23247853"
+          },
+          "b": "Victoria's new premier unveiled her Liberal and Nationals ministry on Thursday, dropping the equality and climate action titles in what she called a crackdown on ministerial title inflation. Wilson will also be Treasurer, Matthew Guy takes transport and local government, and Attorney General James Newbury leads a law and order push. The plan includes 3,000 extra police, adult crime adult time laws and a one strike rule for bail.",
+          "w": "A tough on crime agenda in Australia's second biggest state will be a test case for whether the Coalition's pitch can work federally."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Sportsbet has made Angus Taylor the $2 favourite to be the next prime minister after the Victorian result.",
+          "t": "news24",
+          "u": "https://www.news24.com.au/politics/australian-politics/albanese-loses-favourite-status-as-punters-turn-on-pm-as-string-of-unexpected-contenders-emerge/news-story/26410289d6d199d7b97547af8d6f47f2?nk=4197311975d03edfc102c284045f0c88-1796265953"
+        },
+        {
+          "x": "The premier's office says the new ministry will focus on reducing crime, lowering costs and a government that works.",
+          "t": "Vic Premier",
+          "u": "https://www.premier.vic.gov.au/new-liberal-and-nationals-team-ready-deliver-government-works"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Gold Fields sweetens its Northern Star bid with more cash",
+          "s": {
+            "t": "Mining Weekly",
+            "u": "https://www.miningweekly.com/article/northern-star-says-no-view-yet-on-gold-fields-revised-256bn-offer-2026-12-03"
+          },
+          "b": "South Africa's Gold Fields has put up a revised, non binding offer of 0.3125 Gold Fields shares plus A$9.75 cash for each Northern Star share, up from A$7.25 cash. That values Northern Star at about A$26.83 a share, or roughly A$38.5 billion, a 10.8% premium to Wednesday's close. Northern Star's board, which unanimously rejected the first approach in September, says it hasn't formed a view yet, while activist investor Elliott is reportedly pushing for talks.",
+          "w": "It would be one of the biggest takeovers of an Australian miner ever, and would hand control of a major Aussie gold producer to an offshore company."
+        },
+        {
+          "h": "ASX 200 climbs to 9,121 as miners keep the run going",
+          "s": {
+            "t": "ad hoc news",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-asx-200-closes-0-61-prozent-higher-as-materials-lead/70605160"
+          },
+          "b": "The ASX 200 rose 0.61% or about 55 points on Thursday to 9,121.6, led by materials, tech and financials, while healthcare lagged. Gold stocks jumped 2.5% as a group, helped by Northern Star. The index now sits about 1.6% below its August record high.",
+          "w": "Six straight days of gains is a strong rebound for super balances, though the weak economy means the rally rests heavily on commodity prices."
+        },
+        {
+          "h": "CommBank economists say a 2027 recession can't be ruled out",
+          "s": {
+            "t": "CommBank",
+            "u": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-will-australia-start-2027-in-recession.html"
+          },
+          "b": "Australia's biggest bank says a recession next year is a plausible scenario, though its economists still expect the country to avoid one. They see annual growth slowing from 1.9% to around 1% by mid 2027 and unemployment rising from 4.7% to a peak of 5.1% at the end of 2027. Weak household spending, which makes up about 60% of the economy, is the main risk, and CBA still thinks the RBA's next move will be a cut, just not soon.",
+          "w": "With rates at 4.85%, a sharper slowdown would mean more job losses and pressure on the RBA to reverse its hikes sooner."
+        },
+        {
+          "h": "David Jones stores start closing on 19 December, including Woden",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+          },
+          "b": "Receivers for the department store chain will start shutting underperforming stores on 19 December, with Canberra's Woden and Perth's Garden City first. In all 19 stores are slated to close, and about 1,689 directly employed staff have been told their jobs end on 30 December. Reports say seven more closures are being considered, which would shrink the chain to 12 stores.",
+          "w": "Closures right before Christmas show how hard rate rises are hitting discretionary retail, and Canberra shoppers lose a major anchor store at Westfield Woden."
+        }
+      ],
+      "quick": [
+        {
+          "x": "All eight banks tracked in one preview expect the RBA to keep rates at 4.85% on Tuesday.",
+          "t": "FinChiefs",
+          "u": "https://finchiefs.com/central-banks/reserve-bank-of-australia/meetings/2026-12-08"
+        },
+        {
+          "x": "The Aussie dollar slipped below US66.5 cents as soft GDP data and the chance of US rate hikes favoured the greenback.",
+          "t": "Tradingpedia",
+          "u": "https://www.tradingpedia.com/2026/12/03/aud-usd-slips-below-0-6650-on-soft-gdp-and-fed-gap/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Post quantum cryptography",
+    "body": "Most online security, from bank logins to Bitcoin wallets, relies on maths problems that ordinary computers would take billions of years to solve. A big enough quantum computer could, in theory, solve some of them quickly, breaking that protection. Post quantum cryptography means new encryption methods built on different maths that quantum computers aren't expected to crack. No quantum computer powerful enough exists yet, but governments want systems switched early because data stolen today could be decrypted later. That long term worry is why a fresh NSA warning was enough to knock Bitcoin hard this week."
+  },
+  "ahead": [
+    {
+      "d": "Sat 5 Dec",
+      "e": "US November jobs report (Friday US time)"
+    },
+    {
+      "d": "Sun 6 Dec",
+      "e": "Deadline for Gadi Eisenkot to form an Israeli government; NeurIPS, a top global AI conference, opens in Sydney (6 to 12 Dec)"
+    },
+    {
+      "d": "Mon 7 Dec",
+      "e": "Peet shareholders vote on Ingenia's takeover"
+    },
+    {
+      "d": "Tue 8 Dec",
+      "e": "RBA cash rate decision at 2.30pm AEDT"
+    },
+    {
+      "d": "Thu 10 Dec",
+      "e": "US Federal Reserve rate decision; one year since the under 16 social media ban began"
+    },
+    {
+      "d": "Tue 15 Dec",
+      "e": "G20 leaders' summit at Trump's Doral resort in Miami (14 to 15 Dec US time)"
+    }
+  ]
+}
