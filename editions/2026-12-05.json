@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-05",
+  "edition": "Saturday 5 December 2026",
+  "lede": [
+    "Wall Street sank on Friday as a surprise loss of 6,000 US jobs in November and a report that OpenAI is running 20% behind its revenue target sparked a fresh AI selloff, with the Nasdaq down about 2.3%.",
+    "Treasurer Jim Chalmers is preparing substantial spending cuts for the mid year budget update as weaker income tax receipts threaten a hit of around $14 billion.",
+    "At least 62 people have been killed in riots across Indonesia's Papua region, just to Australia's north, with more than 11,000 residents evacuated."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "9,161.9",
+      "note": "Close on Fri 4 Dec, up 0.44% for a seventh straight gain and its highest since August"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$91.63",
+      "note": "Settle on Fri 4 Dec US time, down 1.4% on a weak US jobs report and rising stockpiles"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "0.6625",
+      "note": "Around US66.3 cents in Asian trade on Fri 4 Dec, near an 11 month low as the Fed looks set to hike"
+    },
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "As at Fri 4 Dec; markets price a 97% chance of a hold on Tue 8 Dec"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Riots in Indonesia's Papua kill at least 62",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+          },
+          "b": "Indonesian police said on Friday at least 62 people have died in unrest across the Papua region since Tuesday, including 54 civilians, 13 police and two soldiers. The violence followed rallies marking the 1 December anniversary of Papua's 1961 independence declaration, and was fuelled by false rumours that Papuan students had been killed in Sulawesi. The town of Wamena was worst hit with 39 deaths, more than 11,000 people have been evacuated and about 1,900 extra police have been flown in.",
+          "w": "Papua sits right next to Papua New Guinea, so instability there matters for Australia's closest neighbourhood and for our delicate relationship with Jakarta, which is very sensitive to any foreign comment on Papuan independence."
+        },
+        {
+          "h": "Iran claims three more tankers hit mines in Hormuz, but the US says the lanes are clear",
+          "s": {
+            "t": "AP via Daily Herald",
+            "u": "https://www.dailyherald.com/2026/12/04/iran-tankers-mines-strait-of-hormuz-mideast-news/"
+          },
+          "b": "Iran's Revolutionary Guard navy claimed on Friday that three oil tankers struck naval mines overnight near Oman's Musandam peninsula, without naming any of the ships. It made an almost identical claim on Tuesday that a US official called false, and US Central Command says the main shipping lanes remain free of mines. Meanwhile the US blockade of Iranian ports has now turned back 163 vessels, and Tehran insists its seven conditions for reopening the strait are not negotiable.",
+          "w": "Markets are starting to shrug off Iran's claims, with oil falling for a second day, but the strait is still effectively shut and fuel prices remain well above prewar levels."
+        },
+        {
+          "h": "Russia's daylight drone blitz on Kyiv draws a German response",
+          "s": {
+            "t": "Arab News",
+            "u": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161"
+          },
+          "b": "After three days of heavy daytime drone and missile strikes on Kyiv, Germany has promised more air defence missiles and summoned Russia's ambassador over damage to its embassy. At least eight people were killed across Ukraine on Thursday, while Ukraine fired hundreds of drones into Russia overnight. Moscow also summoned the UK and French ambassadors over an alleged leaked call that both countries say is fake.",
+          "w": "The tit for tat summoning of diplomats shows the war's diplomacy is hardening, not softening, heading into winter, which keeps European defence spending and energy markets on edge."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Markets now see a near certain quarter point US rate hike at the Fed's 8 to 9 December meeting, with the OECD tipping another early in 2027.",
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-rates-december-132958300.html"
+        },
+        {
+          "x": "Iran is struggling to break the US naval grip on the Strait of Hormuz despite stepping up attacks on cargo ships, according to a Washington Post analysis.",
+          "t": "Washington Post",
+          "u": "https://washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "OpenAI reportedly 20% behind its revenue target, sparking an AI selloff",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+          },
+          "b": "The Wall Street Journal reported that OpenAI ended November with about US$50 billion in annualised revenue, roughly flat since September and nearly 20% short of its internal fourth quarter plan. It blamed a lukewarm reception for the GPT 6.2 model released in mid November, and said a planned US$30 billion funding round has shrunk to a hard to close US$20 billion. OpenAI says its advertising business is scaling fast. Chip and cloud stocks tumbled and SoftBank, a big OpenAI backer, fell 7% in Tokyo.",
+          "w": "OpenAI's growth underpins hundreds of billions in data centre and chip spending, so any sign of a slowdown hits the whole AI trade, including Australian data centre and energy plays."
+        },
+        {
+          "h": "Nvidia drops nearly 8% on a report it will file its quarterly accounts late",
+          "s": {
+            "t": "Benzinga",
+            "u": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+          },
+          "b": "Nvidia shares slid about 7.7% to US$138.92 on Friday after a Semafor reporter said the company would miss the deadline for its 10Q, the detailed quarterly report US listed firms must lodge with the regulator. That wiped roughly US$281 billion off its value. Nvidia had not confirmed the report, and its finance chief previously said it expected to file on time.",
+          "w": "A late filing can hint at accounting or legal issues, and it comes a day after Nvidia's boss admitted chips are being smuggled into China, so investors are nervous about the world's most important AI company."
+        },
+        {
+          "h": "Anthropic fast tracked into the Nasdaq 100",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+          },
+          "b": "Nasdaq says Anthropic, which listed in November, will join the Nasdaq 100 before trading on 21 December under fast entry rules for big new listings. JPMorgan estimates index funds will need to buy more than US$12 billion of its shares, with an initial weighting of about 0.8%. Its shares jumped 8% to US$121.04 on the news and held up better than rivals in Friday's selloff.",
+          "w": "Many Australians own the Nasdaq 100 through ETFs and super funds, so they will soon automatically own a slice of a major AI lab."
+        },
+        {
+          "h": "King Charles launches voluntary AI principles with big tech",
+          "s": {
+            "t": "Bloomberg",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails"
+          },
+          "b": "At a Buckingham Palace reception on Friday the King unveiled the Dumfries House Principles, ten voluntary guidelines for human centred AI developed with firms including Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon. He warned there is little time to lose on AI safety. The principles carry no legal force and reports differ on whether any company formally signed up.",
+          "w": "It shows the push for AI guardrails shifting toward soft, voluntary pledges rather than hard law, a debate Australia is also having over its own AI rules."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Bitcoin fell below US$50,000 for the first time since August 2024 as the NSA's quantum computing warning kept rattling crypto markets.",
+          "t": "Fox Business",
+          "u": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "x": "US stocks closed lower on Friday with the Dow down 0.78% and the tech heavy Nasdaq down 2.37%.",
+          "t": "Investing.com",
+          "u": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Chalmers flags substantial cuts as a $14bn tax hole opens",
+          "s": {
+            "t": "Crikey",
+            "u": "https://www.crikey.com.au/2026/12/04/jim-chalmers-myefo-cuts-tax-take-albanese-future-bondi-anniversary/"
+          },
+          "b": "The Treasurer has signalled the mid year budget update, known as MYEFO and due in mid December, will include substantial cuts in at least half a dozen areas. Weaker income tax receipts could worsen deficits by about $14 billion over four years, and Chalmers says any new spending will be more than offset by savings. Reports suggest some infrastructure projects will be delayed and green energy subsidies trimmed, with cuts aimed at overheated sectors like construction.",
+          "w": "With inflation at 4.9% and the RBA's cash rate at 4.85%, the government is trying to show it is not adding fuel to prices, even as backbenchers demand a policy reset after the Victorian wipeout."
+        },
+        {
+          "h": "Albanese says Labor is 'not complacent' and turns fire on the Coalition over the EU trade deal",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020"
+          },
+          "b": "The PM said on Friday there are lessons to learn from Victoria and the government is not complacent about the next election. He declined to comment on reported MYEFO cuts. He attacked Angus Taylor and Matt Canavan after the Coalition pushed back on ratifying the EU Australia free trade agreement, saying a party that claims to back exports should not oppose it.",
+          "w": "The EU deal would cut tariffs on Australian farm goods into a market of about 450 million people, and Labor wants to turn the debate back to economic credentials after a bruising fortnight."
+        },
+        {
+          "h": "Jess Wilson's cabinet sworn in, with parliament back before Christmas",
+          "s": {
+            "t": "ABC",
+            "u": "https://abc.net.au/news/2026-12-04/jess-wilson-cabinet-sworn-in-government-hosue/107460368"
+          },
+          "b": "Victoria's new Coalition ministry was sworn in at Government House on Friday, with Danny O'Brien as Deputy Premier and roads minister. Parliament will sit for four days from 21 December so Wilson can pass tougher crime, bail and sentencing laws before Christmas. O'Brien confirmed the government will scrap the planned transmission line through western and northern Victoria.",
+          "w": "Dumping that transmission line could slow the state's switch to renewables, and how fast Wilson moves will shape the federal Coalition's pitch for 2028."
+        },
+        {
+          "h": "Bondi marks a year since the attack with 6,000 lights",
+          "s": {
+            "t": "Reuters via KFGO",
+            "u": "https://kfgo.com/2026/12/04/thousands-of-lights-illuminate-bondi-beach-attack-site-for-first-anniversary/"
+          },
+          "b": "A display of more than 6,000 solar candles in clay pots opened at Archer Park in Bondi on Friday ahead of the first anniversary of the 14 December 2025 attack, in which 15 people were killed. Survivors, first responders and schools made the vessels over more than 100 workshops. The PM urged people attending commemorations to follow the advice of authorities, and Angus Taylor issued a statement at the start of Hanukkah.",
+          "w": "The anniversary falls during Hanukkah and amid security warnings, keeping antisemitism and community safety high on the national agenda."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The main community gathering, A Moment for Bondi, will be held at Dolphin Court near Bondi Pavilion at 6pm on 14 December.",
+          "t": "NSW Government",
+          "u": "https://www.nsw.gov.au/nsw-government/bondi-beach-attack"
+        },
+        {
+          "x": "Labor senator Michelle Ananda-Rajah has called the caucus 'dangerously acquiescent' and urged a policy reset in the budget update.",
+          "t": "SBS",
+          "u": "https://www.sbs.com.au/news/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/wn0skp0sr"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "ASX 200 notches a seventh straight gain, its longest run in three years",
+          "s": {
+            "t": "Investing.com",
+            "u": "https://investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-044-5066164"
+          },
+          "b": "The ASX 200 rose 0.44% on Friday to 9,161.9, its highest close since early August and about 1.5% below its record. The index gained about 3.7% for the week. Healthcare led on Friday, with CSL up 3.05% to $196, while gold and copper prices kept miners firm.",
+          "w": "The rally came before Wall Street's AI slump and weak US jobs data, so local shares may open softer on Monday."
+        },
+        {
+          "h": "RBA set to hold on Tuesday as the Fed heads the other way",
+          "s": {
+            "t": "FXStreet",
+            "u": "https://www.fxstreet.com/news/australian-dollar-struggles-below-06650-vs-bullish-usd-amid-fed-rba-divergence-202612030204"
+          },
+          "b": "Markets put a 97% chance on the Reserve Bank keeping the cash rate at 4.85% at 2:30pm AEDT on Tuesday, after weak 0.3% GDP growth. All four big banks expect a hold, though ANZ still sees some risk of a hike. The US Fed, by contrast, is almost certain to raise rates the next day, which has pushed the Aussie dollar to around US66 cents.",
+          "w": "When US rates rise and ours don't, money flows to the US dollar, making imports and overseas travel dearer for Australians and adding to inflation."
+        },
+        {
+          "h": "Maronan Metals soars 66% on a recommended cash takeover",
+          "s": {
+            "t": "Listcorp",
+            "u": "https://www.listcorp.com/asx/mma/maronan-metals-limited/news/maronan-metals-recommends-all-cash-takeover-offer-3447488.html"
+          },
+          "b": "Maronan's board has backed an unconditional all cash takeover at 63 cents a share from its biggest shareholder, Kinterra. Kinterra says the price is best and final unless a rival bid emerges, and the offer is expected to open on 18 December for at least a month. The shares jumped about 66% to match the offer.",
+          "w": "It is another sign that strong metal prices are pulling buyers into Australian mining, from small explorers right up to the Gold Fields bid for Northern Star."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Citi expects Northern Star to sell assets in coming months, backing its board's stand on price against Gold Fields, with the shares up 14.4% for the week.",
+          "t": "Market Index",
+          "u": "https://marketindex.com.au/news/asx-200-live-today-friday-4th-december"
+        },
+        {
+          "x": "Brent crude fell 1.4% to settle at US$91.63 a barrel on Friday, finishing the week lower on thin trade and expectations of a 2027 supply surplus.",
+          "t": "Rigzone",
+          "u": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Index inclusion and passive buying",
+    "body": "A share index like the ASX 200 or Nasdaq 100 is a list of companies used to track a market. Passive funds, such as ETFs and many super fund options, simply copy an index rather than picking stocks. So when a company is added, those funds must buy its shares on the same day, whatever the price. That forced demand, estimated at over US$12 billion for Anthropic, often lifts a stock before it joins, though it can fade once the buying is done."
+  },
+  "ahead": [
+    {
+      "d": "Sun 6 Dec",
+      "e": "Chabad Bondi's We Are One gathering, with up to 15,000 expected"
+    },
+    {
+      "d": "Tue 8 Dec",
+      "e": "RBA interest rate decision at 2:30pm AEDT, with a hold at 4.85% expected"
+    },
+    {
+      "d": "Thu 10 Dec",
+      "e": "US Federal Reserve decision around 6am AEDT, with a quarter point hike to 4.00 to 4.25% expected"
+    },
+    {
+      "d": "Sat 12 Dec",
+      "e": "Nasdaq publishes its full annual Nasdaq 100 reshuffle after the US Friday close"
+    },
+    {
+      "d": "Mon 14 Dec",
+      "e": "First anniversary of the Bondi attack, with A Moment for Bondi at 6pm"
+    }
+  ]
+}
