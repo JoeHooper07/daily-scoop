@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-07",
+ "edition": "Monday 7 December 2026",
+ "lede": [
+  "Gadi Eisenkot told Israel's president on Sunday he has formed a government, setting up a Knesset vote within a week that could end Benjamin Netanyahu's time as prime minister.",
+  "Labor's primary vote has crashed to 25% in the latest Resolve poll, behind both the Coalition and One Nation on 26%, piling pressure on Anthony Albanese before the budget update on Friday.",
+  "Bitcoin hit its lowest level since early 2024 near US$40,800 over the weekend as AI and quantum fears about encryption spooked crypto markets, ahead of the RBA's decision tomorrow."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "As at Mon 7 Dec; decision Tue 8 Dec at 2:30pm AEDT, with all four major banks tipping a hold"
+  },
+  {
+   "label": "ASX 200",
+   "value": "9,161.9",
+   "note": "Close on Fri 4 Dec; SPI futures pointed to a 23 point (0.25%) rise at Monday's open"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "about US$46,000",
+   "note": "As at Sun 6 Dec, a rebound after touching about US$40,800 on Sat 5 Dec, its lowest since early 2024"
+  },
+  {
+   "label": "Nasdaq (Friday)",
+   "value": "down 2.4%",
+   "note": "Fri 4 Dec US time, led by Nvidia falling almost 8%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Eisenkot says he has a government, putting Netanyahu on the brink",
+     "s": {
+      "t": "Time",
+      "u": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+     },
+     "b": "With under three hours left on his mandate, Gadi Eisenkot told President Isaac Herzog on Sunday that he has formed a government built on four parties. It would be a minority government that relies on outside support from Arab led parties, and it must now win a confidence vote in the Knesset within a week, possibly as soon as Monday. Netanyahu stays in office until then, and his Likud party is urging MPs to vote it down and calling for a national unity government instead.",
+     "w": "A change of leader in Israel in the middle of a regional war with Iran could reshape Middle East policy, with flow on effects for oil prices and Australia's diplomatic positions."
+    },
+    {
+     "h": "Iran claims more tankers hit mines in Hormuz while the US says the lanes are clear",
+     "s": {
+      "t": "The National",
+      "u": "https://thenationalnews.com/news/mena/2026/12/06/live-iran-war-tankers-fire-hormuz"
+     },
+     "b": "Iran's Revolutionary Guards now claim five tankers exploded or caught fire after hitting mines on what Tehran calls unauthorised routes through the Strait of Hormuz. The US says its forces have cleared the internationally recognised shipping lanes and that more than 4,000 commercial ships have crossed under American protection. The claims could not be independently verified, and Britain's MI6 chief warned last week that Iran's grip on the strait could restart the wider war.",
+     "w": "About a fifth of the world's oil normally passes through Hormuz, so every new attack feeds into the petrol prices Australians pay."
+    },
+    {
+     "h": "CIA chief says Russia won't end the war this winter",
+     "s": {
+      "t": "PBS NewsHour",
+      "u": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran"
+     },
+     "b": "CIA Director John Ratcliffe said on the weekend that Vladimir Putin is unlikely to end the war in Ukraine this winter, arguing Moscow wants to see whether Ukraine can survive another cold season first. He also backed President Trump's strategy of patience on Iran, saying Tehran's oil revenue will run out by the end of the year. It comes days after the US, Europe and Ukraine said they were ready for talks and asked Russia to name a date.",
+     "w": "A frank US intelligence read that peace is months away cools hopes of a quick deal, which keeps pressure on energy and grain markets."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Zelensky says Ukraine could accept a ceasefire on the current front line, but not a deal that makes Kyiv pay for the war's end, and urged Trump to lean harder on Putin.",
+     "t": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/92187"
+    },
+    {
+     "x": "Japan says it is staying on alert after Chinese military aircraft patrolled over the East China Sea, as the long running row over Taiwan continues.",
+     "t": "Taipei Times",
+     "u": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868852"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "Bitcoin slumps to near US$40,800, its lowest since early 2024",
+     "s": {
+      "t": "CoinReporter",
+      "u": "https://www.coinreporter.io/2026/12/bitcoin-plunges-41666-lowest-since-february-2024-3-6-billion-liquidated/"
+     },
+     "b": "Bitcoin fell to about US$40,800 on Saturday, capping a four day slide of nearly 30%, before bouncing back to around US$46,000 on Sunday. A late Friday plunge wiped out about US$3.6 billion of leveraged bets in 24 hours. The selling was fuelled by fears that AI could crack the maths protecting crypto, plus an unverified online rumour about an OpenAI breakthrough that the company has not confirmed.",
+     "w": "Bitcoin is now about two thirds below its October 2025 peak, a reminder of how fast speculative assets can unwind when confidence breaks."
+    },
+    {
+     "h": "OpenAI and Anthropic say new encryption weaknesses are not an immediate threat",
+     "s": {
+      "t": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+     },
+     "b": "In a rare joint statement, the two AI rivals said testing of unreleased models turned up weaknesses in some widely used internet cryptography, and they have shared the findings with US officials. They say the flaws pose no immediate risk to the public but are moving their own upgrade to stronger encryption forward to the first half of 2027. Google, Microsoft, Apple and others have backed the US government's call to switch to new quantum resistant standards.",
+     "w": "Banks, governments and businesses in Australia rely on the same encryption, so expect a faster, costly push to upgrade security systems."
+    },
+    {
+     "h": "Report says Commerce chief Lutnick stalled dozens of Nvidia smuggling probes",
+     "s": {
+      "t": "Stock Analysis",
+      "u": "https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/"
+     },
+     "b": "CBS News reported that Commerce Secretary Howard Lutnick and his deputies held up 50 to 60 investigations into Nvidia chips being smuggled to China, to the point that frustrated investigators took leads to the FBI. Lutnick's office says the claims are completely false. The Senate Banking Committee has authorised a subpoena for him, and Nvidia shares fell almost 8% on Friday after boss Jensen Huang's testimony to Congress.",
+     "w": "US export controls on AI chips shape the global tech race, and doubts about enforcement add to pressure on Nvidia, the market's biggest AI bellwether."
+    },
+    {
+     "h": "Meta removed 1.5 million Australian under 16 accounts in the ban's first year",
+     "s": {
+      "t": "MLQ",
+      "u": "https://mlq.ai/news/meta-says-it-removed-over-15m-under-16-accounts-in-first-year-of-australias-social-media-ban/"
+     },
+     "b": "Ahead of Thursday's first anniversary of Australia's social media age ban, Meta says it removed about 1.5 million Facebook and Instagram accounts belonging to under 16s, over a million of them on Instagram. An eSafety evaluation found 81.5% of under 16s still used social media in some form in March, down from 85.9% before the ban. eSafety is still investigating Facebook, Instagram, Snapchat, TikTok and YouTube over compliance.",
+     "w": "Other countries are watching Australia's world first law closely, and the evidence so far suggests it has cut usage only modestly."
+    }
+   ],
+   "quick": [
+    {
+     "x": "NeurIPS, one of the world's biggest AI research conferences, is running at the International Convention Centre in Sydney until 12 December.",
+     "t": "NeurIPS",
+     "u": "https://neurips.cc/virtual/2026/loc/sydney/index.html"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Labor crashes to 25% in Resolve as Taylor's Coalition edges ahead",
+     "s": {
+      "t": "Bloomberg",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-06/australia-s-ruling-labor-party-falls-behind-opposition-in-poll"
+     },
+     "b": "The latest Resolve poll has Labor's primary vote down three points to 25%, with the Coalition up four to 26% and One Nation also on 26%. It is Angus Taylor's first lead in that poll since he became Opposition Leader in February. A RedBridge poll for the AFR has One Nation ahead on 28% with both major parties on 25%. Albanese said on Sunday he is committed to leading Labor to the next election, due by May 2028.",
+     "w": "A three way split this close is unusual in Australian politics and makes preference flows, especially between the Coalition and One Nation, decisive."
+    },
+    {
+     "h": "Labor vows to act on the antisemitism royal commission as One Nation pushes a free speech referendum",
+     "s": {
+      "t": "ABC News",
+      "u": "https://www.abc.net.au/news/2026-12-07/federal-politics-live-blog-one-nation-referedum/107468572"
+     },
+     "b": "Assistant Minister Matt Thistlethwaite says the government will act on the antisemitism royal commission's recommendations when they are released next week. The opposition's Julian Leeser called it one of the shortest royal commissions in the nation's history. Separately, One Nation is pushing for a referendum on free speech, which Minister Tanya Plibersek dismissed as a complete distraction.",
+     "w": "The royal commission, set up after last year's Bondi attack, will shape laws on hate speech and social cohesion just as the first anniversary approaches on 14 December."
+    },
+    {
+     "h": "Chalmers locks in Friday for a budget update focused on cuts",
+     "s": {
+      "t": "Bloomberg",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says"
+     },
+     "b": "Treasurer Jim Chalmers says the mid year budget update, known as MYEFO, will be released on Friday 11 December, barring late changes. He says it will focus mainly on savings to help fight inflation, with tax revenue about $14 billion lower than forecast in May over four years. The date also avoids the Bondi anniversary the following Monday.",
+     "w": "Spending cuts help the RBA by cooling demand, but they will land on voters at a moment when Labor's support is already sliding."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Victoria's new Coalition government under Jess Wilson has removed the Progress Pride flag from outside government offices at 1 Treasury Place.",
+     "t": "Star Observer",
+     "u": "https://starobserver.com.au/news/victorian-premier-jess-wilson-removes-progress-pride-flag-from-treasury-place/245722"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "RBA expected to hold at 4.85% in its last call of the year",
+     "s": {
+      "t": "Savings.com.au",
+      "u": "https://www.savings.com.au/news/rba-set-to-hold-cash-rate-after-year-of-five-hikes"
+     },
+     "b": "The Reserve Bank board meets today and tomorrow, with the decision due at 2:30pm AEDT on Tuesday and Governor Michele Bullock speaking at 3:30pm. After five hikes this year, CBA, Westpac, NAB and ANZ all expect no change, and futures pricing last week put the chance of a hold at about 97%. Economists see February, after the full December quarter inflation figures, as the bigger risk for another rise.",
+     "w": "A hold gives mortgage holders a breather over Christmas, but the tone of Bullock's press conference will shape what borrowers expect for 2027."
+    },
+    {
+     "h": "ASX eyes an eighth straight win despite a Wall Street AI rout",
+     "s": {
+      "t": "ABC News",
+      "u": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+     },
+     "b": "Australian shares were set to open higher this morning, chasing an eighth consecutive winning session. That is despite Wall Street falling on Friday, when the S&P 500 lost 1.5% and the Nasdaq 2.4% on a weak US jobs report and a report that OpenAI is running about 20% behind its revenue targets. Nvidia was the biggest drag, down almost 8%.",
+     "w": "The ASX's light exposure to big US tech names has protected it from the AI selloff, with banks and miners doing the heavy lifting."
+    },
+    {
+     "h": "Court finds Woolworths' Prices Dropped deals misled shoppers",
+     "s": {
+      "t": "B&T",
+      "u": "https://www.bandt.com.au/woolworths-ruled-to-have-mislead-consumers-in-prices-dropped-campaign/"
+     },
+     "b": "The Federal Court has ruled Woolworths broke consumer law with its Prices Dropped promotions, finding all 12 sample price tickets tested were misleading. The ACCC showed products were bumped up at least 15% for a short time, then promoted as dropped back to the same or a higher price. Penalties will be decided later, and the ruling follows a similar loss for Coles over its Down Down campaign.",
+     "w": "It is a bad week for Woolworths, coming on top of its huge data breach, and it strengthens the ACCC's hand against supermarket pricing tactics."
+    },
+    {
+     "h": "Premier Investments sinks 12% as sales slide",
+     "s": {
+      "t": "Kalkine",
+      "u": "https://kalkine.com.au/news/retail/premier-investments-asxpmv-shares-slide-1232-on-friday-whats-spooking-investors"
+     },
+     "b": "The owner of Peter Alexander and Smiggle told its AGM that global sales for the first 18 weeks of the half were down 7.5%, even including Black Friday week. Like for like sales fell 5.7%. Its shares closed down 12.32% at $11.89 on Friday.",
+     "w": "It is a fresh sign that rate hikes are hitting discretionary spending, which the RBA watches closely."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Maronan Metals' board has backed an all cash takeover offer at a 56% premium to its 1 December price, with the offer expected to open on 18 December.",
+     "t": "Listcorp",
+     "u": "https://www.listcorp.com/asx/mma/maronan-metals-limited/news/maronan-metals-recommends-all-cash-takeover-offer-3447488.html"
+    },
+    {
+     "x": "Monash IVF says hackers used social engineering to copy patient health data, and Medicare numbers and bank details may also be involved.",
+     "t": "iTnews",
+     "u": "https://www.itnews.com.au/news/monash-ivf-says-hackers-used-social-engineering-to-copy-patient-data-630868"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Liquidation (in leveraged trading)",
+  "body": "Many crypto traders borrow money to make bigger bets, which is called using leverage. If the price moves against them, their own money soon cannot cover the potential loss, so the exchange automatically sells their position to repay the loan. That forced sale is a liquidation. When lots of positions get liquidated at once, the selling pushes prices down further and triggers more liquidations, which is why weekend crypto crashes like this one can be so sudden and steep."
+ },
+ "ahead": [
+  {
+   "d": "Tue 8 Dec",
+   "e": "RBA decision at 2:30pm AEDT, Governor Bullock press conference at 3:30pm"
+  },
+  {
+   "d": "Thu 10 Dec",
+   "e": "US Fed decision around 6am AEDT, with a quarter point hike expected"
+  },
+  {
+   "d": "Thu 10 Dec",
+   "e": "First anniversary of Australia's under 16 social media ban"
+  },
+  {
+   "d": "Fri 11 Dec",
+   "e": "Treasurer Jim Chalmers releases the mid year budget update (MYEFO)"
+  },
+  {
+   "d": "Sat 12 Dec",
+   "e": "NeurIPS AI conference wraps up in Sydney"
+  },
+  {
+   "d": "Sun 13 Dec",
+   "e": "Rough deadline for Israel's Knesset confidence vote on Eisenkot's government"
+  },
+  {
+   "d": "Mon 14 Dec",
+   "e": "First anniversary of the Bondi attack"
+  }
+ ]
+}
