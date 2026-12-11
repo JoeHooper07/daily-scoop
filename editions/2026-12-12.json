@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-12",
+  "edition": "Saturday 12 December 2026",
+  "lede": [
+    "Gadi Eisenkot has been sworn in as Israel's prime minister after a 58 to 50 Knesset vote, sending Benjamin Netanyahu into opposition.",
+    "A wave of cyber attacks on Woolworths, Australia Post, NAB, Bunnings and now David Jones has the National Security Committee meeting, with Anthony Albanese saying an attack is attempted every six minutes.",
+    "Jim Chalmers' mid year budget update trimmed this year's deficit to $25.1 billion but showed bigger deficits later, on the same day the ASX 200 had its worst session since March."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "8,874.8",
+      "note": "Close on Fri 11 Dec, down 2.44%, its worst day since March"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,066",
+      "note": "Up 0.28% on Fri 11 Dec (US time) but down 3.2% for the week"
+    },
+    {
+      "label": "US Fed funds rate",
+      "value": "4.00 to 4.25%",
+      "note": "Raised 0.25 points on Wed 9 Dec, with more hikes pencilled in for 2027"
+    },
+    {
+      "label": "Brent crude",
+      "value": "About US$85",
+      "note": "Down around 5 to 6% on Fri 11 Dec to its lowest since August"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Eisenkot sworn in as Israel's prime minister, ending the Netanyahu era",
+          "s": {
+            "t": "Times of Israel",
+            "u": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+          },
+          "b": "The Knesset backed Gadi Eisenkot's government 58 to 50 on Thursday, with 12 members abstaining or absent, and his cabinet was sworn in straight away. He got over the line with help from ultra Orthodox lawmakers who used to back Netanyahu and the Arab party Ra'am, while the Joint List abstained. Reports say it is the first Israeli government sworn in with less than half the Knesset voting for it.",
+          "w": "A former army chief now runs Israel in the middle of the Iran war, so any shift on Gaza, Iran or the West Bank will ripple through oil prices and Australia's diplomacy in the region."
+        },
+        {
+          "h": "US House votes again to pull troops out of the Iran war",
+          "s": {
+            "t": "Stars and Stripes",
+            "u": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+          },
+          "b": "The House passed a war powers resolution 213 to 208 on Thursday, directing the President to withdraw US forces from hostilities with Iran unless Congress authorises them. It is the fourth such measure to pass the House and the first since Democrats won the midterms. The White House says it lacks the force of law, and the Senate rejected the last one in November.",
+          "w": "Traders read it, plus Israel's change of leader, as a sign the war may wind down, and oil fell sharply on Friday."
+        },
+        {
+          "h": "Oil slides to a four month low on bets the Iran war is easing",
+          "s": {
+            "t": "Gulf News",
+            "u": "https://gulfnews.com/business/energy/oil-prices-plunge-after-trump-says-hopeful-over-iran-talks-1.500428503"
+          },
+          "b": "Brent crude dropped about 5 to 6% on Friday to the mid US$80s, its lowest since August, after Trump said he was hopeful about Iran talks. Analysts described it as the unwinding of a war risk premium. Prices are still well above the roughly US$72 a barrel seen before the war and far below the US$118 peak in March.",
+          "w": "Cheaper crude flows through to petrol prices in Australia within a couple of weeks and takes some heat out of inflation."
+        },
+        {
+          "h": "Putin tells Zelensky to come to Moscow if he wants to talk",
+          "s": {
+            "t": "India TV",
+            "u": "https://www.indiatvnews.com/news/world/let-zelensky-come-to-moscow-his-security-will-be-guaranteed-putin-2026-12-10-1061534"
+          },
+          "b": "At his year end press conference on Thursday, Vladimir Putin said Volodymyr Zelensky could meet him in Moscow and his safety would be guaranteed. Zelensky has so far refused and offered other venues. Putin also agreed in principle to restart three way talks with Ukraine and the United States, but the core demands on both sides remain far apart.",
+          "w": "A Moscow invite is widely seen as a non starter, so a ceasefire still looks distant heading into a hard winter for Ukraine's power grid."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The US Federal Reserve lifted its target rate a quarter point to 4.00 to 4.25% on Wednesday and signalled two more hikes in 2027.",
+          "t": "Stock Analysis",
+          "u": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+        },
+        {
+          "x": "In his first interview as opposition leader, Netanyahu said he would fully back Eisenkot if he chose to strike Iran.",
+          "t": "Times of Israel",
+          "u": "https://www.timesofisrael.com/liveblog_entry/netanyahu-in-first-interview-as-opposition-leader-says-hed-support-eisenkot-striking-iran"
+        },
+        {
+          "x": "Trump hosts G20 leaders at his Doral resort in Miami on 14 and 15 December, with Xi Jinping attending and South Africa barred.",
+          "t": "Foreign Policy",
+          "u": "https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Nvidia will rent, not sell, its newest chips to regional clouds",
+          "s": {
+            "t": "The Register",
+            "u": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+          },
+          "b": "Jensen Huang told a US House committee that Nvidia will keep ownership of systems it supplies to so called regional cloud providers, starting with its Vera Rubin hardware. The aim is to stop chips being resold and smuggled into China, since a provider cannot resell gear it does not own. Customers will face inspections, location checks and end user disclosure, and Huang did not define which providers are covered.",
+          "w": "Bloomberg says Australian operators could be caught, which would change how local AI data centres get their chips and what they pay."
+        },
+        {
+          "h": "Nscale halts a giant Anthropic data centre, sparking an AI selloff",
+          "s": {
+            "t": "Investing.com (Reuters)",
+            "u": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+          },
+          "b": "Nvidia backed Nscale paused construction at its West Virginia campus being built for Anthropic while it hunts for funding, which it expects to land in early 2027. The news, plus rate hike fears, sent the S&P 500 down 2.91% on Thursday and the Dow down more than 1,500 points. Chip stocks bounced about 4% on Friday, but the S&P still lost 3.2% for the week.",
+          "w": "It feeds the worry that the AI building boom depends on borrowed money that is getting harder to raise, and Australian super funds hold plenty of these stocks."
+        },
+        {
+          "h": "Microsoft .NET flaw is being used to break into Australian servers",
+          "s": {
+            "t": "cyber.gov.au",
+            "u": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
+          },
+          "b": "The Australian Signals Directorate issued a critical alert on Thursday about a flaw in Microsoft's .NET Framework, nicknamed NemesIIS, that lets an attacker run code on a web server with one crafted request. It says Australian organisations are being actively exploited and has since issued two more warnings about related Microsoft web server bugs. Patching is urgent, but it will not clean a server that is already compromised.",
+          "w": "Reporting has linked the flaw to this week's wave of hacks on big Australian brands."
+        },
+        {
+          "h": "Google takes its Gemini work agent global and adds Minis",
+          "s": {
+            "t": "Business Standard",
+            "u": "https://www.business-standard.com/technology/tech-news/google-expands-gemini-ai-agent-globally-unveils-minis-for-workplace-tasks-126121000348_1.html"
+          },
+          "b": "Google expanded its Gemini agent for businesses to customers worldwide and launched Minis, small specialised assistants for specific workplace jobs. It also said OpenAI models will become available on the platform in preview from next week.",
+          "w": "Letting rival models run inside Google's platform shows the AI race shifting from who has the best model to who owns the workplace software people use every day."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The Philadelphia semiconductor index jumped 4.24% on Friday as chip stocks rebounded from Thursday's rout.",
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "x": "Dell shares fell 7% on its roughly US$2.5 billion of equipment leases to Nscale.",
+          "t": "Crypto Briefing",
+          "u": "https://cryptobriefing.com/dell-shares-fall-nscale-pauses-data-center/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Mid year budget update: smaller deficit now, bigger ones later",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244"
+          },
+          "b": "Jim Chalmers and Katy Gallagher forecast a $25.1 billion deficit for 2026 to 27, down from $31.5 billion at the May budget, helped by an $8.5 billion tax windfall from strong super returns. Deficits in later years are a combined $32.8 billion bigger as a weaker economy drags on revenue. Growth is tipped to slow to 1.5% this year, with unemployment at 5% rising to 5.25%, and the update includes higher taxes and a freeze on NDIS spending.",
+          "w": "A slowing economy with rising joblessness is the backdrop for the RBA's next move and for Labor's pitch heading toward 2028."
+        },
+        {
+          "h": "Albanese says Australia faces a cyber attack every six minutes",
+          "s": {
+            "t": "Irish Times",
+            "u": "https://www.irishtimes.com/world/australia/2026/12/11/albanese-says-cyberattacks-are-attempted-in-australia-every-six-minutes/"
+          },
+          "b": "The PM told a Sydney press conference on Friday that the National Security Committee of Cabinet had met, and a national coordination mechanism now links federal and state agencies with hit businesses. He blamed AI for making attacks faster and cheaper to run. He promised the next round of privacy laws and legislated AI standards next year.",
+          "w": "Expect tougher rules on how companies store customer data, which could mean new compliance costs and bigger fines after breaches."
+        },
+        {
+          "h": "PM defends $3.5 billion in NDIS savings",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682"
+          },
+          "b": "Albanese pushed back on criticism of $3.5 billion in NDIS savings in the budget update, arguing the scheme has to keep pace with modern times. Agencies have also been told to strip $2 billion out of their budgets from non wage spending, and the Opposition says Defence faces $2 billion of cuts that have not been itemised.",
+          "w": "The NDIS is one of the fastest growing items in the budget, so how hard Labor reins it in will shape the deficit for years."
+        },
+        {
+          "h": "Albanese to press AI bosses on cyber attacks at the G20",
+          "s": {
+            "t": "UPI",
+            "u": "https://www.upi.com/Top_News/World-News/2026/12/11/australia-anthony-albanese-ai-leaders-g20/1701797009025/"
+          },
+          "b": "The PM plans to meet AI company leaders on the sidelines of next week's G20 summit in Miami to discuss AI's role in cyber attacks. He has said he wants tech firms to take more responsibility for how their products are used.",
+          "w": "It is Australia's chance to raise the hacking wave directly with the companies whose tools are being misused."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Home Affairs Minister Tony Burke warned attacks will come thick and fast over summer and said no single attacker is behind the latest incidents.",
+          "t": "CityNews",
+          "u": "https://citynews.com.au/2026/aussies-swept-up-in-global-tidal-wave-of-cyber-attacks/"
+        },
+        {
+          "x": "Kathryn King will be acting eSafety Commissioner for 12 months from 16 January 2027.",
+          "t": "Minister Wells",
+          "u": "https://minister.infrastructure.gov.au/wells/media-release"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "ASX 200 sinks 2.44% in its worst day since March",
+          "s": {
+            "t": "The Library",
+            "u": "https://thelibraryestate.com/australia-markets-closing-report-asx-200-closes-2-44-lower-at-8874-8-as-miners-and-gold-names-lead-the-rout-dec-11-2026/"
+          },
+          "b": "The index fell 221.7 points to 8,874.8 on Friday, following Wall Street's AI selloff and a gloomier budget outlook. Miners and gold stocks led the drop, banks lost about 3%, and only utilities and staples ended higher. The market fell 3.1% across the week.",
+          "w": "Most Australians own shares through super, so a week like this shows up in balances."
+        },
+        {
+          "h": "David Jones hacked as it sets dates to shut its last doomed stores",
+          "s": {
+            "t": "The Next Web",
+            "u": "https://thenextweb.com/news/david-jones-data-breach-customer-information"
+          },
+          "b": "David Jones said on Friday an outsider accessed a customer system holding names, contact details, birth dates and purchase histories, though card details were stored elsewhere. Customers must reset passwords and in store redemption of emailed Rewards vouchers is paused. The chain, in administration since 5 November, also confirmed final closing dates of 28 December, 3 January and 9 January for 14 stores.",
+          "w": "It is one more name on a fast growing breach list, and a reminder to watch for scam messages using your details."
+        },
+        {
+          "h": "NEXTDC courts other suitors after Goodman and Digital Realty grab 19.9%",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/nextdc-deeply-concerned-by-goodman-digital-realtys-push-for-199-stake-0b118d86-3f45-449c-992b-aef59b86f57b/"
+          },
+          "b": "Goodman and US group Digital Realty lifted their joint stake in the data centre operator to 19.9%, the most allowed before a full takeover bid, buying at $12.25 a share. NEXTDC's board says it is deeply concerned, has told them to bid for the whole company, and says it is talking to other possible buyers. Its shares jumped about 17% to $12.10.",
+          "w": "Data centres are the hottest property play in the AI boom, and this fight will test the 19.9% rule meant to protect ordinary shareholders."
+        },
+        {
+          "h": "Woolworths shares slide as online shopping stays down",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/woolworths-shuts-down-online-shopping-after-cyberattack-9b436227-4e82-4c80-acf0-9d1d4209a849/"
+          },
+          "b": "Woolworths closed at $38.96 on Thursday, down from $40.68 on Tuesday, with online shopping and Everyday Rewards still offline and no timeline to restore them. Broker Ord Minnett kept a lighten rating and a $37 target, flagging risk to earnings. Officials say stock is still reaching stores.",
+          "w": "Online is a big and growing slice of supermarket sales, so every week offline costs Woolworths market share to Coles and Aldi."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Bunnings says about 70,000 customer and supplier records were accessed in its breach.",
+          "t": "CityNews",
+          "u": "https://citynews.com.au/2026/aussies-swept-up-in-global-tidal-wave-of-cyber-attacks/"
+        },
+        {
+          "x": "Maronan Metals backed an all cash 63 cent a share takeover offer from Kinterra, due to open on 18 December.",
+          "t": "Listcorp",
+          "u": "https://www.listcorp.com/asx/mma/maronan-metals-limited/news/maronan-metals-recommends-all-cash-takeover-offer-3447488.html"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "War powers resolution",
+    "body": "The US Constitution gives Congress the power to declare war but makes the President commander in chief, and the two have long fought over who decides. The 1973 War Powers Resolution says a President who sends troops into hostilities without approval must tell Congress and pull them out within 60 days unless Congress signs off. Congress can also pass a resolution directing troops to come home, which is what the House did this week on Iran. In practice these votes rarely force a withdrawal because the Senate must agree and Presidents argue the law does not bind them, but they signal how much political support a war still has."
+  },
+  "ahead": [
+    {
+      "d": "Sun 13 Dec",
+      "e": "Netanyahu joins a Saturday night protest in Israel against the new Eisenkot government"
+    },
+    {
+      "d": "Mon 14 Dec",
+      "e": "Xi Jinping's US visit gets under way ahead of the G20"
+    },
+    {
+      "d": "Tue 15 Dec",
+      "e": "G20 leaders' summit opens at Trump National Doral in Miami (14 to 15 Dec US time)"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Kinterra's cash takeover offer for Maronan Metals opens"
+    },
+    {
+      "d": "Sat 19 Dec",
+      "e": "First batch of David Jones stores close for good"
+    },
+    {
+      "d": "Mon 28 Dec",
+      "e": "Seven more David Jones stores close"
+    }
+  ]
+}
