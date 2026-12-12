@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-13",
+  "edition": "Sunday 13 December 2026",
+  "lede": [
+    "Donald Trump says Vladimir Putin has agreed to two short holiday ceasefires in Ukraine and a swap of 3,404 prisoners, though Kyiv has not confirmed the truce and it skips 25 December.",
+    "Anthony Albanese is off to the G20 in Miami to press the bosses of Anthropic, Google and OpenAI over the cyber attack wave, while critics question him being away for the Bondi attack anniversary.",
+    "Ingenia Communities shares crashed about 25% after its last takeover suitor walked away, capping a week in which the ASX 200 lost 3.13%."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Held on Tue 8 Dec, the highest since 2008; next decision in February 2027"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,874.8",
+      "note": "Close on Fri 11 Dec, down 3.13% for the week"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "64.90 US cents",
+      "note": "Fri 11 Dec afternoon, down from 65.94 cents on Thursday"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$84.77",
+      "note": "Settled Fri 11 Dec (US time), down 6% on the day and 7.5% for the week"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Putin agrees to two holiday ceasefires in Ukraine, Trump says",
+          "s": {
+            "t": "Washington Post",
+            "u": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+          },
+          "b": "After a call with Putin, Trump said Russia will pause fighting from 31 December to 2 January and again from 6 to 8 January, which is Orthodox Christmas. He also said both sides have locked in a swap of 3,404 prisoners, half from each country. The Kremlin says the truce was Putin's idea, while Ukraine has not confirmed it. The dates leave out 25 December, now Ukraine's official Christmas, and Trump says he asked Putin to add it.",
+          "w": "Short truces have collapsed before and Putin still rejects a permanent ceasefire, but a prisoner swap this size is a real, if modest, step. Any genuine easing would help Europe's economy and global energy prices that flow through to Australian petrol."
+        },
+        {
+          "h": "Rival rallies fill Tel Aviv as Netanyahu vows to topple Eisenkot",
+          "s": {
+            "t": "Haaretz",
+            "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/netanyahu-era-is-over-thousands-at-tel-aviv-rally-in-support-of-eisenkot/000001a2-6c11-de6e-a7a2-ff5f5ad50000"
+          },
+          "b": "Two days into Gadi Eisenkot's term as prime minister, Netanyahu led supporters on Kaplan Street, the old home of the 2023 judicial overhaul protests, and promised a sustained campaign to bring the new government down. His ally Itamar Ben Gvir threatened to shut the country down. Around 10,000 people rallied for the new government at Hostages Square under a banner of change over hate, and protesters blocked the Ayalon Highway in both directions.",
+          "w": "Eisenkot governs with less than half the Knesset behind him, so street pressure from a former PM could make his coalition fragile right as he handles the Iran war."
+        },
+        {
+          "h": "Xi confirmed for Trump's G20 in Miami as Putin stays home",
+          "s": {
+            "t": "The Hill",
+            "u": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/"
+          },
+          "b": "China says Xi Jinping will be in Miami from 13 to 16 December and give an address on the global economy at the summit at Trump National Doral. A sideline meeting with Trump is expected, which would be their fourth face to face this year. Putin is skipping it and sending foreign minister Sergei Lavrov. It is the first G20 leaders' summit hosted by the US since 2009.",
+          "w": "Markets will watch for any extension of the US China tariff truce, which matters hugely for Australian exporters who sell into China's economy."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Zelensky says he invited Trump to visit Ukraine during a phone call of more than 50 minutes, so he can see the war for himself.",
+          "t": "Yahoo News",
+          "u": "https://www.yahoo.com/news/us/articles/zelenskyy-invites-trump-war-torn-002359978.html"
+        },
+        {
+          "x": "Brent crude fell about 6% on Friday to its lowest settlement since August as traders bet on the Iran war easing after Israel's change of government.",
+          "t": "The Library",
+          "u": "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Anthropic raises its own risk ratings and delays its next big model",
+          "s": {
+            "t": "The Decoder",
+            "u": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+          },
+          "b": "Anthropic updated its risk report, lifting the risk of AI automating AI research from low to uncertain after an internal system called Model 7 got much more capable. It also nudged the risk of catastrophic misalignment, where an AI pursues goals its makers did not intend, from very low to low. Pretraining of its next frontier model is pushed to at least January 2027, and new models will wait 14 days before being used in research.",
+          "w": "It is rare for a leading lab to slow itself down on safety grounds, and it lands just as Albanese prepares to meet Anthropic's boss about cyber attacks."
+        },
+        {
+          "h": "Nvidia's Huang admits chips reached China and apologises for affair",
+          "s": {
+            "t": "Fox Business",
+            "u": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
+          },
+          "b": "In a closed House Intelligence Committee session, Jensen Huang's statement accepted that Nvidia chips were diverted to China and dropped his earlier view that Singapore's Megaspeed was not involved. He apologised for an affair with a former Megaspeed executive, calling it poor judgment about security. Nvidia will now track chip locations with software, inspect regional cloud sites and make them disclose their customers. Megaspeed denies diverting chips.",
+          "w": "The world's most valuable chipmaker is under pressure to police its own customers, and tighter rules could slow AI chip supply to smaller markets, including data centres planned in Australia."
+        },
+        {
+          "h": "Trump orders agencies to plug holes exposed by AI powered hacking",
+          "s": {
+            "t": "Startup Fortune",
+            "u": "https://startupfortune.com/trump-orders-federal-cybersecurity-review-after-ai-fueled-attacks-hit-state-systems/"
+          },
+          "b": "A new national security memo, NSPM 19, gives US civilian agencies 30 days to list every system reachable from the internet and 60 days to start deeper scans of the most critical ones. Unsupported old systems must be removed or replaced within 12 months, and agencies are told to use AI to find and fix weaknesses. The memo comes with no new money.",
+          "w": "Washington is treating AI driven hacking as a national security problem, the same framing Canberra is now using for the attacks on Australian firms."
+        },
+        {
+          "h": "AI assisted attacks hit unemployment systems in 17 US states",
+          "s": {
+            "t": "GovTech",
+            "u": "https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states"
+          },
+          "b": "An official told AP that attackers using AI tools have hit unemployment insurance systems in at least 17 states since 4 December, knocking portals in Maryland, Texas and elsewhere offline. Federal officials say the Maryland attack is now part of a criminal investigation. Some outages have been blamed on maintenance or glitches, so the full picture is still unclear.",
+          "w": "It shows the same pattern Australia is seeing: cheap AI tools let criminals hit many targets at once, and welfare systems are an obvious target."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The Nasdaq rose 1.1% on Friday as chip stocks bounced, but still lost 2.5% over a rough week.",
+          "t": "Eurasia Business News",
+          "u": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+        },
+        {
+          "x": "Nvidia's software tracking plan will be required on servers running its newest Vera Rubin chips at regional cloud providers.",
+          "t": "Engadget",
+          "u": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Albanese heads to the G20 to put AI bosses on notice",
+          "s": {
+            "t": "The New Daily",
+            "u": "https://www.thenewdaily.com.au/news/world/2026/12/12/albanese-g20-cyber-attacks"
+          },
+          "b": "The PM will meet Anthropic's Dario Amodei, Google's Sundar Pichai and OpenAI's Sam Altman on the summit sidelines and tell them to do more so their tools are not fuelling the attacks on Woolworths, Bunnings, NAB, David Jones and government departments. The opposition has criticised the timing because the summit falls on the first anniversary of the Bondi attack, and he will also be dining at Mar a Lago.",
+          "w": "It is the government's first attempt to take the cyber crisis to the companies building the tools, and a test of how much leverage a middle power has over Silicon Valley."
+        },
+        {
+          "h": "Liberals take Essendon and Ivanhoe as Victoria's count wraps up",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108"
+          },
+          "b": "The Liberals won both inner Melbourne seats for the first time since the 1990s, taking the Coalition to 71 of 88 lower house seats with five still in doubt. In Ivanhoe, former Labor minister Anthony Carbines got just 21.1% of first preferences and was overtaken by the Greens. Broadmeadows is still undecided, and the Greens' 19 year old candidate could become one of parliament's youngest MPs. Results should be formally declared by 15 December.",
+          "w": "Labor losing safe seats to both the Liberals and the Greens at once is a warning for federal Labor, which is polling at record lows."
+        },
+        {
+          "h": "Taylor says Chalmers is cooking the books but may back NDIS cuts",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/mid-year-economic-update-unveils-bigger-deficits-until-2027-28-e7ebfce1-c8fd-4f0c-a9d5-b28dca38b328/"
+          },
+          "b": "Opposition Leader Angus Taylor called the mid year budget update a farce and attacked the decision to push back 22 infrastructure projects. Chalmers says it has record net savings of $13.2 billion over four years, mostly from delaying infrastructure and defence spending. Taylor signalled the Coalition could support the $3.5 billion in NDIS savings, while the Greens called the update austerity.",
+          "w": "If the Coalition backs the NDIS savings they will pass easily, which takes some pressure off the budget and possibly off interest rates."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Economists warn the budget update could push the first RBA rate cut out to around August 2027.",
+          "t": "The Nightly",
+          "u": "https://thenightly.com.au/politics/myefo-2026-labors-mid-year-budget-update-could-delay-rba-interest-rate-cuts-until-august-c-23283929"
+        },
+        {
+          "x": "The Coalition's Ivanhoe winner Oscar Lopez beat Labor's Carbines after the Greens leapfrogged Labor on preferences.",
+          "t": "The Poll Bludger",
+          "u": "https://www.pollbludger.net/2026/12/11/victorian-election-preference-distributions-live/"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Ingenia crashes 25% as its last takeover suitor walks",
+          "s": {
+            "t": "Mingtiandi",
+            "u": "https://mingtiandi.com/real-estate/finance/ingenia-shares-tumble-25-as-avid-brookfield-end-three-month-takeover-contest"
+          },
+          "b": "Lifestyle village operator Ingenia Communities sank about 25% on Friday after AVID said it would not lodge a binding offer before Tuesday 15 December. That is when Ingenia's right to walk away from its $713 million deal to buy Perth developer Peet expires, which was a condition of AVID's bid. Warburg Pincus had already dropped its matching $5.60 a share proposal earlier in the week.",
+          "w": "Shareholders who bought expecting a $5.60 payout are now well under water, a reminder that takeover talk is not a takeover until there is a binding offer."
+        },
+        {
+          "h": "Banks lead the ASX 200 to a 3.13% weekly loss",
+          "s": {
+            "t": "Swingfolio",
+            "u": "https://swingfolio.com/daily/2026-12-12/weekend"
+          },
+          "b": "The ASX 200 closed the week at 8,874.8 after Friday's 2.44% drop, its worst day since March. Banks fell 4.77% over the week, and miners also weighed heavily on Friday with materials down almost 4%. The selling followed Wall Street worries about sticky inflation, the Fed's rate hike and the cost of the AI boom.",
+          "w": "Banks and miners make up a big slice of most super funds, so a week like this shows up in balances for millions of Australians."
+        },
+        {
+          "h": "Virgin Australia joins the list of hacked companies",
+          "s": {
+            "t": "Reuters",
+            "u": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+          },
+          "b": "Virgin Australia said an unauthorised party got into names, work emails and job titles of current and former staff and contractors through a third party system used to handle employee queries. The airline says its own systems, customers and flights were not affected, and has not said how many people are involved. It is the latest in a run of breaches that includes Woolworths, where about 14 million customer records were exposed.",
+          "w": "Suppliers and outside software are now a favourite way in, so boards will be pushed to audit every vendor that holds their data."
+        },
+        {
+          "h": "Aussie dollar slides below 65 US cents",
+          "s": {
+            "t": "Morningstar",
+            "u": "https://www.morningstar.com.au/market/asx-market-report"
+          },
+          "b": "The Australian dollar dropped to about 64.90 US cents on Friday afternoon, down from 65.94 cents a day earlier. Investors piled into the US dollar as a safe haven during the global sell off, and the Fed's hike this week makes US assets look more attractive.",
+          "w": "A weaker dollar makes imports and overseas holidays dearer, which can feed inflation and make the RBA's job harder."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Ingenia says it will keep giving AVID access to its books, and a separate Discovery Parks bid for its holiday parks arm expires on 22 December.",
+          "t": "Investing.com",
+          "u": "https://www.investing.com/news/stock-market-news/ingenia-shares-plunge-to-sixyear-low-after-rejecting-720-mln-discovery-parks-bid-5080835"
+        },
+        {
+          "x": "The RBA held the cash rate at 4.85% on Tuesday in its last meeting of 2026, after five hikes this year.",
+          "t": "Forbes Australia",
+          "u": "https://www.forbes.com.au/news/investing/rba-interest-rate-decision-live-tracker/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Reverse break fee",
+    "body": "When two companies agree a deal, they often set a break fee that one side pays if it walks away, to cover the other side's costs and lost time. A normal break fee is paid by the target if it ditches the deal, for example to take a better offer. A reverse break fee runs the other way and is paid by the buyer if it pulls out. Ingenia, as the buyer of Peet, can only walk away for a better offer by paying Peet $10 million, which is why the 15 December deadline mattered so much to AVID's bid."
+  },
+  "ahead": [
+    {
+      "d": "Mon 14 Dec",
+      "e": "First anniversary of the Bondi attack"
+    },
+    {
+      "d": "Tue 15 Dec",
+      "e": "G20 leaders' summit opens at Trump National Doral in Miami (14 to 15 Dec US time)"
+    },
+    {
+      "d": "Tue 15 Dec",
+      "e": "Federal Court considers the Ingenia and Peet scheme; Victorian lower house results due to be declared"
+    },
+    {
+      "d": "Thu 17 Dec",
+      "e": "Bank of England (11pm AEDT) and European Central Bank (just after midnight) announce rate decisions, with hikes expected"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Bank of Japan decision, with a hike to 1.5% widely expected"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Kinterra's cash takeover offer for Maronan Metals opens"
+    },
+    {
+      "d": "Sat 19 Dec",
+      "e": "First batch of David Jones stores close for good"
+    }
+  ]
+}
