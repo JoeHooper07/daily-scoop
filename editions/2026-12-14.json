@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-14",
+  "edition": "Monday 14 December 2026",
+  "lede": [
+    "Labor's primary vote has sunk to a record low 25% in Newspoll, leaving it third behind the Coalition and One Nation, both on 26%.",
+    "Australia pauses at 6:42pm tonight to mark one year since the Bondi terror attack, with Anthony Albanese marking it from the G20 in Miami.",
+    "Xi Jinping has landed in Miami for the G20, where extending the US China trade truce before it expires on 10 January is the real business."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "8,874.8",
+      "note": "Close on Fri 11 Dec; futures pointed 0.3% higher to 8,911 ahead of Monday's open"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "about 64.9 US cents",
+      "note": "Fri 11 Dec, after touching a yearly low of 64.85 cents"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$84.77",
+      "note": "Settled Fri 11 Dec (US time), a four month low after a 6% drop"
+    },
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Unchanged since the 8 Dec meeting; next decision 9 Feb 2027"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Xi lands in Miami as the G20 becomes a Trump and Xi show",
+          "s": {
+            "t": "Latin Times",
+            "u": "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672"
+          },
+          "b": "Xi Jinping arrived in Miami on Sunday (US time) for his fourth face to face meeting with Donald Trump this year, ahead of the G20 leaders' summit at Trump's Doral resort on 14 and 15 December. The US China trade truce runs out on 10 January, and Trump says it will be extended, partly in return for more Chinese soybean purchases. Beijing has not confirmed that, and the White House is playing down expectations of any big announcements.",
+          "w": "China is Australia's biggest customer, so a calmer US China relationship helps demand for our iron ore and other exports. A fresh trade fight would hit the AUD and miners hard."
+        },
+        {
+          "h": "Zelensky backs Trump's holiday truces, but they are short",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+          },
+          "b": "Volodymyr Zelensky says Ukraine supports the holiday ceasefires announced by Trump, confirming what Kyiv had not said by our last edition. The first pause runs from 31 December to 2 January and the second from 6 to 8 January around Orthodox Christmas. Both sides also back a swap of 3,404 prisoners, 1,702 each, agreed at talks in Abu Dhabi, though no firm date has been set.",
+          "w": "These are pauses, not a peace deal, and past holiday truces have often broken down. Any real move toward ending the war would ease pressure on energy and grain prices worldwide."
+        },
+        {
+          "h": "Iran says five tankers hit mines in Hormuz; the US says no",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+          },
+          "b": "Iran's Revolutionary Guard claims five oil tankers struck mines and caught fire in the Strait of Hormuz after using routes it had not approved. US Central Command rejected the claim, saying no ship has hit a mine in the recognised shipping lanes. Iran named none of the vessels, and maritime authorities have not backed up several similar claims in recent weeks.",
+          "w": "About a fifth of the world's oil passes through Hormuz, so even disputed claims can jolt prices. Oil had just fallen to a four month low, which helps Australian petrol prices and inflation."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Two other tankers were attacked on 11 December, one in the Gulf of Aden and one sailing out of Hormuz near Oman.",
+          "t": "Gulf News",
+          "u": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+        },
+        {
+          "x": "Trump told an Israeli outlet he may not decide his next move in the Iran war until 2027.",
+          "t": "CBS News",
+          "u": "https://www.cbsnews.com/us-iran-tensions/"
+        },
+        {
+          "x": "US shares bounced on Friday but the Dow and S&P 500 still lost more than 3% for the week, their second straight weekly fall.",
+          "t": "STL.News",
+          "u": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Foreign hackers reportedly got inside US Cyber Command",
+          "s": {
+            "t": "The Next Web",
+            "u": "https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline"
+          },
+          "b": "NBC News reports that a foreign adversary broke into two internal networks used by US Cyber Command, the military unit meant to defend Pentagon systems. It is not clear what was taken or who did it, and the Pentagon says it has seen no impact on classified networks. In a separate attack the same week, the Pentagon took its software development platforms offline.",
+          "w": "If the US military's own cyber defenders can be breached, it underlines why Australia is pushing AI companies and allies to help with the current hacking wave hitting Woolworths, banks and government."
+        },
+        {
+          "h": "OpenAI launches GPT-6.3 Astra after a flat reception for its last model",
+          "s": {
+            "t": "Fortune",
+            "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+          },
+          "b": "OpenAI released GPT-6.3 Astra on Friday as its new flagship for ChatGPT and its Codex coding tool. It is the first Astra model to take in sound and video directly, and OpenAI says it can work on a task for hours or even more than a day. Sam Altman said it fixes complaints about GPT-6.2, and OpenAI rates it at its top risk level for cybersecurity capability.",
+          "w": "The release lands in the middle of a debate about AI powered hacking, so expect regulators, including in Canberra, to look hard at how these models are rolled out."
+        },
+        {
+          "h": "HashiCorp's Terraform cloud is still down days after a breach",
+          "s": {
+            "t": "BleepingComputer",
+            "u": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+          },
+          "b": "HashiCorp, owned by IBM, suspended its HCP Terraform service on 9 December after finding unauthorised access, and it was still offline more than 72 hours later. Terraform is a popular tool companies use to set up and manage their cloud servers with code. HashiCorp says only a small group of customers was affected and it has not reported any customer data being compromised.",
+          "w": "Many Australian firms run their cloud infrastructure through tools like this, so a breach at a supplier can ripple out to thousands of businesses at once."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Microsoft's Satya Nadella has called for legal limits on the most dangerous AI capabilities, with frontier labs paying the cost of safety.",
+          "t": "TechCrunch",
+          "u": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        },
+        {
+          "x": "US prosecutors have charged a Chinese executive with diverting servers packed with Nvidia chips to China.",
+          "t": "NBC News",
+          "u": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516"
+        },
+        {
+          "x": "A suspected AI assisted hack has knocked unemployment systems offline in at least nine US states, CNN reports.",
+          "t": "CNN via KEYT",
+          "u": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/12/cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Newspoll: Labor falls to a record low 25%, now in third place",
+          "s": {
+            "t": "The New Daily",
+            "u": "https://thenewdaily.com.au/news/politics/australian-politics/2026/12/14/labor-hits-new-low-in-poll"
+          },
+          "b": "The latest Newspoll has Labor's primary vote down two points to 25%, its lowest ever, behind the Coalition (up four to 26%) and One Nation (26%). The Greens hit a record 15%. Angus Taylor leads Anthony Albanese as preferred PM 44% to 39%, and Albanese's net approval has dropped to minus 31.",
+          "w": "A three way split means preferences will decide the next election, and it piles pressure on Labor after a tough budget update and the Victorian wipeout."
+        },
+        {
+          "h": "A national minute's silence for Bondi tonight, with the PM in Miami",
+          "s": {
+            "t": "The Nightly",
+            "u": "https://thenightly.com.au/australia/australian-focus-shifts-to-bondi-massacre-for-national-minute-of-silence-one-year-on-from-hanukkah-massacre-c-23292533"
+          },
+          "b": "Australians are asked to pause at 6:42pm AEDT (3:42pm in WA) today, the moment the Hanukkah attack began a year ago. A national service is being held at Sydney's Great Synagogue, followed by a community tribute near the site. Albanese is marking it from the US with a video message, which some opponents have criticised.",
+          "w": "The anniversary keeps antisemitism and social cohesion at the centre of national politics, and security is tight after ASIO warned of copycat risk."
+        },
+        {
+          "h": "Teen Greens candidate wins Broadmeadows as Labor shrinks to three Victorian seats",
+          "s": {
+            "t": "The Standard",
+            "u": "https://www.standard.net.au/story/9408008/nations-youngest-mp-heralds-new-era-for-greens/"
+          },
+          "b": "Nineteen year old Maryam Nasim has won Broadmeadows for the Greens, making her the youngest person ever elected to an Australian parliament. She came fourth on first preferences, then overtook Labor and beat the Liberal on Labor preferences. It is the Greens' ninth lower house seat, while the Liberals reached 74 of 88 seats and Labor is left with just three.",
+          "w": "Labor losing a working class heartland to the Greens is a warning sign for the federal party in its own inner city and outer suburban seats."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Albanese says he will press Anthropic, Google and OpenAI to give Australia access to their most advanced models to help spot and stop hacks.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
+        },
+        {
+          "x": "The budget update's savings include pausing indexation of NDIS participant plans in 2027-28, along with cuts to climate and research programs.",
+          "t": "InDaily",
+          "u": "https://www.indailysa.com.au/news/just-in/2026/12/11/ndis-climate-research-mini-budget"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Woolworths hack hits WA farmers and remote shoppers",
+          "s": {
+            "t": "ABC News",
+            "u": "https://abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318"
+          },
+          "b": "The Woolworths cyber attack is now hurting suppliers, with WA strawberry growers warning of losses in the hundreds of thousands of dollars; one Manjimup grower says he could be $200,000 out. Pork producers were asked to roughly halve deliveries and some feedlots report cancelled slaughter slots and late payments. With home delivery suspended, one pastoralist drove two days and spent over $800 on fuel to shop in Carnarvon.",
+          "w": "It shows how a cyber attack on one giant retailer flows through the whole food supply chain, and it adds to the case for tougher cyber rules on big companies."
+        },
+        {
+          "h": "Jobs figures on Thursday headline a big data week",
+          "s": {
+            "t": "Westpac IQ",
+            "u": "https://www.westpaciq.com.au/economics/2026/12/australia-and-nz-weekly-14-december-2026-friday-edition"
+          },
+          "b": "The ABS releases November's labour force figures on Thursday at 11:30am, after unemployment rose to 4.9% and employment fell by about 44,000 the month before. Westpac's consumer sentiment survey lands on Tuesday, after the index slumped to 78.2 in November. The RBA has held the cash rate at 4.85% and does not meet again until 9 February.",
+          "w": "Rising unemployment with high interest rates is the squeeze the RBA is watching; a weak jobs number would strengthen the case for cuts next year."
+        },
+        {
+          "h": "Haveli sticks to its $2.75 a share bid for Nuix",
+          "s": {
+            "t": "Grafa",
+            "u": "https://grafa.com/en/news/australia/nuix-maintains-2-75-per-share-buyout-offer"
+          },
+          "b": "US private equity firm Haveli Investments has confirmed it still intends to buy software company Nuix for $2.75 cash a share, about $945 million in total. That is a 73% premium to where Nuix traded before the approach in November. The offer is still non binding, and Haveli's exclusive window to check the books runs until 23 December.",
+          "w": "Private equity keeps hunting cheap ASX tech companies after this year's sell off, and Nuix shareholders could get a big payday if the deal firms up."
+        }
+      ],
+      "quick": [
+        {
+          "x": "ASX futures pointed to a 0.3% rise on Monday after Brent oil sank about 6% to US$84.77 on hopes for Middle East peace.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        },
+        {
+          "x": "The Aussie dollar hit a fresh yearly low of 64.85 US cents on Friday as the US dollar rallied on the Fed's hawkish outlook.",
+          "t": "FXStreet",
+          "u": "https://fxstreet.com/news/aud-usd-price-forecast-downfall-extends-below-06500-as-us-dollar-extends-rally-202612110628"
+        },
+        {
+          "x": "The ACCC found no anti competitive conduct by Ampol, BP, Mobil and Viva Energy after probing diesel prices during the Iran war.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Preferential voting (how you win from fourth)",
+    "body": "In Australian lower house elections you number every candidate in order, and a winner needs more than half the votes. If nobody gets there on first preferences, the candidate with the fewest votes is knocked out and their ballots move to each voter's next choice. This repeats until someone passes 50%. That is how Maryam Nasim won Broadmeadows from fourth place: as others were eliminated, she picked up enough preferences to overtake Labor, then won on Labor's preferences. With Labor, the Coalition and One Nation all near 25% nationally, where minor party preferences flow could decide the next federal election."
+  },
+  "ahead": [
+    {
+      "d": "Mon 14 Dec",
+      "e": "Bondi attack anniversary, national minute's silence at 6:42pm AEDT; First AU's offer for Javelin Minerals closes"
+    },
+    {
+      "d": "Tue 15 Dec",
+      "e": "G20 leaders' summit opens at Trump National Doral in Miami (14 to 15 Dec US time); Westpac consumer sentiment"
+    },
+    {
+      "d": "Wed 16 Dec",
+      "e": "Trump and Xi expected to meet over dinner as the G20 wraps (Tue evening US time)"
+    },
+    {
+      "d": "Thu 17 Dec",
+      "e": "ABS November labour force figures at 11:30am AEDT"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Bank of Japan rate decision, with a hike widely expected"
+    },
+    {
+      "d": "Sat 19 Dec",
+      "e": "First batch of David Jones stores close for good"
+    },
+    {
+      "d": "Wed 23 Dec",
+      "e": "Haveli's exclusive due diligence window on Nuix ends"
+    }
+  ]
+}
