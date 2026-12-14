@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-15",
+  "edition": "Tuesday 15 December 2026",
+  "lede": [
+    "Woolworths says the cyber attack has cost it about $180 million in sales in six days, sending its shares down 4.7% as shelves run short in Queensland, Adelaide, Sydney and Melbourne.",
+    "The G20 opened at Trump's Doral resort with European leaders openly at odds with Trump over Russia's war, a day after Moscow announced three 48 hour holiday truces, now including Christmas.",
+    "In Miami, Anthony Albanese pressed the bosses of Anthropic, OpenAI and Google for Australian access to their most powerful AI models to help fight the wave of hacks."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "8,865.7",
+      "note": "Close on Mon 14 Dec, down 0.1%; energy fell 2.7% while tech rose 1.8%"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "64.58 US cents",
+      "note": "Early Tue 15 Dec, down about 1% overnight and below 65 cents"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$84.78",
+      "note": "Settled Mon 14 Dec (US time), barely changed after Friday's big fall"
+    },
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Held on 8 Dec after five hikes this year; next decision in February 2027"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "G20 opens at Doral with Europe and Trump split over Ukraine",
+          "s": {
+            "t": "Washington Post",
+            "u": "https://washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia"
+          },
+          "b": "The two day G20 leaders' summit began on Monday (US time) at Trump's Doral golf resort near Miami, with leaders from about 35 countries. European leaders condemned Russia's invasion and openly disagreed with Trump, who they said was blaming both sides. Vladimir Putin is joining by video rather than in person, and Trump hosts Xi Jinping for a dinner as the summit wraps, though big US China deals are not expected.",
+          "w": "Trade fights and the Ukraine and Iran wars are the backdrop to slowing growth, which matters for an export reliant economy like ours. Any extension of the US China trade truce before 10 January would be good news for Australian miners."
+        },
+        {
+          "h": "Russia announces three holiday truces, now covering Christmas Eve to Boxing Day",
+          "s": {
+            "t": "CTV News",
+            "u": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/"
+          },
+          "b": "Russia's Defence Ministry said on Monday it would pause fighting during three 48 hour ceasefires: 24 to 26 December, 31 December to 2 January, and 6 to 8 January for Orthodox Christmas. That adds a Christmas pause the earlier Trump announced plan left out. Moscow warned it would respond if Ukraine keeps fighting, and overnight Russia still launched 123 drones, with one hitting the grounds of a hospital in Zaporizhzhia.",
+          "w": "Short truces are a long way from a peace deal, and past holiday pauses have broken down quickly. Still, a steadier war would ease pressure on global energy and grain prices."
+        },
+        {
+          "h": "Iran now claims eight ships hit mines in Hormuz and strikes a base in Kuwait",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+          },
+          "b": "Iran's navy and Revolutionary Guard said eight vessels struck mines in the Strait of Hormuz on Monday, up from the five it claimed at the weekend; the US has denied earlier mine claims. The Guard also said it hit a base in Kuwait that it says guides US drones protecting oil shipments. Trump has turned down Tehran's latest proposal to reopen the strait.",
+          "w": "Hormuz carries about a fifth of the world's oil, and it has been effectively shut for most of the year. Oil steadied overnight, but any escalation would hit Australian petrol prices and inflation."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Wall Street slid on Monday, with the S&P 500 down 1.2% and the Dow losing 494 points as early gains evaporated and banks led the fall.",
+          "t": "BNN Bloomberg",
+          "u": "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+        },
+        {
+          "x": "Trump says the US is seeking a deal for China to refine US owned oil.",
+          "t": "MS NOW",
+          "u": "https://www.ms.now/liveblog/g20-summit-trump-miami-live-updates"
+        },
+        {
+          "x": "South Africa has been left out of the Florida G20 altogether.",
+          "t": "Africanews",
+          "u": "https://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Anthropic shares slip ahead of a huge lockup expiry today",
+          "s": {
+            "t": "Bloomberg",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+          },
+          "b": "Anthropic shares fell about 4% in overnight trading to around US$117, still about 41% above their US$83 float price in November. From Tuesday up to 303 million shares held by insiders and early investors become free to sell, with further unlocks on 5 and 19 January. Positive reviews of OpenAI's new GPT 6.3 Astra model and worries about data centre funding added to the pressure.",
+          "w": "A lockup is the period after a float when insiders cannot sell; when it ends, a wave of selling can hit the price. With AI stocks driving global markets, including the ASX tech sector, how this goes is a test of investor appetite."
+        },
+        {
+          "h": "CrowdStrike says Chinese state hackers used a free AI tool to target 290 organisations",
+          "s": {
+            "t": "Decrypt",
+            "u": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+          },
+          "b": "Security firm CrowdStrike says a China linked group it calls Vapor Panda has used an AI hacking framework named Artex to target about 290 organisations in nearly 60 countries since October. Targets include government agencies in 41 countries plus defence, energy and roughly 100 think tanks. CrowdStrike thinks a single operator ran it with about 200 short prompts, at a compute cost of only a few thousand dollars.",
+          "w": "It shows how AI lowers the cost and skill needed for big hacking campaigns, the same worry behind the attacks on Woolworths and Albanese's push for help from AI firms."
+        },
+        {
+          "h": "Maryland declares a state of emergency over AI driven hacks",
+          "s": {
+            "t": "Maryland Governor",
+            "u": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+          },
+          "b": "Maryland Governor Wes Moore declared a state of emergency after suspected AI driven attacks knocked the state's unemployment insurance system offline. He has deployed National Guard cyber specialists, and a federal criminal investigation is under way. Time reports government systems in at least 17 states have been hit, up from the nine reported late last week.",
+          "w": "Governments everywhere are scrambling to defend old public systems against cheap AI powered attacks, a pressure Australian agencies and Services Australia also face."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Anthropic joins the Nasdaq 100 index before the market opens on 21 December.",
+          "t": "Stock Analysis",
+          "u": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+        },
+        {
+          "x": "Microsoft says several hacking groups, including multiple Chinese ones, have also used the Artex tool.",
+          "t": "Cybersecurity News",
+          "u": "https://cybersecuritynews.com/artex-ai/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Albanese presses AI bosses for access to their most powerful models",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+          },
+          "b": "On the G20 sidelines, Albanese met the heads of Anthropic, OpenAI and Google and asked for Australian access to their frontier AI models, the most capable ones, to help spot and stop attacks. He said the firms had already helped the Australian Signals Directorate. Talks covered secure access to the technology, information sharing with government and safety checks on new models, but no specific deal has been announced.",
+          "w": "With Woolworths, banks and government departments under attack, Canberra wants the same AI defensive tools as the US. The open question is what the companies want in return and how much oversight Australia gets."
+        },
+        {
+          "h": "Nation falls silent for Bondi as the PM marks it from Miami",
+          "s": {
+            "t": "Euronews",
+            "u": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on"
+          },
+          "b": "Crowds at Bondi and around the country held a minute's silence at 6:42pm on Monday, one year after the terror attack. Albanese, at the G20, sent a video message calling it one of the nation's hardest anniversaries and listed new laws on hate speech, doxxing and hate symbols. NSW Premier Chris Minns was asked about the PM's choice to be in Miami instead.",
+          "w": "Albanese's absence feeds a story the Opposition and One Nation are already running, at a time when Labor sits third on 25% in Newspoll."
+        },
+        {
+          "h": "Albanese defends the budget update's savings as critics call it a nothing burger",
+          "s": {
+            "t": "news24",
+            "u": "https://www.news24.com.au/politics/australian-politics/nothing-burger-anthony-albanese-grilled-over-132bn-budget-savings-as-government-spending-rises/news-story/31a1090c5d77c6e795a1f4c8d9d9483f?nk=3bcb470ee63ba353eb23bdb2507ab774-1797240025"
+          },
+          "b": "Speaking in Florida, Albanese called the mid year update a record effort to rein in spending. It lists $13.2 billion in net savings, but only about $300 million lands this financial year and more than $11 billion comes in the final two years. Economist Chris Richardson and Shadow Treasurer Tim Wilson both dismissed it as a nothing burger that will not help the RBA.",
+          "w": "If the budget is not doing much to cool demand, the RBA has to carry the inflation fight alone, which keeps pressure on mortgage rates at 4.85%."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Albanese told the G20 that the wars in Ukraine and the Middle East are fuelling global inflation and called for World Trade Organization reform.",
+          "t": "AAP",
+          "u": "https://aapnews.aap.com.au/news/albanese-arrives-for-talks-with-trump-at-g20-summit"
+        },
+        {
+          "x": "Queensland and NSW have used emergency powers to relax delivery rules so trucks can restock supermarket shelves.",
+          "t": "news24",
+          "u": "https://www.news24.com.au/latest/state-governments-enact-emergency-powers-to-stock-supermarket-shelves/news-story/9f0133b20073e1d21686cedd52b10b52?nk=026c9274a1eca36d37c37b11291438a8-1797200038"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Woolworths puts a number on the hack: $180 million in lost sales",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+          },
+          "b": "Woolworths told the ASX the attack cut sales by about $180 million between 8 and 13 December, $140 million of it from Australian supermarkets. Its shares fell 4.7% to $37.32 on Monday, after losing more than 6% last week. Online shopping is still down with no restart date, and the company says it is insured but has not said how many customers were affected.",
+          "w": "This is now a real economic hit in the busiest trading weeks of the year, and a warning to every big company about cyber resilience."
+        },
+        {
+          "h": "Shoppers warned of a difficult few days as shelves empty",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"
+          },
+          "b": "Woolworths says shortages of meat, groceries, fruit and vegetables are worst in south east Queensland and Adelaide, and are now spreading to Sydney and Melbourne. The problem is its distribution centres in Adelaide and Brisbane, whose systems were taken offline after the attack. The company insists it has plenty of stock; it just cannot move it properly yet.",
+          "w": "Coles and independent grocers stand to pick up customers in the lead up to Christmas, which could show up in their half year results."
+        },
+        {
+          "h": "Founder Wes Maas makes a $1.4 billion bid to take MAAS Group private",
+          "s": {
+            "t": "FNN",
+            "u": "https://www.finnewsnetwork.com.au/archives/finance_news_network6353414.html"
+          },
+          "b": "Wes Maas, chief executive of the Dubbo based contracting and property group, has made a non binding $1.4 billion offer for the roughly 40% of the company he does not already own. A committee of independent directors, excluding Maas, will assess it, and any deal would run as a scheme of arrangement. The shares jumped on the news.",
+          "w": "When an insider bids for their own company, the key question is whether outside shareholders get a fair price, which is why independent directors and usually an expert report are involved."
+        },
+        {
+          "h": "ASX ends flat as energy stocks fall and the Aussie dips below 65 cents",
+          "s": {
+            "t": "The Bull",
+            "u": "https://thebull.com.au/news/asx-200-edges-lower-as-all-ords-looks-for-golden-cross-todays-moves/"
+          },
+          "b": "The ASX 200 slipped 9.1 points, or 0.1%, to 8,865.7 on Monday, failing to bounce after Friday's 2.4% plunge. Energy dropped 2.7%, with Woodside and Santos each down about 3.7%, while tech rose 1.8%. Overnight the Australian dollar fell about 1% to 64.58 US cents.",
+          "w": "A weaker dollar makes imports, including fuel, dearer and can add to inflation, but it helps exporters and the farm sector."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Wall Street's 1.2% fall overnight points to a soft start for the ASX on Tuesday.",
+          "t": "BNN Bloomberg",
+          "u": "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+        },
+        {
+          "x": "The RBA's December hold came with a warning that inflation will stay above 3% for most of 2027.",
+          "t": "Westpac",
+          "u": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Lockup expiry",
+    "body": "When a company floats on the share market, insiders such as founders, staff and early investors usually agree not to sell their shares for a set period, often a few months. This lockup stops a flood of selling right after the float. When it ends, a big batch of shares can suddenly be sold, so traders often sell beforehand, expecting the price to sag. Anthropic's first unlock today covers up to 303 million shares, with more in January. It does not mean insiders will sell, only that they now can."
+  },
+  "ahead": [
+    {
+      "d": "Tue 15 Dec",
+      "e": "Anthropic's first IPO lockup expires; Westpac consumer sentiment"
+    },
+    {
+      "d": "Wed 16 Dec",
+      "e": "G20 wraps in Miami with Trump hosting Xi Jinping for dinner (Tue evening US time)"
+    },
+    {
+      "d": "Thu 17 Dec",
+      "e": "ABS November labour force figures at 11:30am AEDT"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Bank of Japan rate decision, with a hike widely expected"
+    },
+    {
+      "d": "Sat 19 Dec",
+      "e": "First batch of David Jones stores close for good"
+    },
+    {
+      "d": "Mon 21 Dec",
+      "e": "Anthropic joins the Nasdaq 100 index"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "Russia's first 48 hour holiday ceasefire due to begin"
+    }
+  ]
+}
