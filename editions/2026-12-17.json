@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-17",
+  "edition": "Thursday 17 December 2026",
+  "lede": [
+    "Donald Trump and Xi Jinping's Doral dinner ended with talk of chip cooperation but no extension of the US China trade truce that runs out on 10 January.",
+    "The ASX 200 fell 1.3% to a three week low as a Westpac warning on rising bad debts and hefty cyber spending sent the big banks tumbling.",
+    "Four US states have sued nine AI labs including OpenAI, Anthropic, Google and DeepSeek, asking a judge to pause new high risk models until they are proven safe."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "8,721.8",
+      "note": "Close on Wed 16 Dec, down 116.5 points (1.3%) to a three week low as financials fell 3%"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "About 63.9 US cents",
+      "note": "Wed 16 Dec, the lowest level since June 2025, ahead of today's jobs data"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$86.18",
+      "note": "Settled Wed 16 Dec (US time), up US$3.01 (3.6%) in a bounce from four month lows"
+    },
+    {
+      "label": "S&P 500",
+      "value": "6,974.08",
+      "note": "Close on Wed 16 Dec (US time), up 1.2% as chip stocks rebounded"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Trump and Xi talk chips over dinner but leave the trade truce hanging",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+          },
+          "b": "China's state news agency Xinhua says Trump told Xi the US is willing to export more chips to China and that the two agreed to cooperate on chips, without saying which ones or whether export rules will change. The private dinner at Trump's Doral resort ran about two and a half hours, their fourth meeting this year. Xinhua's account made no mention of extending the tariff truce, which expires on 10 January, and none was announced. US trade chief Jamieson Greer had flagged only a short extension as possible.",
+          "w": "The chip talk sits awkwardly with reports this week that Nvidia has paused China sales. If the truce lapses, tariffs could snap back and hit Chinese demand for Australian iron ore."
+        },
+        {
+          "h": "Biggest prisoner swap of the war wraps up in Belarus",
+          "s": {
+            "t": "US News/Reuters",
+            "u": "https://www.usnews.com/news/world/articles/2026-12-16/witkoff-and-kushner-expected-in-belarus-for-final-stage-of-major-russia-ukraine-prisoner-exchange"
+          },
+          "b": "Trump envoys Steve Witkoff and Jared Kushner travelled to Belarus to watch the final stage of a 3,404 person exchange, split evenly between Russian and Ukrainian prisoners. The first 500 from each side were swapped on Tuesday through the Nova Huta border crossing. It is the first publicly reported trip to Belarus by the pair, with Minsk acting as a go between.",
+          "w": "Along with the three holiday truces, the swap is one of the few concrete results of US led talks, which still have not touched the hard questions of territory and security guarantees."
+        },
+        {
+          "h": "Hungary drops its block on Ukraine's last EU membership chapters",
+          "s": {
+            "t": "Euronews",
+            "u": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+          },
+          "b": "At a shortened Ukraine only EU summit in Brussels, Hungarian PM Peter Magyar agreed to conclusions that point to opening Ukraine's and Moldova's remaining negotiating clusters by year's end. The two clusters cover the green agenda and agriculture, and Hungary had blocked them at a technical meeting on Tuesday. A final technical sign off could let talks formally open early next week. The summit was squeezed into one evening because of political turmoil in Spain, and Volodymyr Zelensky attended at the end.",
+          "w": "Opening every cluster is a big symbolic step for Kyiv, though actual membership is still years away and Magyar opposes fast tracking it."
+        },
+        {
+          "h": "Brazil, Canada and Mexico launch their own pact at Trump's G20",
+          "s": {
+            "t": "Geo News",
+            "u": "https://www.geo.tv/latest/695227-brazil-canada-and-mexico-launch-trilateral-alliance-on-trade-and-organised-crime-at-trump-hosted-g20"
+          },
+          "b": "The three countries, all hit by US tariffs, unveiled a cooperation framework covering trade, critical minerals, food security, climate and organised crime. Canada's Mark Carney and Brazil's Lula also announced the start of free trade talks between their two countries. The leaders plan to meet yearly, though they set out no detailed joint measures and did not name the US.",
+          "w": "It is another sign of middle powers hedging against Washington, a balancing act Australia is also running with its own EU trade deal."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Wall Street bounced, with the S&P 500 up 1.2%, the Nasdaq up 1.5% and the Dow up about 200 points as Nvidia and Micron led chip stocks higher.",
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "x": "Iran's Revolutionary Guards claim four tankers were hit by explosions in the Strait of Hormuz on Wednesday, a claim not independently verified.",
+          "t": "This is Beirut",
+          "u": "https://thisisbeirut.com.lb/news/politics/irans-irgc-navy-claims-4-tankers-struck-in-strait-of-hormuz"
+        },
+        {
+          "x": "Two Nepalese UN peacekeepers were killed when Israeli fire struck their position in the Golan, and Israel has reportedly apologised for an inadvertent strike.",
+          "t": "UN News",
+          "u": "https://news.un.org/en/story/2026/12/1169017"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Four US states sue the world's top AI labs over catastrophic risk",
+          "s": {
+            "t": "NPR",
+            "u": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+          },
+          "b": "Kentucky, Rhode Island, New Mexico and New Hampshire filed in federal court in Rhode Island against OpenAI, Anthropic, Meta, Google and SpaceX, plus Chinese developers Alibaba, DeepSeek, Moonshot AI and Z.ai. They allege negligence, public nuisance, an abnormally dangerous activity and breaches of a US children's privacy law. Rather than money, they want training and release of new high risk models halted until shown to be reasonably safe, with independent oversight. OpenAI said it disagrees with the claims and that safety is central to its work.",
+          "w": "With Washington rejecting global AI rules at the G20, states and courts are becoming the main US brake on frontier AI, which could shape the products Australians end up using."
+        },
+        {
+          "h": "Google unveils Gemini Titanium, a hacking hunter for vetted defenders only",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+          },
+          "b": "Google's new model is built purely to find software flaws, test whether they can be exploited and write fixes. Access is limited to a small group of partners such as critical infrastructure operators and allied governments, plus customers of Google's cyber firm Wiz. Google says outside researchers found more than 100 previously unknown flaws, known as zero days, in 48 hours of testing.",
+          "w": "After the Woolworths, TAFE NSW and Legal Aid hacks, tools like this could help defenders, but they also show how fast AI is changing the attack side too."
+        },
+        {
+          "h": "Anthropic lines up about US$17 billion to buy Nvidia chips",
+          "s": {
+            "t": "Finimize",
+            "u": "https://finimize.com/content/anthropic-eyes-17-billion-deal-to-fund-nvidia-chips"
+          },
+          "b": "The Financial Times and Bloomberg report Anthropic is in talks with lenders including Goldman Sachs, Apollo and Blackstone to fund a roughly US$17 billion Nvidia chip purchase. Lenders would rely on Anthropic's credit and hold a claim on the chips, while Nvidia would guarantee up to 25% of their future resale value. Bloomberg says the talks are early and the size could change.",
+          "w": "Debt backed by chips is a growing way to pay for the AI boom, and a test of how much risk chipmakers will carry to keep orders flowing."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Memory maker Micron reports results after the US close on Thursday, with the company guiding to about US$61.5 billion in quarterly revenue.",
+          "t": "Admiral Markets",
+          "u": "https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026"
+        },
+        {
+          "x": "WA has released non binding expectations for data centres, asking developers to supply their own power and water and avoid homes, but industry and the Greens want firmer rules.",
+          "t": "ABC",
+          "u": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Coalition and Greens say Labor is dragging its feet on privacy",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914"
+          },
+          "b": "After a string of hacks, both parties say the government has moved too slowly to update privacy laws written in 1988. Labor points to draft laws released in August with a fair and reasonable test on data collection, a right to erasure and tougher consent rules, and says legislation will come early in 2027. The Greens want the small business exemption scrapped and facial recognition banned, while the Coalition warns against extra compliance costs.",
+          "w": "Rare pressure from both sides makes privacy a likely early fight in 2027, and the outcome will decide how much data companies like Woolworths can hold on you."
+        },
+        {
+          "h": "Labor cuts $3.2 billion from its home battery rebate",
+          "s": {
+            "t": "RenewEconomy",
+            "u": "https://reneweconomy.com.au/home-battery-rebate-slashed-by-3-2-billion-as-labor-returns-focus-to-smaller-systems/"
+          },
+          "b": "The mid year budget update trimmed the Cheaper Home Batteries scheme after take up blew past forecasts, with remaining spending now about $4.2 billion over five years. Discounts for systems over 14 kilowatt hours are being slashed, a scheduled cut to the rebate rate lands on 1 January, and Chris Bowen says the scheme will end in 2030. The Climate Council called the cuts the wrong choice in a cost of living crisis.",
+          "w": "The scheme paid more for bigger batteries, so people bought bigger ones. It is a textbook lesson in how subsidy design drives behaviour and budget blowouts."
+        },
+        {
+          "h": "Victoria's electoral commission refuses One Nation's Melton recount",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-14/one-nation-matthew-katselis-refused-recount-vic-election-melton/107498982"
+          },
+          "b": "One Nation candidate Matthew Katselis had sought a recount, alleging discrepancies at polling booths and an unusually high number of informal votes. Only 154 votes separated the Liberals in second and Labor in third before preferences, which decided who won. Katselis has since congratulated Liberal Jarrod Bingham on taking the seat.",
+          "w": "One Nation already won two lower house seats in Victoria, and tight counts like this show how its rise is reshaping contests that used to be Labor versus Liberal."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Anthony Albanese said the Australian Signals Directorate has not suggested China is behind the recent cyber attacks on Australian businesses.",
+          "t": "ABC",
+          "u": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"
+        },
+        {
+          "x": "Albanese told reporters in Miami the EU trade deal, which drops 98% of EU tariffs on Australian goods, will be signed in Brussels in the first quarter of 2027.",
+          "t": "SBS",
+          "u": "https://www.sbs.com.au/news/article/albanese-confirms-australia-eu-trade-deal-signed-by-march/nnsl3bn1h"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Westpac warning sinks the banks and drags the ASX to a three week low",
+          "s": {
+            "t": "Reuters via Investing.com",
+            "u": "https://investing.com/news/economy-news/australian-shares-slide-to-3week-low-as-westpac-warning-rattles-banks-5088612"
+          },
+          "b": "The ASX 200 fell 1.3% to 8,721.8 after Westpac said it expects credit impairment charges, the money set aside for bad loans, to rise in 2027 as mortgage stress grows. At its AGM the bank also admitted it is not perfect on cyber and is spending about $600 million on defences. Financials fell 3%, with CBA down 4.5% and ANZ down 2.9%, while miners edged higher.",
+          "w": "Banks are about a third of the ASX, so rising bad debts flow straight into super balances. It also signals lenders think households will be squeezed well into next year."
+        },
+        {
+          "h": "Aussie dollar slides to an 18 month low before today's jobs data",
+          "s": {
+            "t": "FXStreet",
+            "u": "https://fxstreet.com/news/australian-dollar-slides-to-18-month-low-ahead-of-employment-data-202612161555"
+          },
+          "b": "The dollar fell about 0.7% to roughly 63.9 US cents on Wednesday, its weakest since June 2025, as the US dollar rallied and doubts grew over the RBA's next move. Economists expect today's November figures to show about 25,000 jobs added and unemployment steady at 4.9%, the highest since 2021, after two months of job losses. Westpac expects unemployment to peak at 5.4% in 2027.",
+          "w": "A weaker dollar makes imports and overseas travel dearer and adds to inflation, while a softening jobs market pulls the RBA the other way."
+        },
+        {
+          "h": "Woolworths keeps online shopping shut until the new year",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"
+          },
+          "b": "Woolworths told the ASX online services will return in stages only once safe, and not before the new year, though customers can still order through DoorDash. It has an emergency court order over stolen customer data allegedly shared online and is due before the NSW Supreme Court on Friday. The supermarket says card details, bank information and passwords were not taken, and NSW Police's cybercrime squad is investigating.",
+          "w": "Losing online sales through Christmas is a big hit to Australia's largest retailer, and a gift to Coles and Aldi."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Oil rebounded 3.6% to US$86.18 a barrel after Brent's slump to four month lows triggered an oversold signal.",
+          "t": "Globaleye 24",
+          "u": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
+        },
+        {
+          "x": "Westpac says customer scam losses fell another 23% in FY26 and it blocked $360 million in attempted losses.",
+          "t": "Capital Brief",
+          "u": "https://www.capitalbrief.com/article/westpac-confident-it-can-withstand-escalating-cyber-threats-d5d739c8-d0ab-4471-8e2e-075ce6441dc1/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "EU accession clusters",
+    "body": "A country joining the European Union must bring its laws into line with the whole EU rulebook, which is split into about 33 chapters. Since 2020 those chapters are grouped into six clusters, such as fundamentals, internal market and agriculture, which are opened for negotiation as a bundle. Every one of the 27 member states must agree before each cluster opens or closes, so a single country like Hungary can hold things up. Opening all clusters means formal talks are fully under way, but closing them can take many years. That is why Hungary lifting its veto matters for Ukraine without meaning it joins anytime soon."
+  },
+  "ahead": [
+    {
+      "d": "Thu 17 Dec",
+      "e": "ABS November labour force figures at 11:30am AEDT"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Micron quarterly results, out early morning AEDT, a key test for AI chip demand"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Bank of Japan rate decision, with a hike widely expected"
+    },
+    {
+      "d": "Fri 18 Dec",
+      "e": "Woolworths due in the NSW Supreme Court over its stolen customer data"
+    },
+    {
+      "d": "Mon 21 Dec",
+      "e": "Anthropic joins the Nasdaq 100 index"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "First 48 hour Russia Ukraine holiday ceasefire due to begin"
+    }
+  ]
+}
