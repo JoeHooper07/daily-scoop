@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-19",
+  "edition": "Saturday 19 December 2026",
+  "lede": [
+    "The antisemitism royal commission made 74 recommendations and cleared ASIO, the AFP and NSW Police of blame for failing to stop the Bondi attack, and Labor has backed every one in principle.",
+    "Congress overrode Donald Trump's veto of a second Epstein files law by 415 to 5 in the House and 98 to 1 in the Senate, one of the biggest rebukes of his presidency.",
+    "The EU formally opened the last negotiating clusters for Ukraine and Moldova, meaning all 33 chapters of membership talks are now underway for both."
+  ],
+  "numbers": [
+    {
+      "label": "ASX 200",
+      "value": "8,788.3",
+      "note": "Close on Fri 18 Dec, up 0.73%, but down for a second straight week"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "note": "Close on Fri 18 Dec (US time), up 1.46%, a third straight day of gains"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$89.66",
+      "note": "Settled Thu 17 Dec (US time), up about 4% on the Hormuz tanker attacks"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "64.7 US cents",
+      "note": "Fri 18 Dec, up 0.36% on the day but about 2.8% weaker than a month ago"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Congress overrides Trump's veto on the Epstein files",
+          "s": {
+            "t": "CBS News",
+            "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+          },
+          "b": "Trump vetoed the second Epstein Files Transparency Act late on Wednesday, minutes before it would have become law without his signature, calling it unconstitutional. Within a day the House voted 415 to 5 to override him, the biggest override margin in that chamber's history, and the Senate followed 98 to 1. The bill is now law, though Attorney General Todd Blanche says the Justice Department is ready to fight it in court.",
+          "w": "Overrides are rare and need two thirds of both chambers, so a near unanimous one shows how far Republicans will break with Trump on this issue."
+        },
+        {
+          "h": "EU opens every remaining chapter of membership talks for Ukraine and Moldova",
+          "s": {
+            "t": "EU Council",
+            "u": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+          },
+          "b": "At accession conferences on Friday (European time), the EU opened the final two negotiating clusters for both countries, so talks now cover all six clusters and all 33 chapters. It came after Hungary's PM Péter Magyar lifted his country's veto at this week's Brussels summit, though he stressed it does not speed up accession. Both countries still have to meet every requirement before they can join.",
+          "w": "For Kyiv this is a big symbolic win while Russia keeps up its attacks, and it locks Europe more firmly into Ukraine's long term future."
+        },
+        {
+          "h": "Holiday truces in Ukraine now cover the Black Sea, at least on paper",
+          "s": {
+            "t": "Latin Times",
+            "u": "https://www.latintimes.com/kremlin-black-sea-holiday-truces-ukraine-603014"
+          },
+          "b": "The Kremlin first said its three 48 hour holiday ceasefires, timed for Western Christmas, New Year and Orthodox Christmas, would not apply at sea, then reversed hours later and said they would cover the Black Sea if Ukraine stops strikes there too. Volodymyr Zelensky says Ukraine will respond in kind but has not yet seen firm commitments from Moscow. No system for monitoring breaches has been made public.",
+          "w": "Short truces could test whether a broader ceasefire is possible, and calmer Black Sea shipping matters for global grain and fertiliser prices."
+        },
+        {
+          "h": "Pentagon readies a Guantánamo troop build up as Cuba warns of invasion",
+          "s": {
+            "t": "Democracy Now!",
+            "u": "https://www.democracynow.org/2026/12/17/headlines/cuban_officials_warn_of_potential_us_invasion_as_pentagon_plans_guantanamo_bay_troop_surge"
+          },
+          "b": "US officials told NBC News that potentially hundreds of troops, including special forces and National Guard, will head to the Guantánamo Bay base for training in coming weeks. Officials say no operation has been ordered, but Cuba's deputy foreign minister says an invasion is a real danger his country cannot ignore. About 3,000 US personnel are already at the base.",
+          "w": "Any US move on Cuba would be a major escalation in Washington's own hemisphere, and would test relations with Latin America and allies including Australia."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Brent crude settled near US$89.66 after Iran hit at least five tankers in the Gulf in a day, with analysts warning attacks could escalate as the US blockade squeezes Iran's oil income.",
+          "t": "Gulf News",
+          "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+        },
+        {
+          "x": "Israel's new PM Gadi Eisenkot is due to meet Trump on 22 December, promising Israel will honour its commitments under the stalled Gaza peace plan.",
+          "t": "Asharq Al-Awsat",
+          "u": "https://english.aawsat.com/world/5353895-israeli-pm-eisenkot-meet-trump-december-22"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "EU hits TikTok with a record €1.91 billion fine for addictive design",
+          "s": {
+            "t": "NPR",
+            "u": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+          },
+          "b": "The European Commission fined TikTok about US$2 billion under the Digital Services Act, more than double every earlier fine under that law combined. It says TikTok failed to assess and fix the risks its design poses to children and vulnerable adults, and wants infinite scroll switched off, real screen time breaks and no use by minors at night. TikTok says it strongly disagrees and will appeal, but must lodge an action plan by May 2027.",
+          "w": "Australia went further with its under 16 account ban, and Europe is now attacking design features directly, so expect Canberra to watch how this plays out."
+        },
+        {
+          "h": "Four US states sue nine AI labs over catastrophic risks",
+          "s": {
+            "t": "NPR",
+            "u": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+          },
+          "b": "Attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire, two Democrats and two Republicans, have sued Anthropic, Google, OpenAI, Meta and SpaceX alongside China's Alibaba, DeepSeek, Moonshot AI and Z.ai. They argue frontier AI is being built without proper safeguards against risks like bioweapons and attacks on banking. They want independent monitors, incident reporting, whistleblower protections and at least 10% of compute spent on safety research.",
+          "w": "With no federal AI law in the US, states and courts are becoming the de facto regulators, which shapes the tools Australian firms end up using."
+        },
+        {
+          "h": "Tech stocks rip higher for a third day, but Micron slides",
+          "s": {
+            "t": "Motley Fool",
+            "u": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results"
+          },
+          "b": "The Nasdaq rose about 1.9% on Friday (US time) to around 24,888 and the S&P 500 added 1.46%, extending a three day rebound driven by AI and chip stocks. Memory maker Micron bucked the trend, falling 6.2% to US$806.37 despite record quarterly results, as investors focused on softer guidance. The Nasdaq is still roughly 10% below its record.",
+          "w": "Strong US tech nights have been lifting the ASX's tech names, and a sustained rebound would help super funds heavily invested in global shares."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Nvidia is pledging to keep Hugging Face neutral to win over regulators in the US and EU worried about its nearly US$13 billion takeover of the open source AI platform.",
+          "t": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/articles/2026-09-03/nvidia-agrees-to-13-billion-deal-for-ai-platform-hugging-face"
+        },
+        {
+          "x": "OpenAI launched Skydive, a voice interface that lets ChatGPT users on Mac control their computer in real time by talking to it.",
+          "t": "Al Jazeera",
+          "u": "https://www.aljazeera.com/amp/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Royal commission clears security agencies and makes 74 recommendations",
+          "s": {
+            "t": "SBS News",
+            "u": "https://www.sbs.com.au/news/article/antisemitism-royal-commission-findings-recommendations/fdype5o9w"
+          },
+          "b": "Commissioner Virginia Bell's final report found antisemitism has risen sharply since 2023, driven by extremist movements across the political and religious spectrum, with social media a major transmitter. It found no reasonable basis to blame ASIO, the AFP or NSW Police for failing to prevent the Bondi attack, and no evidence of bias at the ABC or SBS. Recommendations cover antisemitism training for public servants including visa staff, data collection, firearms, policing and tech platform rules, but it did not back arming the Jewish community's security group.",
+          "w": "Big chunks remain classified to protect the criminal trial of the surviving accused, so parts of the story about Bondi are still to come."
+        },
+        {
+          "h": "Albanese backs every recommendation as Taylor attacks his leadership",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590"
+          },
+          "b": "The PM accepted all 74 recommendations in principle, announced extra intelligence funding and said the government will consult the Jewish community on how to put them in place. He still wants tougher hate speech laws but said he would not use the report to pressure the Coalition. Angus Taylor called it a failure of national leadership, criticised how long the inquiry took and said the minister should have been called to give evidence.",
+          "w": "With Labor polling at record lows, how both sides handle the response will feed straight into the political fight over social cohesion in 2027."
+        },
+        {
+          "h": "Victoria recalls parliament on Monday to pass tough bail laws",
+          "s": {
+            "t": "Wyndham TV",
+            "u": "https://www.wyndhamtv.com.au/break-bail-face-jail-laws-fast-tracked/"
+          },
+          "b": "New Premier Jess Wilson wants her one strike bail rule and new sentencing laws passed before Christmas, with Victoria's parliament recalled to sit on Monday 21 December. She campaigned for months on legislating before the holidays. The Greens say they had not even seen the bills and called the rush a political stunt.",
+          "w": "It is the first big test of the new Coalition government's agenda, and a sign of how hard law and order now drives state politics."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Albanese will convene a virtual national cabinet on AI and cyber security next week, after a run of AI assisted attacks on major Australian institutions; no date has been set.",
+          "t": "InDaily",
+          "u": "https://www.indailyqld.com.au/news/just-in/2026/12/16/pm-calls-national-cabinet-amid-calls-for-data-collection-overhaul"
+        },
+        {
+          "x": "A year after the under 16 social media ban began, an eSafety evaluation found 42% of surveyed 10 to 15 year olds still held accounts on restricted platforms, down from 49%.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "Banks snap a seven day slide, but the ASX still loses the week",
+          "s": {
+            "t": "Business Recorder",
+            "u": "https://www.brecorder.com/news/40454244/australian-shares-rise-on-bank-rebound-log-second-weekly-loss"
+          },
+          "b": "The ASX 200 rose 0.73% to 8,788.3 on Friday as financials ended a seven session losing streak, with CommBank up more than 2% and Westpac up 1.5%. Tech stocks rallied after a huge Nasdaq night. Even so, the index fell about 1% over the week after sliding more than 3% the week before.",
+          "w": "Two losing weeks in a row in December is unusual, and it shows how much the Iran war and US tech swings are rattling local investors."
+        },
+        {
+          "h": "Woolworths shares keep sliding as it fights in court over stolen data",
+          "s": {
+            "t": "Reuters via Investing.com",
+            "u": "https://www.investing.com/news/economy-news/australian-shares-climb-on-bank-rebound-woolworths-hits-multimonth-low-5093940"
+          },
+          "b": "Woolworths fell another 1% on Friday and has now lost more than 15% of its value in December, heading for a second weekly loss. Its online shopping is still offline after the cyber attack on about 14 million customer records, and it is not expected back until 2027. Woolworths also has a court order in place banning anyone from accessing or sharing the stolen data.",
+          "w": "The hack has already cost an estimated $180 million in sales, and the longer it drags on the more customers may drift permanently to Coles and Aldi."
+        },
+        {
+          "h": "Viva Energy warns of a loss as Geelong refining margins halve",
+          "s": {
+            "t": "Market Index",
+            "u": "https://www.marketindex.com.au/news/viva-energy-shares-tank-15-as-geelong-refining-margin-halves-in-november"
+          },
+          "b": "Viva shares tanked about 15% midweek after it said its Geelong refining margin fell to $10.90 a barrel in November from $22.20 in October, and warned of a December quarter loss in its energy and infrastructure division. Rival Ampol dropped about 7% on fears its Lytton refinery in Brisbane faces the same squeeze. Viva blamed recovering Gulf exports, weaker Asian margins and the fading of the war risk premium in fuel prices.",
+          "w": "Viva and Ampol run Australia's last two oil refineries, so thinner margins raise fresh questions about local fuel security."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The Aussie dollar recovered to about 64.7 US cents on Friday, after briefly slipping below 64 cents mid week for the first time in about 18 months.",
+          "t": "Trading Economics",
+          "u": "https://tradingeconomics.com/australia/currency"
+        },
+        {
+          "x": "Ingenia's $992 million takeover of Perth developer Peet has been approved by the Federal Court, ending Peet's 22 years on the ASX with completion due on 4 January.",
+          "t": "Business News Australia",
+          "u": "https://www.businessnewsaustralia.com/articles/peet-set-to-bow-out-of-asx-as-ingenias-992m-takeover-goes-unconditional.html"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Veto override (and why two thirds matters)",
+    "body": "In the US, a bill passed by Congress becomes law when the President signs it, or automatically after 10 days if Congress is still sitting. The President can instead veto it and send it back. Congress can then override the veto, but only if two thirds of both the House and the Senate vote to do so, a deliberately high bar. Most vetoes stick because the President's own party usually provides enough votes to block an override. This week's Epstein files vote was unusual because almost every Republican voted against Trump."
+  },
+  "ahead": [
+    {
+      "d": "Mon 21 Dec",
+      "e": "Victorian parliament sits to debate Premier Jess Wilson's bail and sentencing bills"
+    },
+    {
+      "d": "Tue 22 Dec",
+      "e": "Israeli PM Gadi Eisenkot meets Donald Trump in the US"
+    },
+    {
+      "d": "Next week",
+      "e": "Virtual national cabinet on AI and cyber security (date to be confirmed)"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "First of three 48 hour holiday truces in Ukraine due to begin for Western Christmas"
+    },
+    {
+      "d": "Sat 26 Dec",
+      "e": "Boxing Day: Sydney to Hobart yacht race starts and post Christmas sales begin"
+    },
+    {
+      "d": "Mon 4 Jan",
+      "e": "Ingenia's takeover of Peet due to complete"
+    }
+  ]
+}
