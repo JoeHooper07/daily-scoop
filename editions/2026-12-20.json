@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-20",
+  "edition": "Sunday 20 December 2026",
+  "lede": [
+    "Donald Trump threatened to pull US troops out of South Korea unless Seoul cuts its trade surplus, and said he expects to meet Kim Jong Un next year.",
+    "The antisemitism royal commission's backing of a national gun buyback has reignited the fight with the Coalition and the states that have refused to sign up.",
+    "Anthropic's share price jumped almost 13% to push its market value past US$2 trillion, a month after listing and days before it joins the Nasdaq 100."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Held on 8 Dec after five hikes in 2026; next decision in February (as at 20 Dec)"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "note": "Close Fri 18 Dec (US time), up 1.46% on the day and 3.3% for the week"
+    },
+    {
+      "label": "Brent crude",
+      "value": "US$90.02",
+      "note": "Settled Fri 18 Dec (US time), up more than 5% for the week on Iranian tanker attacks"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "about 64.65 US cents",
+      "note": "Fri 18 Dec, recovering after a third straight weekly fall"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Trump threatens South Korea troop pullout and eyes a 2027 meeting with Kim",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+          },
+          "b": "Hosting South Korean President Lee Jae Myung at Mar a Lago, Trump said US forces would leave unless Seoul shrinks the trade gap and pays more for its own defence. He claimed 45,000 troops are stationed there for nothing; the real figure is about 28,500. The US goods deficit with South Korea hit US$81 billion through October, well above all of 2025. Trump also said he would likely meet North Korea's Kim Jong Un sometime next year, their first meeting since 2019.",
+          "w": "South Korea is one of Australia's biggest trading partners and a key US ally in the region, so any wobble in the alliance unsettles security planning across the Indo Pacific."
+        },
+        {
+          "h": "UN votes to wind up its Lebanon peacekeeping force by the end of 2027",
+          "s": {
+            "t": "UPI",
+            "u": "https://www.upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049"
+          },
+          "b": "The Security Council voted 13 to 0, with Russia and China abstaining, for a French drafted resolution phasing out UNIFIL, the force that has patrolled southern Lebanon since 1978. Its mandate ends on 31 December and troops must be fully out by the end of 2027, though they can keep clearing mines and helping Lebanon's army in the meantime. Israel welcomed the vote, Lebanon's PM said it fell short, and Hezbollah rejected it.",
+          "w": "Removing a long standing buffer force along the Israel Lebanon border raises the stakes for the Lebanese army to keep the peace in a very volatile region."
+        },
+        {
+          "h": "Ukraine hits the Kerch Bridge again as Zelensky pushes a longer truce",
+          "s": {
+            "t": "Seattle Times (AP)",
+            "u": "https://www.seattletimes.com/nation-world/world/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"
+          },
+          "b": "A Ukrainian air attack on the bridge linking Crimea to Russia halted rail traffic for hours, though Russian officials say there was no critical damage and trains are running again. Kyiv has proposed one continuous ceasefire from 24 December to 8 January rather than three separate 48 hour truces, and Zelensky says he has asked Trump to push for it to run even longer. He also expects another prisoner exchange during the holiday pause.",
+          "w": "The bridge is a key supply line for Russian forces in southern Ukraine, and whether the truces hold will be an early test of any wider peace deal."
+        },
+        {
+          "h": "Deadly clashes in Bangladesh as Hasina's supporters defy a crackdown",
+          "s": {
+            "t": "US News (AP)",
+            "u": "https://www.usnews.com/news/world/articles/2026-12-19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina"
+          },
+          "b": "At least five people were killed and more than 60 injured, many with gunshot wounds, when security forces fired on supporters of ousted leader Sheikh Hasina in Gopalganj and Madaripur districts. Her Awami League supporters had blocked highways after an earlier attack on a rally. Prime Minister Tarique Rahman's government, elected in February with the Awami League barred, has tightened the border to stop Hasina returning from exile in India.",
+          "w": "Bangladesh is a country of about 170 million and a major clothing exporter, so prolonged unrest would ripple through regional stability and global supply chains."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Brent crude finished the week around US$90 a barrel, up more than 5%, as Iranian attacks on tankers spread beyond the Strait of Hormuz.",
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        },
+        {
+          "x": "A rain triggered mudslide in Peru's Huancavelica region has killed at least 13 people and destroyed 23 homes, with four still missing.",
+          "t": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Anthropic passes US$2 trillion ahead of its Nasdaq 100 debut",
+          "s": {
+            "t": "Forbes Middle East",
+            "u": "https://forbesmiddleeast.com/industry/business/anthropic-now-values-$2-trillion-one-month-after-historic-ipo"
+          },
+          "b": "Anthropic shares closed at a record US$155.07 on Friday (US time), up about 12.8%, lifting its market value to roughly US$2.07 trillion. That is nearly double its US$83 float price from late November. The stock joins the Nasdaq 100 before trading on Monday, and JPMorgan estimates index funds may need to buy about US$19 billion of shares.",
+          "w": "Australian super funds hold big stakes in US tech through index funds, so a new giant entering the index flows straight through to members' balances."
+        },
+        {
+          "h": "A second Google engineer quits publicly over AI safety",
+          "s": {
+            "t": "BNN Bloomberg (AP)",
+            "u": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+          },
+          "b": "Neel Nanda, who led Google's interpretability team (research into how AI models work inside), said he does not think the field is on track to make AI safe in time and wants to help slow development. He follows Jeff Klingner, who left this month after 14 years and accused Google of breaking a promise not to build AI for autonomous weapons.",
+          "w": "Public resignations from inside the biggest labs add weight to calls around the world, including in Australia, for tougher AI rules."
+        },
+        {
+          "h": "Nvidia asks cloud providers to report chip smuggling",
+          "s": {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+          },
+          "b": "Compliance documents seen by CNBC show Nvidia wants smaller AI cloud firms, known as neoclouds, to report suspected breaches of US export controls directly to it. They must also screen the companies renting their computing power and hand over those records on request. It follows US rules from 19 November limiting Chinese remote access to advanced AI chips.",
+          "w": "Australian data centre operators using Nvidia hardware may face the same paperwork, and some warn the checks could slow chip deliveries."
+        }
+      ],
+      "quick": [
+        {
+          "x": "OpenAI unveiled GPT Live 1.2, a model that can listen, speak and interpret what a camera sees in real time.",
+          "t": "Yoopya",
+          "u": "https://www.yoopya.com/technology/artificial-intelligence/ai-news-today-december-19-2026"
+        },
+        {
+          "x": "Officeworks says email addresses and order IDs were taken in a breach at review platform Bazaarvoice, separate from the Yotpo breach hitting Kmart.",
+          "t": "Radar Digital",
+          "u": "https://www.radardigital.ai/en/articles/kmart-officeworks-breaches-reviews-suppliers/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Royal commission's gun buyback backing sharpens the fight with the Coalition and the states",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144"
+          },
+          "b": "Justice Virginia Bell's report endorsed Labor's national gun buyback, which only NSW and the ACT have signed up to so far, though Tasmania is supportive and WA ran its own scheme. Attorney General Michelle Rowland says hold out states must explain themselves to voters. Opposition Leader Angus Taylor says the Coalition will not budge on gun laws and argues the report is weak on border protection and terror financing. Albanese called the findings irrefutable but stopped short of a fresh push on the states.",
+          "w": "Guns are a state responsibility, so a national buyback only works if premiers agree, making this a test of whether the report changes anyone's mind."
+        },
+        {
+          "h": "Labor MPs tell rivals not to play politics with the report",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742"
+          },
+          "b": "Minister Chris Bowen said the Liberals called for the royal commission and so have an obligation to take its findings seriously. He also pointed out the Coalition demanded hate speech laws straight after the Bondi attack and then voted against them. The Coalition says it will work through all 74 recommendations but still opposes several.",
+          "w": "With Labor polling at record lows, both sides are trying to own the response to Bondi heading into an election year."
+        },
+        {
+          "h": "Victoria's new parliament opens Monday with Labor shrunk to nine MPs",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548"
+          },
+          "b": "Former deputy premier Gabrielle Williams was elected Labor leader unopposed, with Natalie Suleyman as deputy. Labor won just three lower house seats on 28 November and is now behind both the Greens and One Nation, so it misses out even on third party status. Premier Jess Wilson's Coalition government wants its tough bail laws passed before Christmas.",
+          "w": "With the Greens now Victoria's formal opposition, it is a striking sign of how fragmented Australian politics has become."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Queensland Health Minister Tim Nicholls finished his review of voluntary assisted dying laws with a two page letter finding no need for change, drawing criticism for taking no public submissions.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "David Jones starts shutting stores, beginning with Canberra and Perth",
+          "s": {
+            "t": "ABC News",
+            "u": "https://abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932"
+          },
+          "b": "The Woden store in Canberra and Garden City in Perth closed on Saturday, the first of 19 of the chain's 38 stores slated to shut after it collapsed into administration on 5 November. Perth's Carousel store follows on 22 December, with Adelaide's West Lakes and Maitland in NSW on 28 December. Reports put the job losses at more than 1,500, and seven more stores are under review.",
+          "w": "The near halving of a 188 year old department store chain shows how hard high rates and online shopping are hitting traditional retail."
+        },
+        {
+          "h": "Coles tells shoppers to buy Christmas groceries by Monday",
+          "s": {
+            "t": "Malay Mail",
+            "u": "https://www.malaymail.com/news/money/2026/12/18/dont-leave-christmas-dinner-to-the-last-minute-supermarket-chain-coles-warns-shoppers-in-australia-amid-woolworths-cyberattack/247720"
+          },
+          "b": "With Woolworths still crippled by its cyber attack, Coles chief operating officer Matt Swindells urged customers to shop early, buy only what they need, and avoid leaving it to 22 to 24 December. Coles is pushing about 30% more milk, bread and fresh produce into stores but says it cannot guarantee normal volumes close to Christmas. Cyber Security Minister Tony Burke has urged people not to panic buy.",
+          "w": "The Woolworths outage is now straining the whole grocery system, a real world lesson in how concentrated Australia's supermarket market is."
+        },
+        {
+          "h": "Kmart customers caught up in a third party data breach",
+          "s": {
+            "t": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+          },
+          "b": "Kmart says names, email addresses, order numbers and items bought were accessed through a breach at Yotpo, a review and loyalty platform used by thousands of retailers. Yotpo says passwords, payment details and addresses were not affected. Kmart has not said how many customers were hit, and warns people to watch for scam emails that may quote real orders.",
+          "w": "Coming on top of Woolworths, it shows how much retail data sits with outside suppliers that customers have never heard of."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Block, owner of Afterpay, agreed to a US$964 million penalty and forfeiture deal with the US Justice Department over Cash App's anti money laundering failures between 2019 and 2023.",
+          "t": "US Justice Dept",
+          "u": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+        },
+        {
+          "x": "The Aussie dollar clawed back to just under 65 US cents on Friday after briefly flirting with 63 cents, but still fell for a third straight week.",
+          "t": "ABC News",
+          "u": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Deferred prosecution agreement",
+    "body": "A deferred prosecution agreement is a deal where prosecutors charge a company but agree not to pursue the case as long as it meets strict conditions for a set period. Those conditions usually include admitting the facts, paying a penalty and fixing its compliance systems, often under an outside monitor. If the company keeps its side for the full term, three years in Block's case, the charges are dropped; if it slips up, prosecutors can revive them. Regulators like them because they get money and reforms without a long trial, while critics say they let big firms buy their way out of a conviction."
+  },
+  "ahead": [
+    {
+      "d": "Mon 21 Dec",
+      "e": "Victoria's 61st parliament opens, with the Wilson government moving its bail and sentencing bills"
+    },
+    {
+      "d": "Mon 21 Dec",
+      "e": "Anthropic joins the Nasdaq 100 before the US open (Tue morning in Australia)"
+    },
+    {
+      "d": "Tue 22 Dec",
+      "e": "Israeli PM Gadi Eisenkot meets Donald Trump in the US"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "First of Russia's three 48 hour holiday truces in Ukraine due to begin; Kyiv wants one continuous ceasefire to 8 January"
+    },
+    {
+      "d": "Sat 26 Dec",
+      "e": "Boxing Day: Sydney to Hobart yacht race starts and post Christmas sales begin"
+    },
+    {
+      "d": "Mon 28 Dec",
+      "e": "David Jones closes its West Lakes and Maitland stores"
+    },
+    {
+      "d": "Thu 31 Dec",
+      "e": "UNIFIL's mandate in Lebanon expires, starting a year long withdrawal"
+    }
+  ]
+}
