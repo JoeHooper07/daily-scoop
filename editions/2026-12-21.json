@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-21",
+  "edition": "Monday 21 December 2026",
+  "lede": [
+    "Home Affairs has taken some of its online forms and portals offline after a cyber incident, the latest government agency caught in a hacking wave that also hit Kmart and Aldi over the weekend.",
+    "Romania has blamed Russia for drone strikes on three cargo ships inside its own waters, a sharp escalation on NATO's Black Sea flank.",
+    "Victoria's new parliament opens today with Premier Jess Wilson pushing tough bail and sentencing laws while tens of thousands are expected to protest her plan to scrap the state's Treaty."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Held on 8 Dec after five hikes in 2026; next decision in February (as at 21 Dec)"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,788.3",
+      "note": "Close Fri 18 Dec, up 0.73% on the day but down about 1% for the week"
+    },
+    {
+      "label": "ASX 200 futures",
+      "value": "up about 0.5%",
+      "note": "Early Mon 21 Dec, pointing to a positive start to Christmas week"
+    },
+    {
+      "label": "Gold futures",
+      "value": "US$3,677.9/oz",
+      "note": "Down 1.5% on Fri 18 Dec (US time)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Romania blames Russia for drone strikes on three ships in its waters",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+          },
+          "b": "Romanian President Nicusor Dan says Russia was behind drone attacks on three commercial ships on Friday evening near the port of Sulina, inside Romanian territorial waters. He pointed to the drones' flight paths and to debris from earlier strikes that was also identified as Russian. Romanian fighter jets separately shot down a drone that crossed into its airspace over the Black Sea. Moscow denies any involvement.",
+          "w": "It is the latest in a string of attacks on shipping off NATO members Romania and Bulgaria since October, and the first time Bucharest has pinned it squarely on Moscow, raising the stakes just as holiday truces in Ukraine are meant to cover the Black Sea."
+        },
+        {
+          "h": "Pro Netanyahu rally turns into a riot in Tel Aviv",
+          "s": {
+            "t": "Times of Israel",
+            "u": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
+          },
+          "b": "Tens of thousands of supporters of Benjamin Netanyahu, now opposition leader, rallied in Tel Aviv on Saturday against Gadi Eisenkot's new government. Protesters blocked the Ayalon Highway, lit fires and threw rocks, and police used water cannon and stun grenades. Police say 45 people were arrested and dozens of officers were hurt, though counts vary across outlets. Netanyahu has vowed to keep protesting until the government falls.",
+          "w": "Israel's change of government has not calmed its politics; street pressure from the right will shadow Eisenkot as he heads to meet Donald Trump this week."
+        },
+        {
+          "h": "Japan rewrites its defence strategy and softens its nuclear wording",
+          "s": {
+            "t": "Korea Times",
+            "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defense-strategy-due-to-strong-sense-of-crisis"
+          },
+          "b": "Prime Minister Sanae Takaichi's cabinet has approved three revised security documents, citing a strong sense of crisis in the region. Japan keeps its three non nuclear principles (no making, owning or hosting nuclear weapons), but now upholds them only as a matter of policy, dropping the old promise that this would never change. A clause allows realistic consideration of the principles to strengthen US extended deterrence, and Chinese commentators have called the change a word game.",
+          "w": "Japan is one of Australia's closest security partners, and a tougher, better armed Tokyo changes the regional balance that shapes AUKUS and Australia's own defence spending."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The Bank of Japan's rise to 1.5%, a 31 year high, takes effect today, though the yen barely moved and still sits near 161 to the US dollar.",
+          "t": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents"
+        },
+        {
+          "x": "Zelensky has set out three 48 hour holiday truce windows from 24 December and says Russia has not answered his call for one unbroken ceasefire to 8 January.",
+          "t": "Kyiv Independent",
+          "u": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Home Affairs pulls services offline after a cyber incident",
+          "s": {
+            "t": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+          },
+          "b": "The Department of Home Affairs confirmed on Sunday it is dealing with a cyber incident affecting a limited number of non core online services, and has taken some forms and portals offline as a precaution. It has not named the services, said how attackers got in or whether personal data was taken, or given a time for restoring them. Kmart and Aldi disclosed separate incidents on Saturday, with Aldi saying no customer data was affected. Anthony Albanese says the wave is being investigated for links to criminal groups.",
+          "w": "Home Affairs runs visas, citizenship and border systems, so a breach there is a national security issue, not just a privacy one, and it adds pressure ahead of the promised national cabinet meeting on cyber and AI."
+        },
+        {
+          "h": "US Senate passes a chip export crackdown in one sitting",
+          "s": {
+            "t": "Fox Business",
+            "u": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+          },
+          "b": "The Senate passed a package of AI chip export controls by unanimous consent early Sunday US time and sent it to the House, which could vote as early as Monday. It bundles the Chip Security Act, which requires location checks on exported advanced chips to catch smuggling, the MATCH Act, which lines up US curbs on chipmaking tools with allies, and the AI OVERWATCH Act, which gives Congress a say over chip export licences. The bills had been stuck in a defence bill that failed earlier this month.",
+          "w": "Coming after weeks of scrutiny over Nvidia chips reaching China, it would lock tighter rules into law rather than leaving them to the White House, which matters for allies like Australia building AI data centres with US chips."
+        },
+        {
+          "h": "Former insiders say OpenAI and Anthropic loosened safety to keep up",
+          "s": {
+            "t": "NPR",
+            "u": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+          },
+          "b": "Former researchers at OpenAI and Anthropic have given sworn statements, linked to the four US states' safety lawsuit, saying both firms weakened safety standards to keep pace with rivals. A former Anthropic safety lead says security requirements were eased shortly before a 2025 model launch, and a former OpenAI staffer says launch teams began approving their own safety cases. Anthropic says it disagrees with the lawsuit but supports strong government oversight.",
+          "w": "Sworn evidence from insiders gives the states' bid for an injunction more weight and feeds a wider debate, including in Canberra, about whether AI labs can be trusted to police themselves."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Kmart says its breach came through marketing platform Yotpo, while Aldi says its incident hit internal systems only, part of a string of attacks on retailers in the Christmas rush.",
+          "t": "SRN News",
+          "u": "https://srnnews.com/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Victoria's parliament opens with law and order bills first",
+          "s": {
+            "t": "ABC",
+            "u": "https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008"
+          },
+          "b": "Jess Wilson's Coalition government, which won 74 of 88 lower house seats, is introducing five crime bills in four sitting days before Christmas. They include a one strike bail law that would make courts refuse bail when someone already on bail for one of 46 serious offences is charged again, an Adult Crime, Adult Time bill and workplace protection orders. The government needs crossbench votes in the upper house to pass them.",
+          "w": "The upper house votes are the first real test of how much of Wilson's agenda can get through, and critics including the Justice Reform Initiative warn rushed bail changes could fill prisons without cutting crime."
+        },
+        {
+          "h": "Tens of thousands expected to rally against scrapping Victoria's Treaty",
+          "s": {
+            "t": "ABC",
+            "u": "https://abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738"
+          },
+          "b": "A large protest is planned outside Parliament House today against the government's promise to repeal the Treaty with First Peoples within its first 100 days. Wilson argues repeal would save about $1 billion over a decade, while the Treaty authority says walking away unilaterally would break the law. A petition opposing repeal has gathered well over 200,000 signatures.",
+          "w": "Victoria signed Australia's first state Treaty only a year ago, so repeal would be a national first too, and a likely court fight."
+        },
+        {
+          "h": "Year end poll shows voters gloomy and Labor's support sliding",
+          "s": {
+            "t": "Head Topics (Guardian Essential)",
+            "u": "https://au.headtopics.com/news/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-90904924"
+          },
+          "b": "The Guardian Essential poll's year end wrap shows Labor's primary vote falling from 31% to 27% across 2026 while One Nation rose from 22% to 27%. Sixty per cent disapprove of Anthony Albanese's performance, his worst result in the series, against 33% approving. Only 21% expect 2027 to be better than 2026, with 42% expecting it to be worse.",
+          "w": "It matches other recent polls showing Labor, the Coalition and One Nation bunched in the mid 20s, an unusual three way split that makes the next federal election very hard to call."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Albanese's virtual national cabinet on AI and cyber security, called after an attack on Tasmania's government network, is expected this week but still has no set date.",
+          "t": "SmartCompany",
+          "u": "https://www.smartcompany.com.au/information-technology/australia-cyber-crisis-albanese-national-cabinet-latest-updates-woolworths-yotpo-more/"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "ASX set for a lift in a short Christmas week",
+          "s": {
+            "t": "Stockhead",
+            "u": "https://stockhead.com.au/news/rise-and-shine-everything-you-need-to-know-before-the-asx-opens-950/"
+          },
+          "b": "Futures point to the ASX 200 opening about 0.5% higher after the S&P 500 jumped 1.46% on Friday. The local market lost about 1% last week, its second weekly fall, as banks slid on bad debt warnings before snapping a seven day losing streak on Friday. The ASX closes at 2.10pm AEDT on Christmas Eve and does not reopen until 29 December.",
+          "w": "With few trading days and thin volumes, prices can swing more than usual, so a big move this week says less than it would in a normal week."
+        },
+        {
+          "h": "Indie Campers' exclusive window on Tourism Holdings ends Wednesday",
+          "s": {
+            "t": "Sharecafe",
+            "u": "https://www.sharecafe.com.au/2026/12/14/tourism-holdings-limited-enters-exclusivity-agreement-with-indie-campers/"
+          },
+          "b": "Campervan group Tourism Holdings (thl), listed on the ASX and NZX, gave Portuguese rival Indie Campers exclusivity until 5pm on 23 December to firm up a NZ$3.30 a share takeover through a scheme of arrangement. A rival BGH consortium, which owns 19.9% of thl, offered NZ$3.10 earlier. thl says there is no certainty a binding deal will come.",
+          "w": "thl owns Britz, Maui and Apollo, so whoever wins will control a big chunk of the Australian and New Zealand campervan rental market that tourists rely on."
+        },
+        {
+          "h": "ASIC charges two financial services directors with market manipulation",
+          "s": {
+            "t": "ASIC",
+            "u": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-321mr-financial-services-directors-jody-elliss-and-adam-gillett-charged-over-two-year-market-manipulation-conspiracy/"
+          },
+          "b": "Jody Elliss and Adam Gillett appeared in Brisbane Magistrates Court charged with conspiring to manipulate the market. ASIC alleges they ran a two year scheme to artificially pump up the share prices of two micro cap companies, linked to the advice business Superfast AM. ASIC had already banned Elliss from managing companies until June 2029 over two failed firms.",
+          "w": "Market manipulation in tiny stocks often hurts retail investors and clients of financial advisers most, and criminal charges show ASIC is still chasing it despite a busy year with the cyber wave and private credit."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Iron ore has slipped to around US$90 a tonne as Chinese port stockpiles grow and steel output shrinks, a worry for BHP, Rio Tinto and Fortescue and for federal revenue.",
+          "t": "Proactive Investors",
+          "u": "https://www.proactiveinvestors.com.au/a/22bb684e/iron-ore-falls-below-us-90-as-chinese-inventories-rise-and-steel-demand-"
+        },
+        {
+          "x": "Accounting and advice group Count is buying Fitzpatricks for $32.1 million cash, while broker AUB is selling Tysers Live for up to £74 million.",
+          "t": "StockWireX",
+          "u": "https://stockwirex.com/news/asx-company-announcements-today-december-2026/"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Territorial waters",
+    "body": "Under the UN law of the sea, a country's territorial waters stretch 12 nautical miles (about 22 km) out from its coast. Inside that line the sea is treated much like the country's own land, so an attack on a ship there is an attack within that state's borders. Further out is the exclusive economic zone, up to 200 nautical miles, where a country controls fishing and resources but foreign ships move freely. That is why Romania stressing that the three ships were hit in its territorial waters matters: it frames the strikes as a violation of a NATO member's sovereignty, which could open the door to formal alliance consultations."
+  },
+  "ahead": [
+    {
+      "d": "Mon 21 Dec",
+      "e": "Victoria's parliament sits for four days to push through bail and sentencing bills; Treaty rally outside"
+    },
+    {
+      "d": "Tue 22 Dec",
+      "e": "US House could vote on the Senate's AI chip export package (Monday in the US)"
+    },
+    {
+      "d": "Tue 22 Dec",
+      "e": "Israeli PM Gadi Eisenkot meets Donald Trump in the US"
+    },
+    {
+      "d": "Wed 23 Dec",
+      "e": "Indie Campers' exclusivity on Tourism Holdings ends at 5pm NZ time"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "First 48 hour holiday truce in Ukraine due to begin; ASX closes early at 2.10pm AEDT"
+    },
+    {
+      "d": "Sat 26 Dec",
+      "e": "Boxing Day: Sydney to Hobart yacht race starts and post Christmas sales begin"
+    },
+    {
+      "d": "Tue 29 Dec",
+      "e": "ASX reopens after the Christmas break"
+    }
+  ]
+}
