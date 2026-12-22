@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-23",
+  "edition": "Wednesday 23 December 2026",
+  "lede": [
+    "Donald Trump and Israel's new prime minister Gadi Eisenkot have begun their first face to face talks in Florida, with Iran at the top of the list.",
+    "Australia's cyber spy chief says offshore criminals, not foreign governments, are behind almost all of the hacking wave, as reported attacks run 70% above last year.",
+    "The Reserve Bank's minutes show rates could go up or down in 2027, cooling hopes of an early cut."
+  ],
+  "numbers": [
+    {
+      "label": "RBA cash rate",
+      "value": "4.85%",
+      "note": "Held on 8 Dec; next decision 9 Feb 2027 (as at 23 Dec)"
+    },
+    {
+      "label": "ASX 200",
+      "value": "8,890.6",
+      "note": "Close Tue 22 Dec, up 0.17%, a fourth straight gain"
+    },
+    {
+      "label": "Brent oil",
+      "value": "about US$93.90",
+      "note": "A barrel, early Wed 23 Dec AEDT, up about 3.5%"
+    },
+    {
+      "label": "AUD/USD",
+      "value": "about 65.0 US cents",
+      "note": "Early Wed 23 Dec, up about 0.2%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "stories": [
+        {
+          "h": "Trump and Eisenkot sit down for the first time, with Iran topping the list",
+          "s": {
+            "t": "The Standard",
+            "u": "https://www.thestandard.com.hk/world/article/352131/Trump-Israels-new-leader-begin-talks-opening-new-chapter-in-ties"
+          },
+          "b": "Trump greeted the Israeli Prime Minister at the door of his Mar a Lago resort this morning, Australian time, and told reporters he seemed like a nice man. He also accused Benjamin Netanyahu of trying to sabotage Israel's new government, and questioned whether changing the regime in Iran was a good idea. No outcome from the talks had been reported when this edition was put together.",
+          "w": "Eisenkot's office says he wants to focus on stopping Iran getting a nuclear weapon, because its government cannot be toppled from the air. If Trump agrees, that points to a narrower war, which would matter for oil prices and Australian petrol."
+        },
+        {
+          "h": "Iran vows revenge after a drone strike kills three of its citizens in Iraq",
+          "s": {
+            "t": "Malay Mail",
+            "u": "https://malaymail.com/news/world/2026/12/22/iran-vows-painful-revenge-after-us-drone-strike-kills-three-citizens-near-basra/248136"
+          },
+          "b": "Monday's strike in southern Iraq also killed a commander from Kataeb Hezbollah, a powerful militia backed by Iran. Tehran blames the United States. Washington has not publicly claimed the attack, though American media quoted unnamed officials saying the US was responsible. Iran's security chief Mohsen Rezaei promised a painful revenge, also pointing to a separate killing near Tehran on Sunday.",
+          "w": "It is reportedly the first strike of its kind in Iraq since July, so it risks reopening a front that had gone quiet. The timing, a day before the Trump and Eisenkot talks, makes it harder to calm things down."
+        },
+        {
+          "h": "Oil jumps to almost US$94 as more tankers are hit in the Gulf",
+          "s": {
+            "t": "Rigzone",
+            "u": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+          },
+          "b": "Brent crude, the global benchmark, climbed more than 3% on Tuesday after another run of attacks on shipping. Iran's Revolutionary Guards said four tankers they called noncompliant had suffered explosions and fires near the Strait of Hormuz. A gas tanker was also struck off the United Arab Emirates and an oil tanker was hit at Iraq's Basra port.",
+          "w": "Brent was about US$90 at the start of the week. Dearer oil feeds into petrol, freight and food costs, which is the kind of inflation shock the Reserve Bank is worried about."
+        },
+        {
+          "h": "Russia fires ballistic missiles at Kyiv days before the first holiday truce",
+          "s": {
+            "t": "ABC News (US)",
+            "u": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+          },
+          "b": "At least five people were injured and homes were damaged in Tuesday's attack on the Ukrainian capital, according to its mayor. The first of three 48 hour truces is due to start on 24 December, with others planned around New Year and Orthodox Christmas. A Ukrainian military spokesperson says there is no sign Russian forces are preparing to stop.",
+          "w": "The truces are short, but they test whether either side can hold fire at all. If the first one collapses, hopes of a longer ceasefire in 2027 will take a hit."
+        }
+      ],
+      "quick": [
+        {
+          "x": "The US military ran sea and landing drills in the Caribbean, including near its Guantanamo Bay base in Cuba, as tension with Havana rises.",
+          "t": "US News / Reuters",
+          "u": "https://www.usnews.com/news/world/articles/2026-12-22/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tension-rises"
+        },
+        {
+          "x": "The European Commission paid out almost €10 billion to Ukraine on Tuesday, part of a €90 billion loan.",
+          "t": "Eunews",
+          "u": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "stories": [
+        {
+          "h": "Nvidia cops a credit downgrade and drags Wall Street lower",
+          "s": {
+            "t": "International Business Times",
+            "u": "https://www.ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224"
+          },
+          "b": "Nvidia shares fell about 4.6% on Tuesday after S&P Global Ratings cut its credit rating one notch, from AA to AA minus. The agency pointed to weak governance, possible breaches of export rules and ongoing investigations. Chip stocks were already under pressure after Congress sent Trump a bill limiting AI chip sales to China. The Nasdaq lost 1.1% and the S&P 500 slipped 0.4% to 7,318, ending a four day winning run.",
+          "w": "Nvidia can still borrow easily, so this is a warning about how the company is run rather than whether it can pay its bills. Many Australian super funds hold Nvidia through US index funds."
+        },
+        {
+          "h": "OpenAI shows off a model that designs chips, but only for invited partners",
+          "s": {
+            "t": "SiliconANGLE",
+            "u": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/"
+          },
+          "b": "GPT-Ada is built for complex engineering work, such as designing computer chips and steering robots. In one test it was given written specifications for a processor core and had to beat an existing design without taking up too much space. OpenAI says 90% of its attempts met every requirement at the highest setting. Access is limited to selected companies for now.",
+          "w": "Chip design normally takes large teams and a lot of time, so cheaper design could let more firms make their own. These are mostly OpenAI's own results though, so wait for outside testing."
+        },
+        {
+          "h": "Apple asks a judge to throw out OpenAI's trade secret claims",
+          "s": {
+            "t": "AppleInsider",
+            "u": "https://appleinsider.com/articles/26/12/21/apple-to-court-openais-trade-secret-theft-claims-are-weak-and-a-distraction"
+          },
+          "b": "Apple sued OpenAI over alleged theft of trade secrets, and OpenAI hit back with 12 claims of its own. Apple now wants all 12 dismissed, arguing they are weak and a distraction from its case. OpenAI says Apple's lawsuit has no merit and wants that thrown out instead. A trial is pencilled in for July 2027.",
+          "w": "Trade secret fights often come down to staff moving between rivals and what they take with them. The result could shape how freely engineers can change jobs in the AI race."
+        }
+      ],
+      "quick": [
+        {
+          "x": "China's Commerce Ministry says it will take countermeasures if the US goes ahead with the new chip export limits, but has not said what they would be.",
+          "t": "IBTimes",
+          "u": "https://mx.ibtimes.com/china-us-chip-export-controls-8324"
+        }
+      ]
+    },
+    {
+      "id": "auspol",
+      "name": "Aus Politics",
+      "stories": [
+        {
+          "h": "Criminals, not foreign governments, are behind the hacks, says cyber spy chief",
+          "s": {
+            "t": "SBS News",
+            "u": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn"
+          },
+          "b": "Abigail Bradshaw, head of the Australian Signals Directorate, says almost all the publicly known attacks were carried out by skilled criminal groups based offshore who are after money. Her agency received 1,089 reports between 1 July and 21 December, up from 639 a year earlier. National cabinet met on Tuesday and backed practical steps such as passkeys, multi factor authentication, software updates and backups. Cyber Security Minister Tony Burke warned a second wave could be coming.",
+          "w": "Leaders agreed to keep coordinating, but the outcome was mostly advice rather than new penalties for companies that lose data. Turning on multi factor authentication for your email and bank is a good five minute job today."
+        },
+        {
+          "h": "Victoria's new government hits its first wall over bail laws",
+          "s": {
+            "t": "The Nightly",
+            "u": "https://thenightly.com.au/politics/vic-premier-jess-wilsons-new-government-faces-battle-to-pass-laws-before-christmas-shutdown-c-23333745"
+          },
+          "b": "One Nation, Labor and the Greens joined forces on Tuesday to defeat a motion to speed up upper house debate on Premier Jess Wilson's one strike bail bill. One Nation wants the bill to go further and refuse bail in more cases, while the Greens oppose it outright. The government wants it passed before parliament's Christmas shutdown.",
+          "w": "Wilson has a huge lower house majority but needs other parties to get anything through the upper house. This is an early look at how much leverage One Nation has, and Treaty repeal will face the same maths."
+        },
+        {
+          "h": "Labor puts tougher hate speech laws on hold until the High Court rules",
+          "s": {
+            "t": "J-Wire",
+            "u": "https://www.jwire.com.au/attorney-general-begins-antisemitism-reforms/"
+          },
+          "b": "Attorney General Michelle Rowland says the government will follow royal commissioner Virginia Bell's advice and wait for the High Court before writing more anti vilification laws. The court is due to consider challenges to existing laws, including a case involving Pauline Hanson. Labor is still pushing the states on the gun buyback, with only NSW and the ACT signed up so far.",
+          "w": "Vilification laws have to be balanced against the freedom of political communication implied in the Constitution. Waiting lowers the risk of passing a law that is later struck down, but it leaves the issue open well into 2027."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Victoria's bill to repeal the Treaty with First Peoples is due early in 2027, after an estimated 17,500 people rallied against the plan on Monday.",
+          "t": "ABC",
+          "u": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656"
+        }
+      ]
+    },
+    {
+      "id": "ausbiz",
+      "name": "Aus Business",
+      "stories": [
+        {
+          "h": "RBA minutes keep both rate rises and cuts on the table for 2027",
+          "s": {
+            "t": "investingLive",
+            "u": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/"
+          },
+          "b": "The minutes of the 8 December meeting, out on Tuesday, show board members could see believable paths to higher rates next year and to lower ones. They had some confidence that 4.85% might be high enough to control inflation, but were not certain. The bank expects inflation to stay above 3% until late 2027, outside its 2% to 3% target band.",
+          "w": "Financial markets have been betting on cuts sooner than the RBA's own view suggests. If you or your family have a mortgage, the next big clues are November inflation figures on 6 January and the board meeting on 9 February."
+        },
+        {
+          "h": "ASX scrapes a fourth straight gain in the last minutes of trade",
+          "s": {
+            "t": "Market Index",
+            "u": "https://www.marketindex.com.au/news/evening-wrap-asx-200-scrapes-win-as-energy-and-consumer-stocks-rally-tech"
+          },
+          "b": "The ASX 200 rose 15.3 points to 8,890.6 on Tuesday, with almost all of the gain arriving in the closing auction, the final burst of trading that sets closing prices. Nine of 11 sectors rose, with energy and consumer stocks among the stronger ones. Gold miners and tech fell. Futures point to a small rise this morning despite the drop on Wall Street.",
+          "w": "A win that late says little about real confidence, especially with the RBA minutes dampening the mood. Today is the last full trading day before Christmas."
+        },
+        {
+          "h": "NextDC vows to fight a class action over its Melbourne data centre delay",
+          "s": {
+            "t": "Mingtiandi",
+            "u": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-vows-to-fight-class-action-over-data-centre-delay-that-erased-2b-in-market-value"
+          },
+          "b": "Shareholders are suing the data centre operator in the Federal Court, claiming it was too slow to reveal that power supply delays at its M3 site in Melbourne would hurt earnings. NextDC cut its forecasts in October and its shares fell by more than 40%, wiping out roughly $3 billion in value. The claims have not been tested, and the company says it will defend the case.",
+          "w": "Listed companies must tell the market about price sensitive news straight away, a rule called continuous disclosure. The case also shows that electricity, not just chips, can hold back the AI building boom."
+        },
+        {
+          "h": "Monash IVF shares jump as an 80 cent takeover bid comes back",
+          "s": {
+            "t": "Capital Brief",
+            "u": "https://www.capitalbrief.com/briefing/monash-ivf-shares-rally-on-revived-takeover-bid-c3b3559d-4463-481c-9438-8d55c666f72c/"
+          },
+          "b": "Shares in the fertility company rose about 15% to 66 cents on Monday after Genesis Capital said its proposal of 80 cents a share still stood. Monash IVF is assessing it and says there is no certainty of a deal. The board had earlier knocked back 90 cents a share from Genesis and Soul Patts, saying it undervalued the company.",
+          "w": "The shares are trading well below the offer, which tells you investors are not convinced a deal will happen. It also shows how a board can say no to one price and later face a lower one."
+        }
+      ],
+      "quick": [
+        {
+          "x": "Campervan company Indie Campers has until 5pm today to finalise a binding deal for Tourism Holdings at NZ$3.30 a share, unless its exclusive talks are extended.",
+          "t": "Kalkine",
+          "u": "https://kalkine.com.au/news/announcements/tourism-holdings-enters-exclusivity-agreement-with-indie-campers-until-23-december-2026"
+        }
+      ]
+    }
+  ],
+  "explainer": {
+    "term": "Credit rating",
+    "body": "A credit rating is a grade for how likely a borrower is to repay its debts. Agencies such as S&P, Moody's and Fitch give them to companies and governments, and on S&P's scale AAA is the best and D means default. Anything from BBB minus up is called investment grade, and a lower rating usually means paying more interest to borrow. Nvidia's cut from AA to AA minus still leaves it near the top of that scale. The federal government gets rated too, which is why treasurers care so much about keeping a AAA."
+  },
+  "ahead": [
+    {
+      "d": "Wed 23 Dec",
+      "e": "Indie Campers' exclusive talks with Tourism Holdings end at 5pm; watch for news from the Trump and Eisenkot meeting"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "US releases its updated September quarter GDP figure at about 12.30am AEDT"
+    },
+    {
+      "d": "Thu 24 Dec",
+      "e": "First 48 hour holiday truce in Ukraine due to begin; ASX closes early at 2.10pm AEDT"
+    },
+    {
+      "d": "Sat 26 Dec",
+      "e": "Boxing Day: Sydney to Hobart yacht race starts"
+    },
+    {
+      "d": "Tue 29 Dec",
+      "e": "ASX reopens after the Christmas break"
+    },
+    {
+      "d": "Thu 31 Dec",
+      "e": "Second 48 hour truce in Ukraine due to begin"
+    },
+    {
+      "d": "Fri 1 Jan",
+      "e": "New federal gambling ad restrictions begin"
+    }
+  ]
+}
