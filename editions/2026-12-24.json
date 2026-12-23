@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-24",
+ "edition": "Thursday 24 December 2026",
+ "lede": [
+  "Russia hit Ukraine with a huge missile and drone attack that killed at least 19 people, just hours before a 48 hour Christmas truce took effect.",
+  "The US and China extended their trade truce by six months, even as Beijing reportedly weighs new limits on rare earth exports.",
+  "Coles says the cyber attack on Woolworths has handed it about $360 million in extra sales in just two weeks."
+ ],
+ "numbers": [
+  {
+   "label": "ASX 200",
+   "value": "8,968.5",
+   "note": "Close Wed 23 Dec, up 0.88%, a fifth straight gain"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,378.44",
+   "note": "US close Wed 23 Dec, up 0.8%"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$90.65",
+   "note": "A barrel, settled Wed 23 Dec, down about 3.5%"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "about 65.0 US cents",
+   "note": "Early Thu 24 Dec AEDT, little changed"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Russia pounds Ukraine hours before the Christmas truce begins",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+     },
+     "b": "At least 19 people were killed in Wednesday's strikes on Kyiv, Zaporizhzhia and other cities, and some outlets put the toll higher. President Volodymyr Zelenskyy said Russia used 36 ballistic missiles, 40 cruise and air launched missiles and more than 240 drones. Moscow says it hit military, energy and port targets. The truce, brokered by the US, started at 8.01am today AEDT and is due to run for 48 hours.",
+     "w": "Both sides say they will respond if the other breaks the truce, so one incident could end it. Two more pauses are planned for New Year and Orthodox Christmas, and this one sets the tone."
+    },
+    {
+     "h": "US and China extend their trade truce to July",
+     "s": {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+     },
+     "b": "The surprise six month extension moves the deadline from 10 January to 10 July 2027. Under the original deal, struck in October 2025, Washington held off on new tech restrictions and Beijing kept rare earths flowing. The announcement came about a week after Donald Trump met Xi Jinping around the G20 summit in Miami.",
+     "w": "China is Australia's biggest customer, so a calmer trade relationship helps our miners and the dollar. The catch is a US chip bill sitting on Trump's desk, which could still blow up the peace. See Tech below."
+    },
+    {
+     "h": "Trump says nothing immediate is planned on Iran after meeting Eisenkot",
+     "s": {
+      "t": "Al Jazeera",
+      "u": "https://aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+     },
+     "b": "The US President and Israeli Prime Minister Gadi Eisenkot spoke for more than an hour at Mar a Lago, covering Iran, Gaza and Syria. Trump said he was not looking at any immediate new military action. Eisenkot repeated that Iran must never have nuclear weapons. No concrete agreement was announced.",
+     "w": "Oil traders took it as good news, and Brent dropped about 3.5% after five straight rises. If that holds, it takes some pressure off Australian petrol prices heading into the holiday driving season."
+    },
+    {
+     "h": "Beirut's Christmas tree burns as Hezbollah supporters block roads",
+     "s": {
+      "t": "ABC News (US)",
+      "u": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802"
+     },
+     "b": "Protesters used burning tyres and piles of dirt to block roads around the Lebanese capital, including routes to the airport. A large Christmas tree in Martyrs' Square was set alight around the same time. Hezbollah denies responsibility and says its supporters put the fire out. The protests are over a cabinet decision to send a case about a Hezbollah explosives shipment to the country's top security court.",
+     "w": "Lebanon's government is trying to disarm Hezbollah without tipping the country into internal conflict. The tree is a symbol, but it shows how quickly that effort could turn sectarian."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The US is stepping up planning for possible strikes on Cuba, including on its drones, but officials say Trump has made no final decision.",
+     "t": "Semafor",
+     "u": "https://www.semafor.com/article/12/23/2026/us-appears-to-ramp-up-planning-for-military-strikes-on-cuba"
+    },
+    {
+     "x": "Core PCE, the US Federal Reserve's preferred inflation measure, rose to 3.4% in November, its highest in about three years, lifting the odds of a January rate rise.",
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/economy/policy/articles/feds-preferred-core-inflation-metric-192015343.html"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "Trump wavers on the AI chip bill as China weighs a rare earth ban",
+     "s": {
+      "t": "Forbes",
+      "u": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+     },
+     "b": "The President will not commit to signing the bill limiting AI chip sales to China, warning it could cause a serious trade war. Congress passed it without a single vote against. Reuters reports Beijing is considering broader rare earth export curbs in response, with a total ban among the options.",
+     "w": "The support in Congress looks strong enough to override a veto, so Trump may have limited room to stop it. Rare earths go into magnets, electric cars and weapons, and Australia is one of the few alternative suppliers."
+    },
+    {
+     "h": "Nvidia will rent out chips when it does not trust the buyer",
+     "s": {
+      "t": "Euronews",
+      "u": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"
+     },
+     "b": "Chief executive Jensen Huang says the company will keep ownership of its AI chips when it has doubts about a customer, and lease them instead. Very trusted partners in the US and elsewhere can still buy outright. The idea is that Nvidia can keep track of where its hardware ends up. It follows investigations into whether a former customer illegally shipped advanced chips to China.",
+     "w": "Renting spreads income over time rather than booking it upfront, and leaves Nvidia holding the risk if chips lose value. Investors seemed relaxed, with the shares bouncing more than 4% on Wednesday."
+    },
+    {
+     "h": "Chinese giants line up for Intel's AI chips",
+     "s": {
+      "t": "The Next Web",
+      "u": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"
+     },
+     "b": "ByteDance, Alibaba and Tencent are among companies that have committed to buy more than 2 million of Intel's Crescent Island chips, according to a Reuters report. The commitments could be worth up to US$22 billion. Sources say firm orders have not been placed, and mass production is only due to start in the second quarter of 2027.",
+     "w": "It would be a big win for Intel, which has trailed Nvidia badly in AI. But the same chip bill could complicate the sales, so treat the headline number with caution."
+    },
+    {
+     "h": "Update your iPhone: Apple patches a flaw used in targeted attacks",
+     "s": {
+      "t": "Malwarebytes",
+      "u": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update"
+     },
+     "b": "Apple has released iOS 27.3.1 to fix a hole in the iPhone backup system. The company says it may have been used in an extremely sophisticated attack on specific people. This kind of bug is called a zero day, because attackers find it before the maker has a fix ready.",
+     "w": "Most people were probably never targets, but copycats often follow once a flaw is public. Go to Settings, General, then Software Update."
+    }
+   ],
+   "quick": [
+    {
+     "x": "US intelligence reportedly found Nvidia Jetson chips in Iranian drones used against American forces, though White House ally David Sacks says they are mass market parts anyone can buy online.",
+     "t": "The Hill",
+     "u": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Every federal MP to get a duress alarm and home security",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"
+     },
+     "b": "The government has agreed in principle to all 12 recommendations of a safety review that was sped up after the alleged attack on independent MP Helen Haines in October. MPs, their partners and electorate staff would get mobile alarms with GPS. Politicians would also get a minimum security package for their main home and, where relevant, their Canberra residence. The rollout is expected to start next year.",
+     "w": "Australian politicians have long been unusually easy to approach, and this is a step away from that. The test is protecting people without making local members harder to reach."
+    },
+    {
+     "h": "ASIC and tax office services go dark over Christmas as a cyber precaution",
+     "s": {
+      "t": "SBS News",
+      "u": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56"
+     },
+     "b": "The corporate regulator switched off its registers and filing portals at 5pm yesterday, with services due back on 4 January. Some tax office services, including the Australian Business Register and online tax file number applications, are also going offline. The ATO says its systems have not been breached and its main online services will stay up. The Coalition has called the government's response to the hacking wave slow.",
+     "w": "Until January you cannot look up a company on ASIC's register, which is a common way to check for scams. Be extra careful with invoices and investment offers from names you do not know."
+    },
+    {
+     "h": "Victoria's bail laws face a Christmas Eve showdown",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018"
+     },
+     "b": "The upper house is due to debate Premier Jess Wilson's one strike bail bill today, the last sitting day of the year, and it could run into the early hours of Christmas. One Nation says it will vote the bill down unless its tougher amendment is accepted. That change would refuse bail to anyone charged with any new crime, even a minor one, while on bail for a one strike offence.",
+     "w": "The Coalition holds just 16 of 40 upper house seats, so it needs One Nation, Labor or the Greens. Whatever happens today will shape how Wilson deals with the crossbench for the rest of her term."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Victoria's separate move on laws for protests have been pushed back to February after One Nation, Labor and the Greens voted together to delay debate.",
+     "t": "The Nightly",
+     "u": "https://thenightly.com.au/australia/victoria/one-nation-delivers-blow-to-victorian-premier-jess-wilson-over-protest-law-c-23334819"
+    },
+    {
+     "x": "One Nation is aiming for a breakthrough at the NSW election on 13 March, after a December state Newspoll had Labor on 33%, One Nation on 27% and the Coalition on 21%.",
+     "t": "Crikey",
+     "u": "https://crikey.com.au/2026/12/23/nsw-election-2027-one-nation-candidates-policy-polling"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "Coles banks $360 million from Woolworths' cyber nightmare",
+     "s": {
+      "t": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/coles-sees-sales-boost-rival-002327699.html"
+     },
+     "b": "Coles estimates the disruption added about $360 million to its supermarket sales between 8 and 22 December, with online orders making up a bigger share than usual. It scrapped its old profit guidance and now expects first half supermarket earnings to beat last year's. Woolworths' online shopping has been down since 8 December and is not expected back until 2027. Coles shares rose about 2%.",
+     "w": "This puts a real dollar figure on what a hack can cost, beyond the stolen data. The question for 2027 is how many shoppers go back once Woolworths is running normally."
+    },
+    {
+     "h": "ASX makes it five wins in a row as every sector rises",
+     "s": {
+      "t": "Stockhead",
+      "u": "https://stockhead.com.au/news/closing-bell-asx-has-a-festivus-for-the-rest-of-us-as-all-11-sectors-climb/"
+     },
+     "b": "The ASX 200 climbed 0.88% to 8,968.5 on Wednesday, with all 11 sectors finishing higher. Energy led with a gain of almost 2%, helped by dearer oil at the time. Woodside rose about 2% after shipping the first gas cargo from its Scarborough project in Western Australia.",
+     "w": "Futures pointed to another rise this morning, with 9,000 points in sight. But oil has since fallen sharply, so energy stocks may give some back in today's short session."
+    },
+    {
+     "h": "Boxing Day tipped to break records, but shoppers are not really spending more",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+     },
+     "b": "Australians are forecast to spend $1.64 billion on Boxing Day, up 3.6% on last year, according to the Australian Retail Council and Roy Morgan. That growth is slower than inflation. Much of the bargain hunting has already moved to the November sales, and some stores brought their discounts forward this month.",
+     "w": "If prices rise faster than spending, people are actually buying less. It is tough timing for a sector already dealing with the collapses of David Jones and General Pants."
+    },
+    {
+     "h": "Steadfast's $7.7 billion sale clears its last big hurdle",
+     "s": {
+      "t": "Insurance Business",
+      "u": "https://www.insurancebusinessmag.com/au/news/breaking-news/court-approves-7-7-billion-steadfast-takeover-and-business-split-601851.aspx"
+     },
+     "b": "The takeover of the insurance broking group by US investors KKR and Dragoneer became legally effective on Tuesday after court approval. More than 99% of shareholder votes had backed the deal in November. The sale is due to be completed on 19 January.",
+     "w": "Another sizeable company is leaving the ASX for private ownership. Each one shrinks the pool of local shares that super funds and everyday investors can buy."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Shares in Australian rare earth miners Lynas and Iluka jumped by about 6% and 5% on fears China will restrict supply.",
+     "t": "Investing.com",
+     "u": "https://in.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-us-chip-curbs-as-china-retaliation-fears-grow-5771433"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Rare earths",
+  "body": "Rare earths are a group of 17 metals used in small amounts to make things like strong magnets, electric motors, wind turbines, phones and missiles. They are not actually that rare, but they are hard and messy to separate from the rock around them. China dominates that processing step, which gives it a powerful bargaining chip in trade fights. That is why Beijing can answer American limits on computer chips with limits on metals. Australia has large deposits and companies such as Lynas, so our miners often rise when China threatens to cut supply."
+ },
+ "ahead": [
+  {
+   "d": "Thu 24 Dec",
+   "e": "ASX closes early at 2.10pm AEDT; Victoria's upper house debates the bail bill"
+  },
+  {
+   "d": "Fri 25 Dec",
+   "e": "Christmas Day: Australian markets closed"
+  },
+  {
+   "d": "Sat 26 Dec",
+   "e": "First Ukraine truce due to end at about 8am AEDT; Boxing Day sales and the Sydney to Hobart yacht race start"
+  },
+  {
+   "d": "Tue 29 Dec",
+   "e": "ASX reopens after the Christmas break"
+  },
+  {
+   "d": "Thu 31 Dec",
+   "e": "Second 48 hour truce in Ukraine due to begin at about 8am AEDT"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "New federal gambling ad restrictions begin"
+  }
+ ]
+}
