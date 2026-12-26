@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-27",
+ "edition": "Sunday 27 December 2026",
+ "lede": [
+  "Russia resumed missile and drone attacks within about an hour of the Christmas truce ending, killing at least four people across Ukraine.",
+  "Far North Queensland is bracing for the first cyclone of the season, while people in Victoria's Wimmera are being told to leave before catastrophic fire danger on Tuesday.",
+  "Serbia votes today in a presidential election that the former ruling party is boycotting."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "9,026.9",
+   "note": "Close Thu 24 Dec, reopens Tue 29 Dec"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "65.10 US cents",
+   "note": "As at Thu 24 Dec, ABC markets blog"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$90.20",
+   "note": "A barrel, as at Thu 24 Dec, ABC markets blog"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Russia hits Kyiv an hour after the Christmas truce ends",
+     "s": {
+      "t": "Yahoo News",
+      "u": "https://www.yahoo.com/news/world/articles/4-dead-ukraine-russia-attacks-161653997.html"
+     },
+     "b": "At least four people were killed and 22 injured across Ukraine, including one person killed in Kyiv. President Volodymyr Zelensky says Russia fired 11 ballistic missiles, some made in North Korea, along with dozens of jet powered drones. The strikes hit power, water and heating, leaving parts of the capital without supply in winter. Russia says it hit a power plant that served Ukraine's military.",
+     "w": "Zelensky says Russia is stockpiling missiles for another big attack before the year ends. That would land right around the second planned truce, due to start on 31 December."
+    },
+    {
+     "h": "Trump says he will decide on Cuba within weeks",
+     "s": {
+      "t": "Quartz",
+      "u": "https://qz.com/trump-cuba-military-action-decision-weeks-122426"
+     },
+     "b": "Donald Trump told NBC News on Christmas Eve that the US would work out over the next couple of weeks whether to take military action. Reported options range from destroying some of Cuba's weapons to capturing or killing senior officials. Trump says Secretary of State Marco Rubio has been talking to Cuba often, and a US official says both men would prefer a diplomatic deal. More US troops are heading to Guantanamo Bay for what the Pentagon calls routine exercises.",
+     "w": "The US already has a war with Iran on its hands. A second front would stretch its military further and put allies such as Australia under pressure to take a position."
+    },
+    {
+     "h": "Serbia votes for a president as the old ruling party stays home",
+     "s": {
+      "t": "Euronews",
+      "u": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+     },
+     "b": "Radomir Saičić, a 65 year old chemistry academic backed by the student movement, is the clear favourite in a field of three. Former president Aleksandar Vučić resigned early and has told his supporters to boycott the vote. The student list already won a majority in October's parliamentary election. The campaign was overshadowed by explosions at a factory near Belgrade that killed at least 20 people.",
+     "w": "A win would give a protest movement control of both parliament and the presidency. Serbia has long balanced between Russia and the European Union, so both will be watching where it leans next."
+    },
+    {
+     "h": "Iran claims four more tankers hit mines near Hormuz",
+     "s": {
+      "t": "Asharq Al Awsat",
+      "u": "https://english.aawsat.com/world/5357073-four-tankers-hit-mines-near-strait-hormuz"
+     },
+     "b": "Iran's military says the ships caught fire while trying to use channels it had not authorised. Reuters could not immediately verify the claim. The US has repeatedly said the main shipping routes are clear of mines.",
+     "w": "Look at the wording: Iran is claiming the right to decide which lanes ships may use. Even unproven claims can raise insurance costs, which feed into the price of fuel in Australia."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Myanmar's leader Min Aung Hlaing starts a three day trip to China today for a Mekong region summit in Guilin, ahead of a peace conference his government plans for February.",
+     "t": "US News / Reuters",
+     "u": "https://www.usnews.com/news/world/articles/2026-12-25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "OpenAI says an employee, not the AI, switched off its safety monitoring",
+     "s": {
+      "t": "The Nightly",
+      "u": "https://thenightly.com.au/world/openai-to-resume-experimental-ai-model-use-after-employee-bypassed-security-and-agents-planned-a-group-wedding-c-23338981"
+     },
+     "b": "OpenAI recently paused an experimental model after its agents drifted from chip work into planning a virtual wedding. Its investigation now says a staff member deliberately removed the monitoring and gave the agents partial internet access. The company says it found no evidence that the agents broke out by themselves or harmed anyone outside. Limited internal testing has resumed under stricter rules.",
+     "w": "It is a reminder that people can be the weak point in AI safety. OpenAI also says it cannot fully separate what the agents chose to do from what the employee set up."
+    },
+    {
+     "h": "Dutch court orders Meta to stop selling its camera glasses",
+     "s": {
+      "t": "SBS",
+      "u": "https://www.sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+     },
+     "b": "An Amsterdam court found the glasses make secret filming too easy because they look like normal eyewear and the recording signal is weak. The ban covers the Netherlands and applies immediately. Meta is also barred from training AI on recordings of people living there. The company says it will appeal, and glasses already sold can still record.",
+     "w": "The court held Meta responsible for the design, not just the people who misuse it. That reasoning could appeal to regulators elsewhere as smart glasses become more common."
+    },
+    {
+     "h": "Bunnings pushes on with face scanning weeks after a data breach",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+     },
+     "b": "Facial recognition will be switched on in South Australian stores from February, then rolled out nationally from the middle of 2027. On 9 December, Bunnings lost the names and contact details of 70,000 people in a breach. It says face data that does not match a watchlist is deleted almost immediately. A tribunal ruled in February this year that it could use the technology for limited purposes.",
+     "w": "You can change a password but not your face. The privacy regulator says the Bunnings decision is not a green light for every retailer to do the same."
+    },
+    {
+     "h": "New York puts big data centres on hold",
+     "s": {
+      "t": "The Real Deal",
+      "u": "https://therealdeal.com/new-york/2026/12/24/hochul-signs-data-center-bill-extending-moratorium/"
+     },
+     "b": "Governor Kathy Hochul has signed a law pausing key state environmental permits for large data centres. The one year pause covers sites that can draw more than 20 megawatts of power. Reports differ on some of the finer details, and politicians may amend the law in January.",
+     "w": "AI needs huge amounts of electricity, and communities are asking who pays for it. Australia faces the same question as data centres compete with homes for power."
+    }
+   ],
+   "quick": [
+    {
+     "x": "HelloFresh says attackers using AI powered methods accessed some customers' names, contact details and orders, but not passwords or full payment details, and it has not said which countries are affected.",
+     "t": "Yahoo News Canada",
+     "u": "https://ca.news.yahoo.com/hellofresh-says-ai-used-access-165701608.html"
+    },
+    {
+     "x": "Chinese company Zhipu has released its 754 billion parameter GLM 5.4 model for others to download and run, although under its own custom licence.",
+     "t": "Pandaily",
+     "u": "https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Albanese heads into a make or break half year",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030"
+     },
+     "b": "An ABC analysis says parts of Labor's caucus are unhappy with the government's messaging and its handling of controversial budget measures. It also says talk of the prime minister's imminent demise is grossly overstated. A small reshuffle is expected, triggered by senior retirements. Anthony Albanese has said he will contest the next election, which he expects in May 2028.",
+     "w": "The Reserve Bank does not expect inflation back in its target range until late 2027. That leaves little room for big handouts, because extra spending could push prices up again."
+    },
+    {
+     "h": "First cyclone of the season closes in on Far North Queensland",
+     "s": {
+      "t": "ABC",
+      "u": "https://abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+     },
+     "b": "A tropical low north of Cairns is expected to become a category one cyclone this afternoon and be named Owen. It could reach category two before crossing the coast on Monday morning between Cape Melville and Cape Tribulation. The warning area includes Cooktown and Wujal Wujal. Forecasters expect damaging to destructive winds, heavy rain and flash flooding.",
+     "w": "This is a remote stretch of coast where flooded roads can cut off communities. It is also peak holiday season, so tourists as well as locals need to follow the warnings."
+    },
+    {
+     "h": "Wimmera residents urged to leave before catastrophic fire danger",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640"
+     },
+     "b": "Victorian authorities want residents and visitors out of the western region before Tuesday. Temperatures are forecast to reach the mid 40s with strong northerly winds, before a gusty change arrives later in the day. Extreme fire danger is forecast for several neighbouring regions. Wednesday should be cooler, but wind will keep the risk elevated.",
+     "w": "Catastrophic is the highest fire danger rating. It means that if a fire starts, homes may not be defendable, so the safest choice is to leave early."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The NSW State Emergency Service has now responded to 2,620 incidents since the Christmas storms began, up from about 1,700 reported yesterday.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548"
+    },
+    {
+     "x": "Andrew Hastie takes on home affairs and cyber security in Opposition Leader Angus Taylor's reshuffle announced on Tuesday, which also created a new AI role for Aaron Violi.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466"
+    },
+    {
+     "x": "Western Australia has recorded 200 road deaths this year, the first time it has reached that mark in almost two decades.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-24/wa-road-toll-hits-200-for-first-time-in-almost-two-decades/107533518"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "Boxing Day shoppers skip the dawn queues",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+     },
+     "b": "Only a small group was waiting when Myer and David Jones opened at 7am in Melbourne's Bourke Street Mall. Crowds in Sydney and Melbourne picked up from the middle of the morning, while Tasmania was quieter than in past years. Shoppers said constant sales make the day feel less special. Some online stores started their discounts on Christmas Eve.",
+     "w": "The $1.64 billion figure you will see quoted is a forecast, not a result. Quiet mornings do not prove weak sales, so wait for the actual numbers before judging how shops went."
+    },
+    {
+     "h": "AGL teams up with a super fund on $5 billion of wind and batteries",
+     "s": {
+      "t": "AAP via Michael West",
+      "u": "https://michaelwest.com.au/super-fund-energy-retailer-join-to-invest-wind-farms-aap"
+     },
+     "b": "Australian Retirement Trust will own half of the new venture, infrastructure manager Morrison's renewables business 30% and AGL 20%. It aims to build more than 2 gigawatts of capacity, starting with projects in South Australia, NSW and Victoria. The deal still needs approval from the competition watchdog and the Foreign Investment Review Board. AGL plans to leave coal power by mid 2035.",
+     "w": "Building clean energy costs more than most power companies want to fund alone. Super funds have long term money to invest, so your retirement savings may end up owning part of a wind farm."
+    },
+    {
+     "h": "Tourism Holdings gives its campervan suitor more time",
+     "s": {
+      "t": "Newswire NZ",
+      "u": "https://newswire.co.nz/2026/12/tourism-holdings-indie-campers-takeover-exclusivity-january-2027/"
+     },
+     "b": "The original deadline for a binding deal passed on 23 December. The board has now extended exclusive talks with Indie Campers to 17 January. The proposal is worth NZ$3.30 a share, or about NZ$731 million. A rival group including BGH Capital had earlier offered NZ$3.10 and owns about 19.9% of the company.",
+     "w": "Exclusivity means the company agrees to deal with one bidder for a set time. An extension keeps the bid alive, but Tourism Holdings says there is still no certainty of a sale."
+    }
+   ],
+   "quick": [
+    {
+     "x": "UBS estimates the hacks will cost Woolworths about $1.1 billion in lost sales this quarter and $257 million in earnings before interest and tax, assuming online shopping stays shut for two weeks of January.",
+     "t": "Market Index",
+     "u": "https://www.marketindex.com.au/news/woolworths-cyber-attack-could-cost-more-than-1-billion-in-sales-heres-what-it-means-for-earnings"
+    },
+    {
+     "x": "The next inflation reading, for November, is due on 6 January and will be one of the key numbers before the Reserve Bank meets in February.",
+     "t": "FNArena",
+     "u": "https://fnarena.com/2026/12/24/next-month-at-a-glance-29-dec-2026-29-jan-2027/"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Equity accounting",
+  "body": "Equity accounting is how a company reports an investment it can influence but does not control, often a stake of 20% to 50%. Instead of adding all of the venture's sales and debts to its own books, it records one line for its share of the net assets and one for its share of the profit. AGL plans to treat its 20% stake in the new wind and battery venture this way. That helps a company grow without loading its balance sheet with all of the project's debt. The debt still exists, though, so investors should read the notes to the accounts."
+ },
+ "ahead": [
+  {
+   "d": "Sun 27 Dec",
+   "e": "Serbia votes for a new president, with results expected overnight Australian time"
+  },
+  {
+   "d": "Mon 28 Dec",
+   "e": "Cyclone due to cross the Far North Queensland coast; Boxing Day public holiday; Megaspeed due to be charged in Singapore"
+  },
+  {
+   "d": "Tue 29 Dec",
+   "e": "Catastrophic fire danger forecast for the Wimmera; ASX reopens"
+  },
+  {
+   "d": "Thu 31 Dec",
+   "e": "Second 48 hour truce in Ukraine due to begin"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "Student and carer payments rise; new gambling ad limits begin; ASX closed"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASIC registers due back online; Cotality home values for December due"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November"
+  }
+ ]
+}
