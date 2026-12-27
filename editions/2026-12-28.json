@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-28",
+ "edition": "Monday 28 December 2026",
+ "lede": [
+  "Israel has killed Hezbollah's military chief in its first strike in the Beirut area since a ceasefire took effect in June.",
+  "The tropical low off Far North Queensland is now less likely to become a cyclone, but heavy rain is still coming, and western Victoria faces catastrophic fire danger tomorrow.",
+  "Nine David Jones stores are due to trade for the last time today, while Bunnings warns all of its online customers that their data may have been accessed."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "9,026.9",
+   "note": "Close Thu 24 Dec, closed today, reopens Tue 29 Dec"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "65.10 US cents",
+   "note": "As at Thu 24 Dec, ABC markets blog"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$90.20",
+   "note": "A barrel, as at Thu 24 Dec, ABC markets blog"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Israel kills Hezbollah's military chief near Beirut",
+     "s": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+     },
+     "b": "Hezbollah has confirmed that its chief of staff, known as Bilal Abu Issa, died in an air strike south of the Lebanese capital on Saturday night. Lebanese health authorities say at least three people were killed. He took the job after Israel killed his predecessor in November 2025. Israel says it is still committed to the ceasefire but will act to stop the group rearming, while a Hezbollah official says all options are being weighed.",
+     "w": "This is an early sign of how new Israeli prime minister Gadi Eisenkot plans to handle Lebanon. If Hezbollah hits back, a region already dealing with the Iran war gets even more dangerous, which can push up oil prices."
+    },
+    {
+     "h": "Ukraine hits a Russian weapons plant using only its own missiles",
+     "s": {
+      "t": "US News / Reuters",
+      "u": "https://www.usnews.com/news/world/articles/2026-12-27/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says"
+     },
+     "b": "President Volodymyr Zelensky says the target was the Elektrodetal plant in Russia's Bryansk region, which makes electronics for Kinzhal and Iskander missiles. He says four types of Ukrainian made missile were used, including ballistic ones. It is the first time Ukraine has claimed a strike like this without any foreign missiles. He did not say how many were fired.",
+     "w": "Western long range missiles have been in short supply. Building its own means Ukraine depends less on what allies are willing to send."
+    },
+    {
+     "h": "Student backed professor wins Serbia's presidency in a landslide",
+     "s": {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/live-news/20261227-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+     },
+     "b": "Radomir Saičić has won Sunday's vote, according to preliminary counts. The student movement puts his share at 86.6%, while independent monitoring group CRTA has it closer to 84%. Former president Aleksandar Vučić's party boycotted the election. Official final results are still to come.",
+     "w": "A protest movement that already won parliament now has the presidency too. The big margin needs some context, though, because the main rival party told its supporters to stay home."
+    },
+    {
+     "h": "Iran left a US offer of direct talks on read",
+     "s": {
+      "t": "Iran International",
+      "u": "https://www.iranintl.com/en/liveblog/202612267802"
+     },
+     "b": "Iranian news agency Fars, which is linked to the Revolutionary Guards, says a US letter proposing negotiations arrived through three intermediaries about 20 days ago. It even included a WhatsApp number to call. A senior Iranian official told Reuters that Tehran has not replied. Axios reports that Washington had ruled out lifting its naval blockade or easing sanctions straight away.",
+     "w": "Both sides want the other to move first, so a quick deal looks unlikely. Until that changes, shipping through the Strait of Hormuz stays risky and fuel prices in Australia stay exposed."
+    }
+   ],
+   "quick": [
+    {
+     "x": "A crowd crush at a stadium in Cameroon's capital, Yaoundé, killed at least 21 people before a concert by French rapper Tiakola on Saturday night.",
+     "t": "PBS / AP",
+     "u": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+     "x": "Bangladesh is on high alert because ousted prime minister Sheikh Hasina says she will return by road from India today, although the date has already moved several times.",
+     "t": "US News / Reuters",
+     "u": "https://www.usnews.com/news/world/articles/2026-12-27/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return"
+    },
+    {
+     "x": "US politicians from both major parties are warning Donald Trump not to attack Cuba without approval from Congress, as US military aircraft gather in Florida.",
+     "t": "NBC News",
+     "u": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "SK hynix starts mass producing its next AI memory chip early",
+     "s": {
+      "t": "The Korea Times",
+      "u": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+     },
+     "b": "The South Korean company has begun making HBM4E, the very fast memory that sits beside AI processors. The first version stacks eight layers for 32 gigabytes of capacity. SK hynix brought production forward from early 2027 because big customers wanted the eight layer chip sooner. It claims more than 20% better power efficiency than the previous generation.",
+     "w": "AI chips are only as fast as the memory feeding them. SK hynix leads this market, but Counterpoint Research expects Samsung to overtake it on shipments in 2027."
+    },
+    {
+     "h": "Hackers using AI hit more than 50 Chinese payment companies",
+     "s": {
+      "t": "The Daily Star / Reuters",
+      "u": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861"
+     },
+     "b": "Chinese business outlet Caixin reports that attackers got into the accounts these firms use to settle payments. They went through the connections that link company systems to banks. At least one company lost millions of yuan, or several hundred thousand dollars. China's central bank reportedly told financial institutions on 25 December to tighten their defences.",
+     "w": "Australia is not the only country copping a wave of attacks. This one matters because it targeted the plumbing that moves money, not just customer details."
+    },
+    {
+     "h": "Outgoing US officials rush through AI data centres before they leave",
+     "s": {
+      "t": "The Intercept",
+      "u": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/"
+     },
+     "b": "Officials in several US states are approving permits and tax breaks before new leaders take over in January. In Texas, Governor Greg Abbott ended a pause on data centre permits less than two weeks after losing his election. His successor, Gina Hinojosa, has promised to stop new approvals until there are tougher rules. She has said she cannot halt projects already being built.",
+     "w": "Data centres have become a real voting issue because of their power and water use. Yesterday's New York pause and this rush show how differently states are handling the same problem."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Fashion chain Supré says 32,462 customers may have had full card details stolen by hidden code on its online checkout between 10 November and 24 December, so check your statements if you bought anything.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Wong says Australia will not curl up while the US and China bend the rules",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158"
+     },
+     "b": "Foreign Minister Penny Wong told the ABC's Politics Now podcast that Australia will work with other middle powers on AI, security and trade, even if the two giants do not agree. She does not expect a global AI treaty soon, given the Trump administration's lack of enthusiasm for regulation. Instead, she wants like minded countries to build shared standards. She says the US is still Australia's principal strategic partner.",
+     "w": "Middle powers are countries with some influence but not enough to set the rules alone. Australia relies on trade, so it has a lot to lose if big countries simply do what they like."
+    },
+    {
+     "h": "Coalition gains most in Victoria as Newspoll sums up the end of 2026",
+     "s": {
+      "t": "The Poll Bludger",
+      "u": "https://www.pollbludger.net/2026/12/28/newspoll-quarterly-aggregates-october-to-december-open-thread/"
+     },
+     "b": "Newspoll has combined its polls from early October to early December, covering 4,902 voters. Nationally, Labor fell two points and One Nation fell three, while the Coalition rose three. In Victoria, Labor dropped six and the Coalition gained six. The Coalition also rose five points in Queensland and seven in South Australia, but there was little movement in NSW and none in Western Australia.",
+     "w": "Combining polls gives bigger samples in each state, so the results are more useful than one poll. The next federal election is still a long way off, so treat this as a snapshot and not a prediction."
+    },
+    {
+     "h": "Record nine people jailed for NDIS fraud this year",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994"
+     },
+     "b": "That is up from three in 2025. The longest sentence was seven years and six months, given to a Sydney woman in September. Another seven people have pleaded guilty and will be sentenced in the new year. The government credits its fraud taskforce and claims $2.5 billion in savings since late 2022, while the opposition's Dan Tehan asks why it took so long.",
+     "w": "The NDIS is one of the biggest items in the federal budget. Stopping fraud saves money without cutting support for people with disability, but the savings figure is the government's own."
+    },
+    {
+     "h": "Far North Queensland's cyclone threat eases, but the rain does not",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"
+     },
+     "b": "Yesterday this system was expected to become Cyclone Owen. The Bureau of Meteorology now says that is less likely before it crosses the coast between Cape Melville and Cooktown today. Between 150 and 200 millimetres of rain could fall before the middle of the afternoon, with gusts of 60 to 90 kilometres an hour. Lizard Island has already recorded 193 millimetres.",
+     "w": "A system does not need a name to be dangerous. Flash flooding can cut off remote communities, so warnings still matter even if the cyclone never forms."
+    }
+   ],
+   "quick": [
+    {
+     "x": "All parks in Victoria's Wimmera and Mallee fire districts will close on Tuesday because of catastrophic fire danger, and campers have to leave today.",
+     "t": "National Tribune",
+     "u": "https://www.nationaltribune.com.au/wimmera-and-mallee-park-closures-catastrophic-fire-danger-tuesday-29-december-2026"
+    },
+    {
+     "x": "Victoria's half price public transport ends on 31 December, which doubles the daily adult fare cap from $5.70 to $11.40, but travel stays free for under 18s.",
+     "t": "YourLifeChoices",
+     "u": "https://www.yourlifechoices.com.au/travel/half-price-public-transport-fares-axed-but-seniors-retain-one-valuable-perk/"
+    },
+    {
+     "x": "A 10 year adult passport is expected to go from $422 to about $439 on 1 January, so applying before then should save you a few dollars.",
+     "t": "The Nightly",
+     "u": "https://thenightly.com.au/australia/why-january-1-centrelink-rises-wont-ease-the-rent-squeeze-for-students-carers-c-23316448"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "Nine David Jones stores are due to shut for good today",
+     "s": {
+      "t": "The Nightly",
+      "u": "https://thenightly.com.au/business/david-jones-store-closures-nine-shops-to-close-on-december-28-as-2000-lose-jobs-c-23345204"
+     },
+     "b": "The list includes Macarthur Square and Warringah Mall in Sydney, plus stores in Queensland, Victoria, South Australia and Western Australia. In all, 23 of the 38 stores are closing. Job loss estimates vary, with The Nightly reporting about 2,000 and the ABC about 1,600. The 188 year old retailer went into voluntary administration in early November.",
+     "w": "Canberra's Woden store has already gone, closing on 19 December. Big department stores are also anchor tenants, so when one leaves, the smaller shops around it can lose foot traffic."
+    },
+    {
+     "h": "Bunnings warns every online customer after its data breach",
+     "s": {
+      "t": "Bushletter",
+      "u": "https://www.bushletter.com/bunnings-warns-all-online-shoppers-their-data-may-have-been-accessed/"
+     },
+     "b": "Bunnings first said about 70,000 people were affected. It has now emailed all of its online customers because it cannot be sure who else was caught up in a second incident, disclosed on 14 December. Names, contact details, addresses, order details and Flybuys numbers may have been accessed. The company says passwords, birth dates and card details were not.",
+     "w": "The final number could be much bigger than 70,000, but nobody knows yet. Scammers can use real order details to sound convincing, so be careful with any message claiming to be from Bunnings."
+    },
+    {
+     "h": "Maker of the green whistle agrees to an $86 million takeover",
+     "s": {
+      "t": "Kalkine",
+      "u": "https://kalkine.com.au/news/healthcare/why-is-medical-developments-international-asxmvp-board-backing-aspen-apacs-cash-offer"
+     },
+     "b": "Medical Developments International makes Penthrox, the inhaled painkiller often used by paramedics and at sports grounds. Aspen Asia Pacific has offered 74.3 cents a share in cash in a deal announced on 23 December. That is about 79% above the last price before the offer. The board supports it, and shareholders are expected to vote in April.",
+     "w": "A huge premium sounds great, but it also shows how low the shares had fallen. It is another small Australian company set to leave the ASX."
+    },
+    {
+     "h": "Canberra expects iron ore income to shrink by a quarter",
+     "s": {
+      "t": "Department of Industry",
+      "u": "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026"
+     },
+     "b": "The government's latest resources outlook, released last week, sees iron ore exports falling from $103 billion this financial year to $77 billion in 2030 to 2031, after adjusting for inflation. The main reasons are lower prices, declining ore quality and a stronger Australian dollar. The amount shipped is only expected to slip slightly. Iron ore should still be Australia's biggest export.",
+     "w": "Mining profits pay a lot of company tax. When the price falls, the federal budget and Western Australia both feel it, even if the ships are just as full."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The ASX is closed today and reopens on Tuesday after finishing above 9,000 points on Christmas Eve.",
+     "t": "IBTimes Australia",
+     "u": "https://www.ibtimes.com.au/asx-christmas-boxing-day-trading-holiday-2026-1881810"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "High bandwidth memory (HBM)",
+  "body": "High bandwidth memory is a type of computer memory built by stacking chips on top of each other, like floors in a building. Bandwidth means how much data can move at once. AI processors need to pull in enormous amounts of data, and ordinary memory cannot keep up, so the processor ends up waiting around. Stacking the memory and placing it right beside the processor gives the data a shorter, wider road. Only a few companies can make it, mainly SK hynix, Samsung and Micron, so a shortage of memory can hold up the whole AI industry."
+ },
+ "ahead": [
+  {
+   "d": "Mon 28 Dec",
+   "e": "Tropical low due to cross the Far North Queensland coast; Megaspeed due to be charged in Singapore; ASX closed"
+  },
+  {
+   "d": "Tue 29 Dec",
+   "e": "Catastrophic fire danger forecast for the Wimmera; ASX reopens"
+  },
+  {
+   "d": "Thu 31 Dec",
+   "e": "Second 48 hour truce in Ukraine due to begin; half price public transport ends in Victoria"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "Student and carer payments rise; new gambling ad limits begin; ASX closed"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASIC registers due back online; Cotality home values for December due"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November"
+  }
+ ]
+}
