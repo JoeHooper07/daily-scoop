@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-30",
+ "edition": "Wednesday 30 December 2026",
+ "lede": [
+  "The UN chief says the US strikes on Cuba broke international law, but an emergency Security Council meeting ended without any action.",
+  "Google says a hacker stole code from two of its Gemini AI models over Christmas.",
+  "Victoria came through a catastrophic fire day with far less damage than feared, although about 30,000 customers were still without power on Tuesday evening."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "9,078",
+   "note": "Close Tue 29 Dec, up about 0.6%"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "about 65 US cents",
+   "note": "Tue 29 Dec, little changed"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$89.37",
+   "note": "A barrel, settled Tue 29 Dec, down 0.9%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "UN chief condemns Cuba strikes, but the Security Council takes no action",
+     "s": {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+     },
+     "b": "The Security Council held an emergency meeting on Tuesday, New York time. Secretary General Antonio Guterres called Monday's strikes a violation of international law and urged restraint. US ambassador Mike Waltz defended them, while Cuba said it threatens nobody. Donald Trump has described the attack as phase one and warned Cuba that retaliating would be foolish.",
+     "w": "The US can veto any binding resolution, so real pressure is more likely to come from Congress or from allies. Australia has already said it does not support the strikes."
+    },
+    {
+     "h": "Trump calls Taiwan part of China, and Taipei pushes back",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+     },
+     "b": "The comment came in Sunday's social media post about the AI chip bill. Trump wrote that almost all chips are made in China and put Taiwan in brackets. Taiwan's foreign ministry called the remark erroneous and said neither side is subordinate to the other. We found no sign of a formal change in US policy.",
+     "w": "Washington chooses its words on Taiwan very carefully, so even a throwaway line gets noticed. A conflict there would hit Australia's biggest trading partner and the world's main source of advanced chips."
+    },
+    {
+     "h": "Two more tankers hit near the Strait of Hormuz",
+     "s": {
+      "t": "RTE",
+      "u": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/"
+     },
+     "b": "Two oil tankers were struck by unidentified projectiles off Oman on Monday, according to the British maritime agency that tracks shipping incidents. One crew member was reported injured. Iran has blamed sea mines for recent tanker explosions, but a shipping advisory centre says the documented attacks involved projectiles. Trump says the US has total control of the strait.",
+     "w": "Neither side has moved on talks since Iran set out its conditions. Oil still fell on Tuesday because tankers kept sailing, which is good news for petrol prices for now."
+    },
+    {
+     "h": "Russia keeps striking Ukraine as the New Year truce approaches",
+     "s": {
+      "t": "Kyiv Post",
+      "u": "https://www.kyivpost.com/post/94155"
+     },
+     "b": "Russian attacks killed at least seven people across Ukraine in about a day, including in Zaporizhzhia and Shostka. Another 169 drones and decoys were launched overnight into Tuesday, according to Ukraine. The much larger missile strike that Kyiv has warned about had not been reported in the coverage we found. The 48 hour truce is due to start on Thursday morning, Australian time.",
+     "w": "The Christmas truce also came straight after a heavy barrage. If the pattern repeats, the hours before the pause could be the most dangerous."
+    }
+   ],
+   "quick": [
+    {
+     "x": "House Democrats plan to push a war powers resolution on Cuba next week, once they take control of the chamber.",
+     "t": "CBS Austin",
+     "u": "https://cbsaustin.com/news/local/trump-faces-war-powers-fight-after-cuba-strikes-as-un-prepares-emergency-meeting"
+    },
+    {
+     "x": "Finland says it will keep investigating the Russian missile it shot down, despite Vladimir Putin blaming a technical fault.",
+     "t": "Yle",
+     "u": "https://yle.fi/a/74-20264274"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "Hacker steals code from two Google Gemini models",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+     },
+     "b": "Google says the attacker got into a cloud testing environment on 24 and 25 December through a weakness involving an employee credential. They copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. Google says it has blocked the access and found no sign that customer or user data was touched. It has not said how much code was taken or who did it.",
+     "w": "How serious this is depends on exactly what was copied, and Google has not spelled that out. It also shows that a single login problem can expose even the best resourced tech companies."
+    },
+    {
+     "h": "Five AI bosses will face the US Congress in February",
+     "s": {
+      "t": "NBC News",
+      "u": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+     },
+     "b": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Anthropic's Dario Amodei are due to testify on 9 February. The House Energy and Commerce Committee is running the hearing on AI safety. Incoming chair Frank Pallone, a Democrat, says Americans want enforceable rules for the technology.",
+     "w": "It is set to be the new Congress's first big AI hearing. Any US rules would shape the tools Australians use every day, because most of the major models are built there."
+    },
+    {
+     "h": "China's Moore Threads unveils a rival to Nvidia's AI systems",
+     "s": {
+      "t": "Global Times",
+      "u": "https://www.globaltimes.cn/page/202612/1377140.shtml"
+     },
+     "b": "The Beijing chipmaker launched its S6000 chip on Tuesday, along with a system that links 256 of them for training AI models. It says the new chip has three times the AI computing power of its predecessor. Those claims have not been independently verified, and reports say the products have yet to earn any revenue. Global Times, the source here, is Chinese state media.",
+     "w": "The launch comes days before new US limits on chip sales to China begin. Supporters say the limits will slow China down, while critics argue they give Chinese firms more reason to build their own."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Chip stocks dragged Wall Street lower on Tuesday, with Micron among the hardest hit as investors worried about export limits and rising bond yields.",
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Victoria avoids the worst on a catastrophic fire day",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+     },
+     "b": "Emergency warnings were downgraded by Tuesday night after a day of near misses. Around 50 fires were recorded across the state, but early reports point to minimal damage. About 30,000 customers had no power at 7pm, many of them in the west. Cooler weather is forecast today, and no fire bans were expected.",
+     "w": "The warnings did their job, even if the forecast disaster did not arrive. It is still only December, so the state has a long stretch of summer ahead."
+    },
+    {
+     "h": "Caps on political donations start on Friday",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"
+     },
+     "b": "From 1 January a donor can give no more than $50,000 a year to any one recipient at the federal level, and $1.6 million in total. There has been no federal cap until now. Donations above $5,000 must be disclosed, down from $17,300, and they will be published much faster. New limits on campaign spending also begin.",
+     "w": "Supporters say this reduces the influence of big money. Critics, including former independent MP Zoe Daniel, argue it favours established parties over newcomers, and a High Court challenge is under way."
+    },
+    {
+     "h": "Labor MP tells hacked customers to vote with their feet",
+     "s": {
+      "t": "The Nightly",
+      "u": "https://thenightly.com.au/politics/patrick-gorman-tells-ai-cyber-breach-hit-consumers-to-vote-with-feet-rather-than-enforcing-strict-data-rules-c-23350471"
+     },
+     "b": "Patrick Gorman says people unhappy with how a company handles their data should take their business elsewhere. He was asked whether a proposed right to have personal data deleted should cover private companies, and he did not give a direct answer. He pointed to existing rules that discourage firms from keeping data longer than they need it. The comments follow a wave of attacks on retailers and government agencies.",
+     "w": "Switching shops does not get your old data back. The real policy question is whether businesses should be forced to delete it, and the government has not settled that publicly."
+    },
+    {
+     "h": "Union boss tells Queensland Labor to renew its team",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828"
+     },
+     "b": "Queensland Council of Unions leader Jacqueline King wants Opposition Leader Steven Miles to reshuffle his frontbench and change his leadership style. King warns the party could otherwise face a wipeout like the one in Victoria. The unions are still backing Miles into the new year. The LNP government says the comments show his leadership is in trouble.",
+     "w": "Unions supply Labor with money, members and campaign muscle, so public criticism stings. It also shows how far November's Victorian loss is echoing through the party."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The Coalition's foreign affairs spokesman Ted O'Brien has called for more communication with Washington to give context to the Cuba strikes.",
+     "t": "CityNews",
+     "u": "https://citynews.com.au/2026/australia-joins-condemnation-of-us-attack-on-cuba/"
+    },
+    {
+     "x": "Medicare safety net thresholds rise by 3.9% on Friday, so you will need to spend more on out of hospital care before the higher rebates kick in.",
+     "t": "SBS",
+     "u": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+    },
+    {
+     "x": "Hawthorn AFL player Jarman Impey, 31, has died after a boat capsized on the Murray River near Torrumbarry on Monday evening.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "ASX makes it seven gains in a row as rare earths jump",
+     "s": {
+      "t": "Stockhead",
+      "u": "https://stockhead.com.au/news/closing-bell-asx-stretches-santa-rally-to-seven-as-rare-earths-shrug-off-mining-weakness/"
+     },
+     "b": "The ASX 200 rose about 0.6% to 9,078 in its first session since Christmas Eve. Lynas gained 4.9% and Iluka also climbed, even though the wider mining sector was weak. Traders are betting China could restrict rare earth exports in response to the new US chip limits. Beijing has not announced any such move.",
+     "w": "Rare earths go into electric motors, electronics and weapons, and China dominates supply. That makes Australian producers an obvious bet when tensions rise, but these gains rest on speculation and could reverse quickly."
+    },
+    {
+     "h": "Home prices in the five biggest capitals are now 12% off their peak",
+     "s": {
+      "t": "MacroBusiness",
+      "u": "https://www.macrobusiness.com.au/2026/12/australian-capital-city-house-prices-fall-12/"
+     },
+     "b": "Cotality's daily index shows values across the five major capitals have dropped 12.1% since early April. Sydney is down 13.8%, Brisbane 13.3% and Perth 14.2% from their peaks. The decline has sped up in the last few months of the year. Full December figures are due on Monday.",
+     "w": "Cheaper homes help first home buyers, but higher interest rates limit what they can borrow. Falling prices can also make existing owners spend less, which slows the wider economy."
+    },
+    {
+     "h": "The home battery rebate shrinks on Friday",
+     "s": {
+      "t": "SolarQuotes",
+      "u": "https://www.solarquotes.com.au/battery-storage/federal-rebate/"
+     },
+     "b": "Batteries installed from 1 January will get about 16% less federal support per usable kilowatt hour. What counts is the installation date, not the day you sign the contract. Further cuts are listed for March and April that mainly hit bigger batteries, although some guides still describe those as proposed.",
+     "w": "The rebate has always been designed to shrink over time. If you or your parents are weighing one up, get a fresh quote, because an old one may include a discount you can no longer get."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The Aussie dollar has lost about 8% against the US dollar in a few months, which pushes up import prices and adds to the Reserve Bank's inflation headache.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
+    },
+    {
+     "x": "Goodman Group, Transurban and Charter Hall are among the shares going ex dividend today, so their prices may dip at the open.",
+     "t": "Motley Fool",
+     "u": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/"
+    },
+    {
+     "x": "Brent oil fell 0.9% to US$89.37 a barrel on Tuesday, after briefly topping US$91 on the tanker attacks.",
+     "t": "QNC News",
+     "u": "https://qncnews.com/2026/12/29/oil-settles-lower-as-crude-flows-outweigh-middle-east-tensions/"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Strategic ambiguity (the US position on Taiwan)",
+  "body": "This is why one line from Trump caused such a stir. Officially, the US recognises Beijing as China's government and only acknowledges its claim that Taiwan is part of China, without endorsing it. Washington also sells Taiwan weapons but does not say clearly whether it would fight to defend it. The vagueness is deliberate: it is meant to discourage China from invading and Taiwan from declaring independence. If a president appears to pick a side, even casually, both governments have to work out whether the policy has changed or he was just speaking loosely."
+ },
+ "ahead": [
+  {
+   "d": "Wed 30 Dec",
+   "e": "Beyond the Valley festival due to open after losing its first two days to fire danger"
+  },
+  {
+   "d": "Thu 31 Dec",
+   "e": "New Year truce in Ukraine due to begin, about 8am; US Federal Reserve minutes, 6am; ASX closes early"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "Political donation caps and gambling ad limits begin; US AI chip export law due to take effect; ASX closed"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASX reopens; Cotality home values for December due; new US Congress begins (Sunday, US time)"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November, 11.30am"
+  }
+ ]
+}
