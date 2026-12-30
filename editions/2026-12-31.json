@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-31",
+ "edition": "Thursday 31 December 2026",
+ "lede": [
+  "Donald Trump has called in his national security team to weigh new strikes on Iran, and no decision had been reported as this edition was written.",
+  "The New Year truce in Ukraine has begun, hours after both sides reported deadly attacks.",
+  "The US Federal Reserve expects to keep raising interest rates in 2027, which helped push Wall Street to a third straight loss."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "9,075.8",
+   "note": "Close Wed 30 Dec, down 0.02%"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "about 65 US cents",
+   "note": "Wed 30 Dec, slightly weaker"
+  },
+  {
+   "label": "Brent oil",
+   "value": "about US$87",
+   "note": "A barrel, settled Wed 30 Dec, down more than 2%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Trump gathers his security team to weigh new strikes on Iran",
+     "s": {
+      "t": "Axios",
+      "u": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+     },
+     "b": "The meeting was set for Wednesday evening at Mar-a-Lago, US time, with JD Vance, Marco Rubio and Pete Hegseth among those expected. Officials say Trump is considering whether new strikes would push Iran back to negotiations, and that he had not decided. Iran turned down direct talks this week unless sanctions and the US naval blockade end. Israel is reportedly on alert.",
+     "w": "Just over a week ago Trump said there was no immediate plan to attack. Renewed fighting could send oil sharply higher, and Australians would soon notice that at the bowser."
+    },
+    {
+     "h": "New Year truce begins in Ukraine after a deadly final day",
+     "s": {
+      "t": "CNN",
+      "u": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+     },
+     "b": "The 48 hour pause started about 8am today, Australian eastern daylight time. Before it did, Ukraine says Russia fired more than 50 missiles and around 350 drones, cutting power in several cities. Local authorities counted eight deaths across Ukraine over the day, while Moscow reported 15 people killed in a Russian border town. A power cut also trapped 223 miners underground in Kryvyi Rih, and the city's mayor says all were brought up.",
+     "w": "This is the second of three holiday truces brokered by the US. They have brought short breaks and prisoner swaps, but no sign yet of a lasting ceasefire."
+    },
+    {
+     "h": "Trump says Cuba has US terms, but Havana disputes there were talks on them",
+     "s": {
+      "t": "Latin Times",
+      "u": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673"
+     },
+     "b": "Trump says Secretary of State Marco Rubio has delivered Washington's terms and is in regular contact with Cuban officials. He has not said what the terms are, and Havana says it never discussed them. President Miguel Díaz-Canel has vowed not to surrender. The White House has also formally notified Congress of Monday's strikes.",
+     "w": "The two governments cannot even agree on whether they are negotiating. That makes it harder to judge if a second round of strikes is likely."
+    },
+    {
+     "h": "UN peacekeepers' mandate in Lebanon ends today",
+     "s": {
+      "t": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169041"
+     },
+     "b": "The force, known as UNIFIL, now moves into a withdrawal that must be finished by the end of 2027. It still has about 7,500 peacekeepers from 48 countries. The UN's peacekeeping chief says the risk of a security vacuum is real. Lebanon wanted troops to stay while its own army spreads across the south.",
+     "w": "The timing is awkward, coming days after Israel killed Hezbollah's military chief near Beirut. There will be fewer neutral eyes on one of the region's most dangerous borders."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Incoming Senate foreign relations chair Chris Coons, a Democrat, wants Marco Rubio to testify in January about the Cuba strikes.",
+     "t": "The Washington Sun",
+     "u": "https://www.washingtonsun.com/administration/cuba-strikes-marco-rubio"
+    },
+    {
+     "x": "Benjamin Netanyahu says his bloc will back Prime Minister Gadi Eisenkot's government if it carries out a strike on Iran, while opposing it on other issues.",
+     "t": "Times of Israel",
+     "u": "https://timesofisrael.com/liveblog_entry/netanyahu-again-vows-to-back-government-if-it-carries-out-strike-on-iran"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "Google will not say if hackers took the core of its Gemini models",
+     "s": {
+      "t": "The Decoder",
+      "u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+     },
+     "b": "Parent company Alphabet has told US regulators the Christmas theft was a material cyber incident, meaning it could matter to investors. It has confirmed that code was taken but has not said whether that included model weights, the learned settings that make an AI work. The Financial Times reports the FBI is investigating, though the bureau will neither confirm nor deny it.",
+     "w": "This is the question that matters most. Someone with the weights and enough computing power could run a copy of the model, and might be able to strip out its safety limits."
+    },
+    {
+     "h": "Equifax customers report loan attempts in their names after a breach",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+     },
+     "b": "At least 10 people have told the ABC they were alerted to $1,000 loan enquiries through Pepper Money that they did not make. Equifax says someone used a lending customer's login to view individual credit files over three days. It has shut off the access and will write to those affected. The reports we found did not include a total number of people.",
+     "w": "Credit files are very useful to identity thieves. You can get a free copy of your credit report every three months, and you can ask for a temporary ban that blocks access to it."
+    },
+    {
+     "h": "SpaceX engineers secretly used Claude to train Grok, report says",
+     "s": {
+      "t": "Forbes",
+      "u": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+     },
+     "b": "The New York Times reports that staff used rival Anthropic's AI for more than a year to help build Elon Musk's chatbot. Anthropic complained, and SpaceX reportedly cut off employee access last month. The account relies on unnamed sources, and neither company immediately responded to Reuters.",
+     "w": "Training one AI on the answers of another is called distillation. It can be a cheap shortcut, and it is becoming a major fight over who owns what in AI."
+    },
+    {
+     "h": "Broadcom reportedly lends Oracle up to US$15.7 billion for OpenAI chips",
+     "s": {
+      "t": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+     },
+     "b": "Oracle would use the loan to buy Jalapeño chips, which OpenAI designed with Broadcom, and could then lease them to OpenAI. Both Oracle and Broadcom disclosed a loan of this size this month without naming the other side. The link comes from a report by The Information, and the companies have not confirmed it.",
+     "w": "In effect, a supplier would be lending a customer the money to buy its products. That keeps the AI boom moving, but it also ties the companies' fortunes together if demand slows."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Stan will let viewers opt out of gambling ads from Friday, when new federal rules begin.",
+     "t": "TV Blackbox",
+     "u": "https://tvblackbox.com.au/page/2026/12/30/how-to-switch-off-gambling-ads-australian-tv-radio-streaming"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Seven NSW council areas declared disaster zones after Christmas floods",
+     "s": {
+      "t": "NBN News",
+      "u": "https://www.nbnnews.com.au/2026/12/30/natural-disaster-zone-declared/"
+     },
+     "b": "The federal and state governments signed off on the declaration on Tuesday night. It covers Newcastle, Lake Macquarie, Port Stephens, Central Coast, MidCoast, Eurobodalla and the Northern Beaches. Help for households applies only in Newcastle, Port Stephens and MidCoast. Grants of up to $18,000 are available there to replace essentials for people on low incomes without insurance.",
+     "w": "The declaration lets councils recover eligible emergency costs from the state and Canberra. Expect some debate over why residents in four of the seven areas miss out on household help."
+    },
+    {
+     "h": "Gambling ad limits start tomorrow, and neither side is happy",
+     "s": {
+      "t": "Proactive Investors",
+      "u": "https://www.proactiveinvestors.com/companies/news/1104134/australia-s-1-8-million-gambling-advertising-crackdown-begins-on-new-year-s-day-1104134.html"
+     },
+     "b": "Betting ads will be banned during live sport in the daytime and early evening, and on sports uniforms and at venues, with racing exempt. TV ads will be capped at three an hour until 8.30pm. Athletes, celebrities and influencers can no longer promote betting. Companies face fines of up to $1.8 million.",
+     "w": "The betting industry calls the rules draconian, while the Alliance for Gambling Reform wanted a full ban. Broadcasters warn they will lose money that helps fund news and sport."
+    },
+    {
+     "h": "A court case could undo the new donation caps",
+     "s": {
+      "t": "AAP",
+      "u": "https://aapnews.aap.com.au/news/new-era-begins-for-australian-political-funding"
+     },
+     "b": "The biggest election funding changes in 40 years begin tomorrow, but the High Court is expected to hear a challenge in the middle of 2027. Former crossbenchers Zoe Daniel and Rex Patrick argue that the spending caps breach the implied freedom of political communication. Critics also say parties with branches in every state can collect up to $450,000 from one donor, against $50,000 for an independent.",
+     "w": "If the court strikes out key sections, the whole scheme could fall. Parties may have to plan for the 2028 election without knowing which rules will apply."
+    },
+    {
+     "h": "Armed police will patrol Sydney's New Year's Eve crowds",
+     "s": {
+      "t": "AAP",
+      "u": "https://aapnews.aap.com.au/news/skies-set-to-sizzle-and-drizzle-on-new-year-s-revellers"
+     },
+     "b": "About one million people are expected around the harbour tonight. Some officers will carry long firearms, and police describe them as a deterrent and a quick response if needed. Around 1,000 extra train and bus trips are planned. Storm clouds may hang over the 9pm fireworks but could clear before midnight.",
+     "w": "Visible weapons at public events have become more common in NSW since the Bondi attack in December 2025. Police say there is no specific threat."
+    }
+   ],
+   "quick": [
+    {
+     "x": "One Nation is polling at about 27% of the primary vote across several surveys, around the same level as Labor, according to a review of the political year.",
+     "t": "The New Daily",
+     "u": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/29/australian-politics-2026"
+    },
+    {
+     "x": "Today is the last day to lodge an adult passport application at $422 before the fee rises to about $439.",
+     "t": "Canberra Times",
+     "u": "https://www.canberratimes.com.au/story/9404190/how-much-australias-passport-cost-will-rise-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "The Fed signals more rate rises, and shares slip again",
+     "s": {
+      "t": "Kitco",
+      "u": "https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps"
+     },
+     "b": "Minutes from the US central bank's December meeting show almost all officials expect more increases in 2027. Two saw a case for a bigger rise than the quarter point they delivered, which took rates to between 4% and 4.25%. The S&P 500 fell 0.8% on Wednesday, its third loss in a row. Futures pointed to a drop of about 0.5% for the ASX this morning.",
+     "w": "Higher US rates tend to pull money towards the US dollar and away from ours. A weaker Aussie dollar makes imports dearer, which makes the Reserve Bank's inflation job harder."
+    },
+    {
+     "h": "The ASX winning streak ends by a whisker",
+     "s": {
+      "t": "Stockhead",
+      "u": "https://stockhead.com.au/news/closing-bell-asx-falls-just-short-of-eight-straight-as-google-gets-hacked/"
+     },
+     "b": "The ASX 200 slipped 0.02% to 9,075.8 on Wednesday, ending a run of seven gains. Property was the weakest sector, down 1.45%, partly because many trusts began trading without their latest payout. Tech lost 0.6%. The index is up about 4% for 2026 with one short session to go.",
+     "w": "A 4% rise is modest, although dividends come on top. Energy shares did far better, gaining more than 30% as the Iran war pushed up oil prices."
+    },
+    {
+     "h": "Goodman venture hits back after NextDC rejects its plan",
+     "s": {
+      "t": "Digital Realty",
+      "u": "https://investor.digitalrealty.com/news-releases/news-release-details/re-ackland-responds-nextdc-board-announcement"
+     },
+     "b": "Goodman and US company Digital Realty own 19.9% of the data centre operator through a venture called Ackland. They wanted two board seats and new NextDC shares in return for local data centres. NextDC's board said that would hand over effective control without paying shareholders extra. Ackland says it is disappointed and is not seeking control, but it has kept the option of a later bid.",
+     "w": "Data centres are the physical backbone of AI, so ownership is hotly contested. NextDC is already facing two shareholder class actions, which adds to the pressure on its board."
+    },
+    {
+     "h": "Woolworths takes its first step back online",
+     "s": {
+      "t": "Motley Fool",
+      "u": "https://www.fool.com.au/2026/12/31/woolworths-announces-first-major-step-after-cyberattack-is-the-rebound-underway/"
+     },
+     "b": "Its Milkrun delivery app is running again in about half the suburbs it normally covers. Customers cannot earn or use Everyday Rewards points on those orders yet. The main online store is still down and is not due back until some time in 2027. Woolworths has also paused its facial recognition trial at two Canberra stores, Woden and Gungahlin.",
+     "w": "A staged return lets the company check that each system is safe. Every extra week offline also gives Coles and Aldi more time to win over its customers."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Oil fell on Wednesday, with Brent near US$87 a barrel, after US crude stockpiles rose by more than expected.",
+     "t": "investingLive",
+     "u": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/"
+    },
+    {
+     "x": "Insurers had received more than 3,150 claims from the Newcastle region's Christmas Day floods, most of them for homes, and expect more.",
+     "t": "Gloucester Advocate",
+     "u": "https://www.gloucesteradvocate.com.au/story/9415058/newcastle-seeks-disaster-declaration-after-christmas-floods/"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Control premium",
+  "body": "This is what the NextDC fight is really about. Owning enough of a company to steer its decisions is worth more than owning a small slice, so a buyer who wants control usually has to pay well above the market price. That extra amount is the control premium, and it goes to the shareholders who sell. In Australia, a buyer generally cannot go above 20% of a listed company without making a formal offer or using an approved exception, which is why a 19.9% stake is so common. NextDC's board argues that board seats plus new shares would give Goodman and Digital Realty control without that payment, and the pair deny they are seeking it."
+ },
+ "ahead": [
+  {
+   "d": "Thu 31 Dec",
+   "e": "ASX closes early at 2.10pm; Sydney fireworks at 9pm and midnight"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "Donation caps, gambling ad limits and the US AI chip export law begin; ASX closed"
+  },
+  {
+   "d": "Sat 2 Jan",
+   "e": "New Year truce in Ukraine due to end, about 8am"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASX reopens; Cotality home values for December due; new US Congress begins (Sunday, US time)"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November, 11.30am; Orthodox Christmas truce in Ukraine due to begin, about 8am"
+  },
+  {
+   "d": "Thu 7 Jan",
+   "e": "CES tech show opens in Las Vegas (Wednesday, US time)"
+  },
+  {
+   "d": "Sat 9 Jan",
+   "e": "US jobs report for December, 12.30am"
+  }
+ ]
+}
