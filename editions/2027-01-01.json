@@ -1,0 +1,269 @@
+{
+ "date": "2027-01-01",
+ "edition": "Friday 1 January 2027",
+ "lede": [
+  "Donald Trump says he has not decided whether to restart major strikes on Iran, and oil jumped about 7% on the uncertainty.",
+  "Woolworths says December's cyber attacks have cost it about $1 billion in sales, far above its first estimate of $180 million.",
+  "The US starts charging a 15% tariff on refined copper today, which sent copper prices and several Australian miners higher."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "8,994.5",
+   "note": "Close Thu 31 Dec, down 0.9%, up 3.2% for 2026"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "about 65 US cents",
+   "note": "Around the end of trade on 31 Dec"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$90.33",
+   "note": "A barrel, settled Thu 31 Dec, up about 7%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Trump says there is still no decision on striking Iran",
+     "s": {
+      "t": "Axios",
+      "u": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+     },
+     "b": "Trump told Axios by phone on Thursday that he had not made up his mind, a day after meeting his security team at Mar-a-Lago. His advisers are reported to be split. Some want a return to major combat, while others prefer tougher sanctions or limited strikes alongside the naval blockade. Iran's foreign minister says its forces are more prepared than ever, and Qatar and Oman are trying to calm things down.",
+     "w": "Trump could decide at any moment, so this may move quickly over the long weekend. Democrats also plan to push limits on his war powers once the new Congress is sworn in."
+    },
+    {
+     "h": "Saudi led coalition says the Houthis are mining the Red Sea",
+     "s": {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+     },
+     "b": "The coalition says it has found and removed 26 naval mines placed along shipping routes in the southern Red Sea. The Houthis are the Iran backed group that controls much of northern Yemen. An analyst at maritime security firm Ambrey doubts that the main shipping lanes were mined. Separately, the coalition says it intercepted a Houthi missile fired at Riyadh.",
+     "w": "Saudi Arabia has leaned more on the Red Sea to export oil because the Strait of Hormuz is so disrupted. Trouble on both routes at once would squeeze supply and push up fuel prices here."
+    },
+    {
+     "h": "Ukraine's New Year truce is mostly holding, but not cleanly",
+     "s": {
+      "t": "CNN",
+      "u": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+     },
+     "b": "The 48 hour pause is due to end about 8am tomorrow, Australian eastern daylight time. Ukraine's military counted 3,940 Russian breaches in the first 21 hours and says three civilians were killed. Moscow says it is sticking to the deal and accuses Kyiv of 420 breaches. These counts come from the two armies and are hard to check independently.",
+     "w": "What happens after the deadline matters most. Russia resumed attacks within about an hour of the Christmas truce ending, and a third pause is planned for Orthodox Christmas next week."
+    },
+    {
+     "h": "Xi uses his New Year speech to talk up China's economy and military",
+     "s": {
+      "t": "UPI",
+      "u": "https://www.upi.com/Top_News/World-News/2026/12/31/xi-jinping-annual-address-new-year/2771798739423"
+     },
+     "b": "The Chinese president pointed to economic gains and called for an all out effort to build a world class military. He mentioned Taiwan only once but repeated his goal of bringing it under Beijing's control. He also looked ahead to the Communist Party congress due later this year.",
+     "w": "The congress is held every five years and settles who runs China. As our biggest trading partner, its choices on growth and Taiwan matter a great deal to Australia."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Cuba's deputy foreign minister says there is communication with Washington but no negotiation, contradicting Trump's talk of very good discussions.",
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "America's tougher AI chip export law kicks in",
+     "s": {
+      "t": "The Express Gazette",
+      "u": "https://www.express-gazette.com/business-markets/u-s-chip-export-curbs-take-effect-jan-1-straining-the-trade-truce-with-beijing-337129"
+     },
+     "b": "The law blocks sales of Nvidia's powerful Blackwell chips to China and requires licences for some less advanced ones. Trump let it pass without signing it. Most reports say it starts today, though Bloomberg has been cited as saying 2 January. Beijing has promised countermeasures but has not said what they will be.",
+     "w": "These limits used to be rules a president could change, and now they are written into law. Analysts are watching rare earths as China's most likely lever, a market where Australian miners could benefit."
+    },
+    {
+     "h": "Anthropic's boss backs limits on AI labs with weak security",
+     "s": {
+      "t": "Yahoo News",
+      "u": "https://ca.news.yahoo.com/anthropics-years-resolution-slow-down-172618610.html"
+     },
+     "b": "Dario Amodei says he broadly supports laws that would restrict how much computing power a lab can use until it proves it can keep hackers out. He says better security is worth it even if it slows down new models. There is no bill attached to the idea, and key details such as who would do the checking are still open.",
+     "w": "The timing is pointed, coming a week after hackers took code from Google's Gemini models. It is also worth remembering that big labs may find strict rules easier to meet than smaller rivals."
+    },
+    {
+     "h": "NZ Police pull services offline after a supplier is hacked",
+     "s": {
+      "t": "1News",
+      "u": "https://www.1news.co.nz/2026/12/31/nz-police-shut-down-multiple-online-services-after-cyber-attack/"
+     },
+     "b": "Suspicious activity was spotted on Christmas Eve in a system run by an outside company. Police say the attack was stopped early but some information was taken. The shutdown hit the portal used for background checks and a tool that tells media about callouts. Core policing systems were not affected.",
+     "w": "Hackers often go through a supplier because it can be easier than attacking the main target. A police website provider in NSW was caught in a similar incident last month."
+    },
+    {
+     "h": "Apple accuses OpenAI of dodging a court ordered document search",
+     "s": {
+      "t": "9to5Mac",
+      "u": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents"
+     },
+     "b": "Apple is suing OpenAI over claims that former staff took hardware secrets with them. In a new filing, it says OpenAI is refusing to complete a search it had agreed to because of a dispute over a confidentiality agreement. OpenAI wants more time and is running its own countersuit against Apple.",
+     "w": "OpenAI wants to sell its own devices, which would make it a direct Apple rival. The case could affect how freely engineers can move between the two companies."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Auckland Airport says a breach of its duty free pickup service exposed the details of about 9,400 customers, in a separate incident from the police hack.",
+     "t": "Stuff",
+     "u": "https://www.stuff.co.nz/nz-news/361075845/suspicious-activity-detected-nz-police-servers-applications-taken-offline"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Secret 2006 cabinet papers open a window on Howard's last full year",
+     "s": {
+      "t": "The New Daily",
+      "u": "https://www.thenewdaily.com.au/news/politics/australian-politics/2027/01/01/cabinet-papers-2006"
+     },
+     "b": "The National Archives has released thousands of pages covering the Iraq war, trouble in the Pacific and fears of an attack on the MCG. The papers do not mention the leadership fight between John Howard and Peter Costello. Former finance minister Nick Minchin now says Howard should have retired that year and handed over to Costello.",
+     "w": "Cabinet records become public after 20 years, so this is how we learn what ministers were told at the time. Howard stayed on, then lost both the 2007 election and his own seat."
+    },
+    {
+     "h": "Student and carer payments rise, and so does the cost of leaving",
+     "s": {
+      "t": "SBS",
+      "u": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+     },
+     "b": "More than one million people on student, youth and carer payments get a 3.9% increase from today. A single adult on Youth Allowance without children gets an extra $26.40 a fortnight. The departure tax built into tickets out of Australia climbs from $70 to $80. PBS prescriptions stay capped at $25 for general patients.",
+     "w": "This is indexation, meaning payments are lifted to keep pace with past price rises. It helps people keep up more than get ahead. JobSeeker and the Age Pension are not adjusted until 20 March."
+    },
+    {
+     "h": "Lower NDIS price limits begin for unregistered providers",
+     "s": {
+      "t": "NDIS",
+      "u": "https://www.ndis.gov.au/news/changes-ndis-pricing"
+     },
+     "b": "From today, providers that are not registered with the scheme's safety regulator must charge less for some supports. Limits for registered providers stay the same. The government will also pause the usual increases to most price limits and to participants' plans in 2027 to 2028.",
+     "w": "The NDIS is one of the federal budget's biggest pressures, and this is part of slowing its growth. The risk is that some smaller providers decide the work no longer pays, leaving people with fewer choices."
+    },
+    {
+     "h": "Rain thins Sydney's New Year crowd as police make more than 50 arrests",
+     "s": {
+      "t": "National Tribune",
+      "u": "https://www.nationaltribune.com.au/police-remain-in-place-as-new-year-s-eve-2026-celebrations-wrap-up-across-nsw"
+     },
+     "b": "Police counted more than 160,000 people around the harbour, well short of the one million that authorities had expected. More than 45 of the arrests were in metropolitan Sydney, for alleged offences including assault, drug possession and illegal fireworks. A police officer had minor injuries after being hit by a firework at Guildford.",
+     "w": "It was a heavily policed night, with some officers carrying long firearms. We found no reports of a major security incident."
+    }
+   ],
+   "quick": [
+    {
+     "x": "In their New Year messages, Anthony Albanese urged unity in the face of cyber attacks and conflict, while Angus Taylor spoke of hard economic times and promised a plan to fix them.",
+     "t": "SBS",
+     "u": "https://www.sbs.com.au/news/article/anthony-albanese-and-angus-taylor-new-year-messages/utp0qmpqf"
+    },
+    {
+     "x": "The 2006 papers also show the military was cleared to shoot down hijacked planes over Melbourne during the Commonwealth Games.",
+     "t": "The Nightly",
+     "u": "https://thenightly.com.au/politics/2006-cabinet-papers-military-cleared-to-shoot-down-hijacked-planes-over-melbourne-c-23353535"
+    },
+    {
+     "x": "Victoria Police made more than 20 arrests on New Year's Eve and a woman was seriously injured by illegal fireworks, but crowds were generally well behaved.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "Woolworths puts the cyber attack bill at $1 billion in lost sales",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+     },
+     "b": "The figure covers 8 to 30 December, with about $860 million of it from the Australian food business. Woolworths expects online shopping and other core retail systems to be restored by the end of January. It has cyber insurance but has not said how much it expects to recover.",
+     "w": "Lost sales are not the same as lost profit, because the company also did not have to buy all of that stock. The effect on earnings should be clear by its February results."
+    },
+    {
+     "h": "Copper surges as Trump's new tariff begins",
+     "s": {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+     },
+     "b": "The US is charging 15% on refined copper imports from today, rising to 30% in 2028. New York prices jumped by more than 10%, while London rose by less because the tariff only applies to metal entering America. On the ASX, Capstone Copper gained about 8%, Sandfire about 4% and BHP about 1%.",
+     "w": "Copper goes into power lines, electric cars and data centres. Traders may rush metal into the US before the higher rate arrives, which could leave less for everyone else and keep global prices up."
+    },
+    {
+     "h": "The ASX ends 2026 with its weakest gain in four years",
+     "s": {
+      "t": "BBRW",
+      "u": "https://bbrw.com/asx-ends-2026-with-weakest-annual-gain-in-four-years-despite-energy-sector-strength/"
+     },
+     "b": "The ASX 200 fell 0.9% in a short New Year's Eve session to close at 8,994.5. That left it up 3.2% for the year, before dividends. Banks and property trusts were weak after the US Federal Reserve flagged more rate rises. Energy was the best sector of 2026.",
+     "w": "Higher rates make bank deposits and bonds look better next to shares. They also hurt property companies, which tend to borrow heavily."
+    },
+    {
+     "h": "Wall Street falls for a fourth day as borrowing costs climb",
+     "s": {
+      "t": "The Washington Times",
+      "u": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+     },
+     "b": "The S&P 500 lost 0.9% on Thursday to finish at 7,265.61, up about 6% for the year. The interest rate on 10 year US government bonds rose to around 5.2%. Investors worry that dearer oil will feed inflation and keep rates high.",
+     "w": "That bond rate is a benchmark for loans around the world, including the money our banks raise overseas. The ASX gets its first chance to react when it reopens on Monday."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Oil has posted its biggest annual gain in five years, with Brent up roughly 48% over 2026.",
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Section 232 tariff",
+  "body": "This is the legal tool behind the new copper tariff. Section 232 is part of a 1962 US trade law that lets the president tax imports if an investigation finds they threaten national security. The president does not need a new vote in Congress, which makes it quick to use. The argument for copper is that America relies too much on foreign metal for things like weapons and power grids. Critics say the security label is stretched to protect local industry, and that American manufacturers end up paying more."
+ },
+ "ahead": [
+  {
+   "d": "Sat 2 Jan",
+   "e": "New Year truce in Ukraine due to end, about 8am"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASX reopens; Cotality home values for December due; new US Congress begins (Sunday, US time)"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November, 11.30am; Orthodox Christmas truce in Ukraine due to begin, about 8am"
+  },
+  {
+   "d": "Thu 7 Jan",
+   "e": "CES tech show opens in Las Vegas (Wednesday, US time)"
+  },
+  {
+   "d": "Sat 9 Jan",
+   "e": "US jobs report for December, 12.30am"
+  },
+  {
+   "d": "Sun 10 Jan",
+   "e": "China due to decide whether to keep its wider rare earth export rules on hold"
+  }
+ ]
+}
