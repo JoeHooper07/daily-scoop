@@ -1,0 +1,274 @@
+{
+ "date": "2027-01-02",
+ "edition": "Saturday 2 January 2027",
+ "lede": [
+  "Britain has pulled its embassy staff out of Tehran, as an unconfirmed report says Donald Trump has decided to authorise new strikes on Iran.",
+  "Ukraine's New Year truce has expired, with air raid alerts in Kyiv as the deadline arrived.",
+  "The run of hacks on Australian retailers has grown again, with Chemist Warehouse, Smiggle and Peter Alexander all confirming customer data was taken."
+ ],
+ "numbers": [
+  {
+   "label": "RBA cash rate",
+   "value": "4.85%",
+   "note": "Held on 8 Dec, next decision 9 Feb"
+  },
+  {
+   "label": "ASX 200",
+   "value": "8,994.5",
+   "note": "Last close Thu 31 Dec, reopens Mon 4 Jan"
+  },
+  {
+   "label": "AUD/USD",
+   "value": "64.91 US cents",
+   "note": "RBA 4pm rate, Thu 31 Dec"
+  },
+  {
+   "label": "Brent oil",
+   "value": "US$90.33",
+   "note": "A barrel, last settled Thu 31 Dec"
+  }
+ ],
+ "sections": [
+  {
+   "id": "world",
+   "name": "World",
+   "stories": [
+    {
+     "h": "Britain pulls its Tehran staff as talk of new US strikes grows",
+     "s": {
+      "t": "Iran International",
+      "u": "https://www.iranintl.com/en/202701018553"
+     },
+     "b": "The UK Foreign Office has temporarily withdrawn its embassy staff from Iran as a precaution, and the embassy will keep working remotely. The New York Post, citing two unnamed sources, reports that Trump has decided to authorise strikes but that the timing is unclear. The White House has not confirmed that. Trump's own public line on New Year's Eve was that nothing was imminent.",
+     "w": "Britain also withdrew staff in February, shortly before the war began, so the move is being watched closely. It is not proof that strikes are coming. Oil markets were shut for the holiday, so Monday is the first real chance for prices to react."
+    },
+    {
+     "h": "Ukraine's truce ends with missile alerts in Kyiv",
+     "s": {
+      "t": "LB.ua",
+      "u": "https://en.lb.ua/news/2027/01/01/57216_ukraine-russia_new_year_truce.html"
+     },
+     "b": "The 48 hour pause ran out just after 8am today, Australian eastern daylight time. Ukraine's air force warned of a ballistic missile threat around the deadline, and drones were reported over Kharkiv within minutes. Kyiv says six civilians were killed and 15 injured during the truce. Each side accuses the other of breaking it many times, though there were no reports of major long range strikes while it lasted.",
+     "w": "We had not seen confirmed reports of a large new attack when this was written. The next test is a third pause, for Orthodox Christmas, due to start on Wednesday morning our time."
+    },
+    {
+     "h": "Trump lifts the tariff on Canadian cars to 35%",
+     "s": {
+      "t": "PBS News",
+      "u": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+     },
+     "b": "Trump has signed an order raising the tax on Canadian passenger cars and core parts from 25%. The White House says it is answering Canada's own tariffs on American cars. Prime Minister Mark Carney called the move entirely unjustified and said Canada would not hesitate to protect its workers. The new rate only starts after an official notice is published, so there is still room for a deal.",
+     "w": "Car parts can cross that border several times before a vehicle is finished, so costs can rise on both sides. It is also a reminder that having a trade agreement with Washington does not guarantee protection, which matters to Australia too."
+    },
+    {
+     "h": "Gaza has its deadliest day under Israel's new prime minister",
+     "s": {
+      "t": "Al-Monitor",
+      "u": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-least-18-gaza-highest-daily-toll-under-eisenkot"
+     },
+     "b": "Palestinian officials say Israeli strikes killed at least 18 people on Friday, including seven in a family home in Gaza City. That is the highest daily toll since Gadi Eisenkot took office on 10 December. Israel's military did not immediately respond to questions about the strikes. It says it has targeted at least 24 Hamas and Islamic Jihad members since Eisenkot became leader.",
+     "w": "A ceasefire has officially been in place since October 2025, but attacks have continued almost daily. More deaths make it harder to settle the biggest open question, which is whether and how Hamas gives up its weapons."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Iran says it will host the foreign ministers of Saudi Arabia, Egypt, Türkiye, Qatar and Pakistan for talks on regional security.",
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+    },
+    {
+     "x": "Taiwan's President Lai Ching-te used his New Year address to call for peace with China and stronger defences, a day after Xi Jinping again urged unification.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+    },
+    {
+     "x": "Trump has asked his attorney general to look at using a rarely enforced 1954 anti communist law against people and groups tied to Cuba's government.",
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "stories": [
+    {
+     "h": "New York starts making AI labs report serious incidents",
+     "s": {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+     },
+     "b": "The state's RAISE Act took effect on Friday and covers the biggest AI developers, including OpenAI, Anthropic, Google and Meta. They must tell the state about critical safety incidents within 72 hours. That drops to 24 hours if there is an imminent risk of death or serious injury. Companies that break the rules can be fined.",
+     "w": "California gives companies 15 days, so this is a much tighter clock. With little national law on AI safety in the US, big states are setting rules that could shape how these products work everywhere, including here."
+    },
+    {
+     "h": "Greece bans social media for under 15s",
+     "s": {
+      "t": "The National Herald",
+      "u": "https://www.thenationalherald.com/greeces-ban-on-social-media-for-children-under-15-kicks-in/"
+     },
+     "b": "Greece is the first European Union country to bring in a nationwide ban like this. It covers existing accounts as well as new ones, and parents cannot give permission to get around it. The job of enforcing it falls on the platforms. Meta and TikTok are expected to start closing underage accounts this month.",
+     "w": "Australia went first with its under 16 ban in December 2025, and other governments have been studying how it went. The more countries that follow, the harder it is for platforms to treat age checks as a local problem."
+    },
+    {
+     "h": "Anthropic admits it shared Claude chat titles by mistake",
+     "s": {
+      "t": "The Hacker News",
+      "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+     },
+     "b": "The AI company sent the titles of users' chats and projects to Sift, a firm it uses to detect fake accounts. This went on for about two and a half years. Anthropic says full conversations were not shared, although titles can repeat words from a user's prompt. It says Sift did not train its models on the data and is working to delete it.",
+     "w": "Even a short title can give away a health worry or a work secret. The disclosure came after an outside researcher published files from the Claude desktop app. (Daily Scoop is put together using Claude, which Anthropic makes.)"
+    },
+    {
+     "h": "BYD's sales boom overseas but shrink at home",
+     "s": {
+      "t": "EVXL",
+      "u": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+     },
+     "b": "The Chinese car maker sold about 4.6 million vehicles in 2026, almost exactly the same as in 2025. Overseas sales jumped 76.5% to about 1.85 million. That means sales inside China fell by roughly 800,000. The totals include plug in hybrids as well as fully electric cars.",
+     "w": "Chinese brands are leaning on export markets because the contest at home is so fierce. For Australian buyers that should mean more choice and pressure on prices, while rival brands have a tougher fight."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Automation service Zapier says an outsider used a staff account to reach customer names, emails, scrambled passwords and some support messages.",
+     "t": "Cryptika",
+     "u": "https://www.cryptika.com/zapier-confirms-data-breach-affecting-customer-records-and-automation-configurations/"
+    }
+   ]
+  },
+  {
+   "id": "auspol",
+   "name": "Aus Politics",
+   "stories": [
+    {
+     "h": "Howard era minister condemned over September 11 doubts",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194"
+     },
+     "b": "Former finance minister Nick Minchin questioned whether a plane really hit the Pentagon in 2001, while speaking at a National Archives event for the 2006 cabinet papers. The son of Australian victim Yvonne Kennedy called the comments absurd and offensive. Opposition Leader Angus Taylor said Minchin was completely wrong, and John Howard said he was mistaken. Minchin says he is not a conspiracy theorist.",
+     "w": "The attacks killed 2,977 people, including 10 Australians, and the evidence that a hijacked plane hit the Pentagon is overwhelming. Minchin sat in the cabinet that sent Australian troops to war after the attacks, which is why his words carry extra weight."
+    },
+    {
+     "h": "Two tropical lows put Far North Queensland on watch",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636"
+     },
+     "b": "One system is building in the Gulf of Carpentaria and another in the Coral Sea, on either side of Cape York. Forecasters say cyclones could form by Monday. The Gulf system has a moderate chance of becoming one.",
+     "w": "Parts of the far north are already wet after last weekend's low. Even without a cyclone, more heavy rain could flood rivers and cut off remote towns, and the forecast tracks are still uncertain."
+    },
+    {
+     "h": "Victoria's half price public transport is over",
+     "s": {
+      "t": "Transport Victoria",
+      "u": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change"
+     },
+     "b": "Full fares return today. The daily cap for an adult is now $11.60 on weekdays and $8.40 on weekends and public holidays. Concession travellers pay half of that. The new caps are also slightly higher than the normal 2026 fares, which were on hold during the discount.",
+     "w": "The former Labor government brought in the discount, and Premier Jess Wilson's Coalition government chose not to extend it. Cheap fares help commuters with living costs but leave a hole in the state budget, and weekday travellers will notice the change most from Monday."
+    }
+   ],
+   "quick": [
+    {
+     "x": "Federal political donations above $5,000 now have to be disclosed, down from a threshold of about $17,000.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"
+    },
+    {
+     "x": "Newly released 1996 Queensland cabinet papers show the Borbidge government approved ads to counter misinformation about its gun laws and worried about the Y2K computer bug.",
+     "t": "ABC",
+     "u": "https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388"
+    }
+   ]
+  },
+  {
+   "id": "ausbiz",
+   "name": "Aus Business",
+   "stories": [
+    {
+     "h": "Chemist Warehouse confirms a breach of customer data",
+     "s": {
+      "t": "iTnews",
+      "u": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300"
+     },
+     "b": "About 4,300 customers in Australia and New Zealand are affected. The stolen records cover online payments that were declined because they looked suspicious. They include customer details, the last four digits of cards and expiry dates. The company says no health information was involved, and it will contact those affected.",
+     "w": "Partial card details are not enough to go shopping with, but they can make a scam call sound convincing. If someone quotes your last four digits, hang up and ring your bank on the number on your card."
+    },
+    {
+     "h": "Smiggle, Peter Alexander and mycar join the hacked list",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+     },
+     "b": "Smiggle and Peter Alexander told customers on New Year's Eve that names and email addresses had been taken. Both say passwords, payment details and home addresses were not accessed. Neither has said how many people are affected. Tyre and service chain mycar says partial card details of some online customers may also have been exposed.",
+     "w": "Retailers hold data on millions of people but often spend less on security than banks do. After Woolworths put its own hit at $1 billion in lost sales, boards have a clear reason to rethink that."
+    },
+    {
+     "h": "David Jones freezes gift cards after suspected fraud",
+     "s": {
+      "t": "TLDR Daily News",
+      "u": "https://tldrdailynews.com/news/business/business/woolworths-reports-adollar1bn-cyber-attack-losses-as-david-jones-halts-gift-cards-1irobn-vyy"
+     },
+     "b": "The department store has paused the use of gift cards and reward points, both online and in stores. It says an unauthorised third party had been selling fraudulent David Jones cards. Balances are not affected, but there is no date yet for when customers can use them again.",
+     "w": "David Jones has been in voluntary administration since November, and it is closing stores while a buyer is sought. Gift cards are a promise to supply goods later, so holders of cards from a struggling retailer are usually wise to spend them early."
+    },
+    {
+     "h": "Getting ahead on pay will be hard work this year",
+     "s": {
+      "t": "ABC",
+      "u": "https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476"
+     },
+     "b": "A survey by recruiter Hays found two in five workers got no rise, a pay cut or an increase below 2.4% over the previous year. People who changed jobs reported an average rise of 11.3%. Hays boss Matthew Dickason says you should not wait for your annual review if your role has grown.",
+     "w": "Recruiters earn money when people switch jobs, so keep that in mind. The bigger point holds though: a rise smaller than inflation leaves you worse off, and the job market has been softening."
+    }
+   ],
+   "quick": [
+    {
+     "x": "The sales levels that trigger a compulsory competition check on company takeovers rose by 2.6% on Friday, the first yearly adjustment under the new merger rules.",
+     "t": "ACCC",
+     "u": "https://www.accc.gov.au/business/mergers-and-acquisitions/thresholds-for-notifying-acquisitions"
+    },
+    {
+     "x": "Company regulator ASIC is due to switch its online services back on at 9am Monday, after taking them down over the break because of the cyber threat.",
+     "t": "The Express Gazette",
+     "u": "https://www.express-gazette.com/world/australian-taxation-office-and-asic-take-services-offline-over-christmas-amid-cyberattack-warnings-316908"
+    }
+   ]
+  }
+ ],
+ "explainer": {
+  "term": "Real wages",
+  "body": "Your real wage is what your pay can actually buy, after taking price rises into account. If your salary goes up 3% but prices go up 4%, you have more dollars but can afford about 1% less. That is why a pay rise can still feel like a pay cut. Economists watch real wages because they drive how much households can spend, which makes up about half of the economy. For lasting growth, workers generally need to produce more per hour, otherwise higher pay tends to push prices up too."
+ },
+ "ahead": [
+  {
+   "d": "Sun 3 Jan",
+   "e": "Iran due to host regional foreign ministers in Tehran; Tesla's sales for late 2026 expected around now"
+  },
+  {
+   "d": "Mon 4 Jan",
+   "e": "ASX reopens; Cotality home values for December due; new US Congress begins with Democrats in control (Sunday, US time)"
+  },
+  {
+   "d": "Tue 5 Jan",
+   "e": "Samsung shows its new TVs and AI products before CES, 2pm"
+  },
+  {
+   "d": "Wed 6 Jan",
+   "e": "Inflation figures for November, 11.30am; Orthodox Christmas truce in Ukraine due to begin, about 8am"
+  },
+  {
+   "d": "Thu 7 Jan",
+   "e": "CES tech show opens in Las Vegas (Wednesday, US time)"
+  },
+  {
+   "d": "Sat 9 Jan",
+   "e": "US jobs report for December, 12.30am"
+  },
+  {
+   "d": "Sun 10 Jan",
+   "e": "China due to decide whether to keep its wider rare earth export rules on hold"
+  }
+ ]
+}
